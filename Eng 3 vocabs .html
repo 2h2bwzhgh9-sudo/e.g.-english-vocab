@@ -1,0 +1,2424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مفردات السوبر ماركت والمنزل الجديد | Supermarket & New Home Vocabulary</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --accent: #0d9488;
+      --accent-light: #f0fdfa;
+      --warm: #d97706;
+      --warm-light: #fffbeb;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      padding: 26px 18px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.52rem; font-weight: 800; margin-bottom: 6px; }
+    header p { color: #cbd5e1; font-size: 0.9rem; max-width: 700px; margin: 0 auto 14px; }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-light { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-light.active { background: #fff; color: var(--primary); }
+    .container { max-width: 1120px; margin: 18px auto; padding: 0 14px; }
+    .ql-banner {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      padding: 11px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .lesson-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .lesson-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 15px;
+      cursor: pointer;
+      text-align: right;
+      font-family: inherit;
+    }
+    .lesson-card.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .lesson-card h3 { font-size: 0.96rem; color: var(--primary); margin-bottom: 2px; }
+    .lesson-card span { font-size: 0.79rem; color: var(--muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      background: var(--surface);
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .search-box {
+      flex: 1;
+      min-width: 190px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .stats-line {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.hidden { display: none; }
+    .card.speaking {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(13,148,136,0.28);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .word-num { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+    .word-title { font-size: 1.32rem; font-weight: 800; color: var(--primary); }
+    .ipa {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 4px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .pos {
+      font-size: 0.74rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .silent-note {
+      font-size: 0.76rem;
+      background: var(--warm-light);
+      color: var(--warm);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+    .ar-meaning { font-size: 1.12rem; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .example-box {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.89rem;
+    }
+    .example-en { color: #1e293b; font-weight: 600; margin-bottom: 4px; }
+    .example-ar { color: #475569; font-size: 0.84rem; }
+    .audio-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .audio-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 9px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .audio-btn:hover { background: var(--primary-light); border-color: #bfdbfe; color: var(--primary); }
+    .audio-btn.slow:hover { background: var(--accent-light); border-color: #99f6e4; color: #0f766e; }
+    .fav-btn {
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: #cbd5e1;
+      line-height: 1;
+    }
+    .fav-btn.active { color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مفردات السوبر ماركت والمنزل الجديد</h1>
+    <p>70 مفردة وتعبير أساسي مع النطق الصوتي الصحيح بمستويين (بطيء وعادي) وأمثلة مترجمة — موثقة من قواميس أكسفورد وكامبريدج</p>
+    <div class="controls-bar">
+      <button class="btn btn-light active" id="accent-us" onclick="setAccent('en-US')">🇺🇸 اللهجة الأمريكية</button>
+      <button class="btn btn-light" id="accent-gb" onclick="setAccent('en-GB')">🇬🇧 اللهجة البريطانية</button>
+      <button class="btn btn-accent" id="auto-play-btn" onclick="toggleAutoPlay()">▶️ تشغيل القائمة تلقائياً</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ql-banner" id="ql-banner">
+      💡 <b>ملاحظة لمستخدمي الآيفون:</b> جميع الكلمات الـ 70 ظاهرة أدناه. لتفعيل أزرار النطق الصوتي والبحث، ارفع الملف على <b>tiiny.host</b> وافتح الرابط في <b>Safari</b>.
+    </div>
+
+    <div class="lesson-bar">
+      <button class="lesson-card active" id="lesson-all" onclick="setLesson('all')">
+        <h3>📚 جميع المفردات (70 كلمة)</h3>
+        <span>السوبر ماركت + المنزل الجديد والأثاث</span>
+      </button>
+      <button class="lesson-card" id="lesson-supermarket" onclick="setLesson('supermarket')">
+        <h3>🛒 السوبر ماركت (29)</h3>
+        <span>الممرات، العربات، المنتجات، الأسعار، والدفع</span>
+      </button>
+      <button class="lesson-card" id="lesson-home" onclick="setLesson('home')">
+        <h3>🏠 المنزل الجديد والأثاث (41)</h3>
+        <span>الغرف، أثاث المعيشة والنوم، المطبخ والحمام</span>
+      </button>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" class="search-box" id="search" placeholder="ابحث عن كلمة بالإنجليزية أو العربية..." oninput="applyFilters()" />
+      <button class="tab" id="fav-filter" onclick="toggleFavFilter()">⭐ المفضلة (<span id="fav-count">0</span>)</button>
+    </div>
+
+    <div class="tabs" id="category-tabs"></div>
+    <div class="stats-line" id="stats-line">عدد المفردات المعروضة: 70</div>
+    <div class="grid" id="cards-grid">
+
+      <div class="card" id="card-1" data-id="1" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="aisle" data-ar="ممر المتجر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#1 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Aisle</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/aɪl/</span>
+                <span>• آيْل</span>
+              </div>
+              <div class="silent-note">💡 حرف S صامت (ممر بين رفوف)</div>
+            </div>
+            <button class="fav-btn" id="fav-1" onclick="toggleFav(1)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ممر المتجر</div>
+          <div class="example-box">
+            <div class="example-en en">"You can find the pasta in aisle four."</div>
+            <div class="example-ar">يمكنك إيجاد المعكرونة في الممر رقم أربعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(1, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(1, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(1, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-2" data-id="2" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="lane" data-ar="مسار / حارة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#2 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Lane</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/leɪn/</span>
+                <span>• لَيْن</span>
+              </div>
+              <div class="silent-note">💡 ممر بخطوط (مرور / كاشير / سباحة)</div>
+            </div>
+            <button class="fav-btn" id="fav-2" onclick="toggleFav(2)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مسار / حارة</div>
+          <div class="example-box">
+            <div class="example-en en">"Please stay in the left lane while driving."</div>
+            <div class="example-ar">يرجى البقاء في المسار الأيسر أثناء القيادة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(2, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(2, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(2, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-3" data-id="3" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="express lane" data-ar="المسار السريع (عند الدفع)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#3 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Express lane</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɪkˈspres leɪn/</span>
+                <span>• إكْسْبْرِس لَيْن</span>
+              </div>
+              <div class="silent-note">💡 لعدد قليل من المشتريات</div>
+            </div>
+            <button class="fav-btn" id="fav-3" onclick="toggleFav(3)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">المسار السريع (عند الدفع)</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali stepped into the express lane with his small basket."</div>
+            <div class="example-ar">توجّه علي إلى المسار السريع بسلته الصغيرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(3, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(3, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(3, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-4" data-id="4" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="bakery" data-ar="مخبز">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#4 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Bakery</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbeɪ.kər.i/</span>
+                <span>• بَيْكَرِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-4" onclick="toggleFav(4)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مخبز</div>
+          <div class="example-box">
+            <div class="example-en en">"The warm smell of fresh bread came from the bakery."</div>
+            <div class="example-ar">فاحت رائحة الخبز الطازج الدافئ من المخبز.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(4, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(4, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(4, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-5" data-id="5" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="checkout" data-ar="نقطة / مكان الدفع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#5 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Checkout</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtʃek.aʊt/</span>
+                <span>• تْشِك آوْت</span>
+              </div>
+              <div class="silent-note">💡 كفعل منفصل: Check out (يدفع ويخرج)</div>
+            </div>
+            <button class="fav-btn" id="fav-5" onclick="toggleFav(5)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نقطة / مكان الدفع</div>
+          <div class="example-box">
+            <div class="example-en en">"The queue at the checkout was very long today."</div>
+            <div class="example-ar">كان الطابور عند نقطة الدفع طويلاً جداً اليوم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(5, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(5, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(5, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-6" data-id="6" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="cashier" data-ar="أمين الصندوق / الكاشير">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#6 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Cashier</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/kæʃˈɪər/</span>
+                <span>• كَاشِير</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-6" onclick="toggleFav(6)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أمين الصندوق / الكاشير</div>
+          <div class="example-box">
+            <div class="example-en en">"James the cashier scanned all the items quickly."</div>
+            <div class="example-ar">قام الكاشير جيمس بمسح جميع الأغراض بسرعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(6, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(6, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(6, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-7" data-id="7" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="customer" data-ar="زبون / عميل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#7 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Customer</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkʌs.tə.mər/</span>
+                <span>• كَسْتَمَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-7" onclick="toggleFav(7)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">زبون / عميل</div>
+          <div class="example-box">
+            <div class="example-en en">"Another customer reached for the last bottle of milk."</div>
+            <div class="example-ar">مدّ زبون آخر يده لأخذ آخر زجاجة حليب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(7, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(7, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(7, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-8" data-id="8" data-lesson="supermarket" data-cat="ممرات وأقسام السوبر ماركت" data-word="queue / line" data-ar="طابور / صف انتظار">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#8 • ممرات وأقسام السوبر ماركت</div>
+              <div class="word-title en">Queue / Line</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/kjuː/ • /laɪn/</span>
+                <span>• كْيُو / لَايْن</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: Queue | أمريكي: Line</div>
+            </div>
+            <button class="fav-btn" id="fav-8" onclick="toggleFav(8)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طابور / صف انتظار</div>
+          <div class="example-box">
+            <div class="example-en en">"We waited in the queue for ten minutes."</div>
+            <div class="example-ar">انتظرنا في الطابور لمدة عشر دقائق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(8, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(8, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(8, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-9" data-id="9" data-lesson="supermarket" data-cat="العربات والأكياس" data-word="trolley / cart" data-ar="عربة التسوق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#9 • العربات والأكياس</div>
+              <div class="word-title en">Trolley / Cart</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtrɒl.i/ • /kɑːrt/</span>
+                <span>• تْرُولِي / كَارْت</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: Trolley | أمريكي: Cart</div>
+            </div>
+            <button class="fav-btn" id="fav-9" onclick="toggleFav(9)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">عربة التسوق</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali pushed his empty trolley into the supermarket."</div>
+            <div class="example-ar">دفع علي عربة التسوق الفارغة إلى داخل السوبر ماركت.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(9, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(9, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(9, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-10" data-id="10" data-lesson="supermarket" data-cat="العربات والأكياس" data-word="basket" data-ar="سلة التسوق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#10 • العربات والأكياس</div>
+              <div class="word-title en">Basket</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbæs.kɪt/</span>
+                <span>• بَاسْكِت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-10" onclick="toggleFav(10)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سلة التسوق</div>
+          <div class="example-box">
+            <div class="example-en en">"Grab a basket if you only need a few things."</div>
+            <div class="example-ar">خذ سلة إذا كنت تحتاج بضعة أغراض فقط.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(10, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(10, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(10, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-11" data-id="11" data-lesson="supermarket" data-cat="العربات والأكياس" data-word="plastic bag" data-ar="كيس بلاستيكي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#11 • العربات والأكياس</div>
+              <div class="word-title en">Plastic bag</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈplæs.tɪk bæɡ/</span>
+                <span>• بْلَاسْتِك بَاڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-11" onclick="toggleFav(11)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كيس بلاستيكي</div>
+          <div class="example-box">
+            <div class="example-en en">"He politely refused a plastic bag at checkout."</div>
+            <div class="example-ar">رفض الكيس البلاستيكي بأدب عند الدفع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(11, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(11, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(11, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-12" data-id="12" data-lesson="supermarket" data-cat="العربات والأكياس" data-word="reusable bag" data-ar="كيس قابل لإعادة الاستخدام">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#12 • العربات والأكياس</div>
+              <div class="word-title en">Reusable bag</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌriːˈjuː.zə.bəl bæɡ/</span>
+                <span>• رِيُوزَبُل بَاڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-12" onclick="toggleFav(12)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كيس قابل لإعادة الاستخدام</div>
+          <div class="example-box">
+            <div class="example-en en">"Bringing a reusable bag helps protect the environment."</div>
+            <div class="example-ar">إحضار كيس قابل لإعادة الاستخدام يساعد في حماية البيئة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(12, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(12, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(12, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-13" data-id="13" data-lesson="supermarket" data-cat="العربات والأكياس" data-word="grocery list" data-ar="قائمة المشتريات / البقالة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#13 • العربات والأكياس</div>
+              <div class="word-title en">Grocery list</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈɡroʊ.sər.i lɪst/</span>
+                <span>• ڠْرُوسَرِي لِسْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-13" onclick="toggleFav(13)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قائمة المشتريات / البقالة</div>
+          <div class="example-box">
+            <div class="example-en en">"Writing a grocery list keeps you from forgetting items."</div>
+            <div class="example-ar">كتابة قائمة المشتريات تمنعك من نسيان الأغراض.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(13, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(13, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(13, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-14" data-id="14" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="fresh produce" data-ar="خضروات وفواكه طازجة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#14 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Fresh produce</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/freʃ ˈprɒd.juːs/</span>
+                <span>• فْرِش بْرُودْيُوس</span>
+              </div>
+              <div class="silent-note">💡 النبر على المقطع الأول كاسم</div>
+            </div>
+            <button class="fav-btn" id="fav-14" onclick="toggleFav(14)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خضروات وفواكه طازجة</div>
+          <div class="example-box">
+            <div class="example-en en">"He picked up fresh produce like bananas and tomatoes."</div>
+            <div class="example-ar">اختار خضروات وفواكه طازجة مثل الموز والطماطم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(14, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(14, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(14, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-15" data-id="15" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="dairy products" data-ar="منتجات الألبان">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#15 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Dairy products</div>
+              <div class="ipa">
+                <span class="pos en">noun (plural)</span>
+                <span class="en">/ˈdeə.ri ˈprɒd.ʌkts/</span>
+                <span>• دِيرِي بْرُودَكْتْس</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-15" onclick="toggleFav(15)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">منتجات الألبان</div>
+          <div class="example-box">
+            <div class="example-en en">"Milk, yogurt, and cheese are all dairy products."</div>
+            <div class="example-ar">الحليب والزبادي والجبن كلها من منتجات الألبان.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(15, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(15, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(15, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-16" data-id="16" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="frozen food" data-ar="طعام مجمّد">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#16 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Frozen food</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈfroʊ.zən fuːd/</span>
+                <span>• فْرُوزِن فُود</span>
+              </div>
+              <div class="silent-note">💡 التصريف الثالث من Freeze</div>
+            </div>
+            <button class="fav-btn" id="fav-16" onclick="toggleFav(16)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طعام مجمّد</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali hurried to the frozen food section for pizza."</div>
+            <div class="example-ar">أسرع علي إلى قسم الأطعمة المجمدة لأخذ بيتزا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(16, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(16, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(16, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-17" data-id="17" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="canned food" data-ar="طعام معلّب">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#17 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Canned food</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/kænd fuːd/</span>
+                <span>• كَانْد فُود</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-17" onclick="toggleFav(17)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طعام معلّب</div>
+          <div class="example-box">
+            <div class="example-en en">"The canned food was neatly arranged on the shelves."</div>
+            <div class="example-ar">كانت الأطعمة المعلّبة مرتبة بدقة على الرفوف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(17, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(17, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(17, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-18" data-id="18" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="organic" data-ar="عضوي / طبيعي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#18 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Organic</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ɔːrˈɡæn.ɪk/</span>
+                <span>• أُورْڠَانِك</span>
+              </div>
+              <div class="silent-note">💡 بدون مبيدات أو مواد كيميائية</div>
+            </div>
+            <button class="fav-btn" id="fav-18" onclick="toggleFav(18)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">عضوي / طبيعي</div>
+          <div class="example-box">
+            <div class="example-en en">"She prefers buying organic apples and vegetables."</div>
+            <div class="example-ar">هي تفضّل شراء التفاح والخضروات العضوية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(18, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(18, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(18, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-19" data-id="19" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="imported goods" data-ar="بضائع مستوردة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#19 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Imported goods</div>
+              <div class="ipa">
+                <span class="pos en">noun (plural)</span>
+                <span class="en">/ɪmˈpɔːr.tɪd ɡʊdz/</span>
+                <span>• إمْبُورْتِد ڠُودْز</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-19" onclick="toggleFav(19)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بضائع مستوردة</div>
+          <div class="example-box">
+            <div class="example-en en">"Imported goods are often slightly more expensive."</div>
+            <div class="example-ar">البضائع المستوردة غالباً ما تكون أغلى قليلاً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(19, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(19, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(19, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-20" data-id="20" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="brand" data-ar="علامة تجارية / ماركة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#20 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Brand</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/brænd/</span>
+                <span>• بْرَانْد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-20" onclick="toggleFav(20)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">علامة تجارية / ماركة</div>
+          <div class="example-box">
+            <div class="example-en en">"He chose his favorite brand of canned beans."</div>
+            <div class="example-ar">اختار علامته التجارية المفضلة من الفاصولياء المعلبة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(20, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(20, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(20, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-21" data-id="21" data-lesson="supermarket" data-cat="الأطعمة والمنتجات" data-word="packaging" data-ar="تغليف / عبوة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#21 • الأطعمة والمنتجات</div>
+              <div class="word-title en">Packaging</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈpæk.ɪ.dʒɪŋ/</span>
+                <span>• بَاكِجِنْڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-21" onclick="toggleFav(21)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تغليف / عبوة</div>
+          <div class="example-box">
+            <div class="example-en en">"The food was tasty, but the packaging was hard to open."</div>
+            <div class="example-ar">كان الطعام لذيذاً، لكن التغليف كان صعب الفتح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(21, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(21, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(21, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-22" data-id="22" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="discount" data-ar="خصم / تخفيض">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#22 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Discount</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈdɪs.kaʊnt/</span>
+                <span>• دِسْكَاوْنْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-22" onclick="toggleFav(22)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خصم / تخفيض</div>
+          <div class="example-box">
+            <div class="example-en en">"He grabbed a box with a bright discount sticker."</div>
+            <div class="example-ar">التقط علبة عليها ملصق خصم واضح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(22, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(22, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(22, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-23" data-id="23" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="bargain" data-ar="صفقة رابحة / لقطة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#23 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Bargain</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbɑːr.ɡɪn/</span>
+                <span>• بَارْڠِن</span>
+              </div>
+              <div class="silent-note">💡 سعر ممتاز أقل من المعتاد</div>
+            </div>
+            <button class="fav-btn" id="fav-23" onclick="toggleFav(23)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">صفقة رابحة / لقطة</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali was sure he had found the best bargain of the week."</div>
+            <div class="example-ar">كان علي متأكداً أنه وجد أفضل صفقة في الأسبوع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(23, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(23, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(23, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-24" data-id="24" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="price tag" data-ar="بطاقة السعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#24 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Price tag</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈpraɪs tæɡ/</span>
+                <span>• بْرَايْس تَاڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-24" onclick="toggleFav(24)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بطاقة السعر</div>
+          <div class="example-box">
+            <div class="example-en en">"Always check the price tag on the shelf before buying."</div>
+            <div class="example-ar">تحقّق دائماً من بطاقة السعر على الرف قبل الشراء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(24, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(24, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(24, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-25" data-id="25" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="barcode" data-ar="الباركود (الرمز الشريطي)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#25 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Barcode</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbɑːr.koʊd/</span>
+                <span>• بَارْكُود</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-25" onclick="toggleFav(25)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الباركود (الرمز الشريطي)</div>
+          <div class="example-box">
+            <div class="example-en en">"The scanner reads the barcode to show the price."</div>
+            <div class="example-ar">يقرأ الماسح الضوئي الباركود لإظهار السعر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(25, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(25, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(25, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-26" data-id="26" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="stock" data-ar="مخزون">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#26 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Stock</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/stɒk/</span>
+                <span>• سْتُوك</span>
+              </div>
+              <div class="silent-note">💡 متوفر: in stock | نفد: out of stock</div>
+            </div>
+            <button class="fav-btn" id="fav-26" onclick="toggleFav(26)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مخزون</div>
+          <div class="example-box">
+            <div class="example-en en">"Don&#x27;t worry, we still have more milk in stock."</div>
+            <div class="example-ar">لا تقلق، لا يزال لدينا المزيد من الحليب في المخزون.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(26, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(26, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(26, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-27" data-id="27" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="expiry date" data-ar="تاريخ انتهاء الصلاحية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#27 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Expiry date</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɪkˈspaɪə.ri deɪt/</span>
+                <span>• إكْسْبَايْرِي دَيْت</span>
+              </div>
+              <div class="silent-note">💡 بريطاني | أمريكي: Expiration date</div>
+            </div>
+            <button class="fav-btn" id="fav-27" onclick="toggleFav(27)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تاريخ انتهاء الصلاحية</div>
+          <div class="example-box">
+            <div class="example-en en">"Check the expiry date before buying dairy products."</div>
+            <div class="example-ar">تحقّق من تاريخ انتهاء الصلاحية قبل شراء الألبان.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(27, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(27, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(27, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-28" data-id="28" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="loyalty card" data-ar="بطاقة الولاء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#28 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Loyalty card</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈlɔɪ.əl.ti kɑːrd/</span>
+                <span>• لُويَلْتِي كَارْد</span>
+              </div>
+              <div class="silent-note">💡 لجمع نقاط الخصم</div>
+            </div>
+            <button class="fav-btn" id="fav-28" onclick="toggleFav(28)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بطاقة الولاء</div>
+          <div class="example-box">
+            <div class="example-en en">"He swiped his loyalty card to collect reward points."</div>
+            <div class="example-ar">مرّر بطاقة الولاء الخاصة به لجمع نقاط المكافآت.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(28, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(28, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(28, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-29" data-id="29" data-lesson="supermarket" data-cat="الأسعار والمخزون والدفع" data-word="receipt" data-ar="إيصال الدفع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#29 • الأسعار والمخزون والدفع</div>
+              <div class="word-title en">Receipt</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/rɪˈsiːt/</span>
+                <span>• رِسِيت</span>
+              </div>
+              <div class="silent-note">💡 حرف P صامت</div>
+            </div>
+            <button class="fav-btn" id="fav-29" onclick="toggleFav(29)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">إيصال الدفع</div>
+          <div class="example-box">
+            <div class="example-en en">"Keep your receipt in case you want to return an item."</div>
+            <div class="example-ar">احتفظ بالإيصال في حال أردت إرجاع أي غرض.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(29, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(29, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(29, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-30" data-id="30" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="living room" data-ar="غرفة المعيشة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#30 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Living room</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈlɪv.ɪŋ ruːm/</span>
+                <span>• لِڤِنْڠ رُوم</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-30" onclick="toggleFav(30)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غرفة المعيشة</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali ran straight into the living room and jumped on the sofa."</div>
+            <div class="example-ar">ركض علي مباشرة إلى غرفة المعيشة وقفز على الأريكة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(30, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(30, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(30, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-31" data-id="31" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="bedroom" data-ar="غرفة النوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#31 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Bedroom</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbed.ruːm/</span>
+                <span>• بِدْرُوم</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-31" onclick="toggleFav(31)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غرفة النوم</div>
+          <div class="example-box">
+            <div class="example-en en">"The bedroom has plenty of natural sunlight."</div>
+            <div class="example-ar">غرفة النوم يدخلها الكثير من ضوء الشمس الطبيعي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(31, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(31, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(31, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-32" data-id="32" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="kitchen" data-ar="المطبخ">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#32 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Kitchen</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkɪtʃ.ən/</span>
+                <span>• كِتْشِن</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-32" onclick="toggleFav(32)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">المطبخ</div>
+          <div class="example-box">
+            <div class="example-en en">"Omar checked the kitchen and found an empty fridge."</div>
+            <div class="example-ar">تفقّد عمر المطبخ ووجد ثلاجة فارغة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(32, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(32, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(32, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-33" data-id="33" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="bathroom" data-ar="الحمام / دورة المياه">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#33 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Bathroom</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbɑːθ.ruːm/</span>
+                <span>• بَاثْرُوم</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-33" onclick="toggleFav(33)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الحمام / دورة المياه</div>
+          <div class="example-box">
+            <div class="example-en en">"The friendly neighbor helped fix the bathroom sink."</div>
+            <div class="example-ar">ساعد الجار الودود في إصلاح حوض الحمام.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(33, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(33, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(33, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-34" data-id="34" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="dining room" data-ar="غرفة الطعام">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#34 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Dining room</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈdaɪ.nɪŋ ruːm/</span>
+                <span>• دَايْنِنْڠ رُوم</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-34" onclick="toggleFav(34)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غرفة الطعام</div>
+          <div class="example-box">
+            <div class="example-en en">"We gather in the dining room for family dinners."</div>
+            <div class="example-ar">نجتمع في غرفة الطعام لتناول عشاء العائلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(34, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(34, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(34, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-35" data-id="35" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="study" data-ar="غرفة الدراسة / المكتب المنزلي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#35 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Study</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈstʌd.i/</span>
+                <span>• سْتَدِي</span>
+              </div>
+              <div class="silent-note">💡 تُقال أيضاً: Study room</div>
+            </div>
+            <button class="fav-btn" id="fav-35" onclick="toggleFav(35)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غرفة الدراسة / المكتب المنزلي</div>
+          <div class="example-box">
+            <div class="example-en en">"They carried the heavy bookshelf into the study."</div>
+            <div class="example-ar">حملوا رف الكتب الثقيل إلى غرفة الدراسة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(35, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(35, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(35, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-36" data-id="36" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="balcony" data-ar="شرفة / بلكونة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#36 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Balcony</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbæl.kə.ni/</span>
+                <span>• بَالْكَنِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-36" onclick="toggleFav(36)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">شرفة / بلكونة</div>
+          <div class="example-box">
+            <div class="example-en en">"We love drinking morning coffee out on the balcony."</div>
+            <div class="example-ar">نحب شرب قهوة الصباح في الشرفة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(36, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(36, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(36, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-37" data-id="37" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="garage" data-ar="المرآب / الكراج">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#37 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Garage</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɡəˈrɑːʒ/</span>
+                <span>• ڠَرَاج</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /ˈɡær.ɑːʒ/</div>
+            </div>
+            <button class="fav-btn" id="fav-37" onclick="toggleFav(37)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">المرآب / الكراج</div>
+          <div class="example-box">
+            <div class="example-en en">"There was a messy pile of moving boxes in the garage."</div>
+            <div class="example-ar">كانت هناك كومة فوضوية من صناديق النقل في المرآب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(37, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(37, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(37, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-38" data-id="38" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="corridor" data-ar="ممر داخلي / رواق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#38 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Corridor</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkɒr.ɪ.dɔːr/</span>
+                <span>• كُورِدُور</span>
+              </div>
+              <div class="silent-note">💡 مرادف شائع: Hallway</div>
+            </div>
+            <button class="fav-btn" id="fav-38" onclick="toggleFav(38)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ممر داخلي / رواق</div>
+          <div class="example-box">
+            <div class="example-en en">"The bedrooms are at the end of the corridor."</div>
+            <div class="example-ar">غرف النوم في نهاية الممر الداخلي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(38, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(38, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(38, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-39" data-id="39" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="attic" data-ar="العلّية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#39 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Attic</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈæt.ɪk/</span>
+                <span>• أَتِك</span>
+              </div>
+              <div class="silent-note">💡 المساحة أسفل السقف المائل</div>
+            </div>
+            <button class="fav-btn" id="fav-39" onclick="toggleFav(39)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">العلّية</div>
+          <div class="example-box">
+            <div class="example-en en">"They stored old photo albums up in the attic."</div>
+            <div class="example-ar">خزّنوا ألبومات الصور القديمة في العلّية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(39, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(39, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(39, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-40" data-id="40" data-lesson="home" data-cat="غرف وأقسام المنزل" data-word="basement" data-ar="القبو / البدروم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#40 • غرف وأقسام المنزل</div>
+              <div class="word-title en">Basement</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbeɪs.mənt/</span>
+                <span>• بَيْسْمِنْت</span>
+              </div>
+              <div class="silent-note">💡 غرفة أسفل الدور الأرضي</div>
+            </div>
+            <button class="fav-btn" id="fav-40" onclick="toggleFav(40)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">القبو / البدروم</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali heard strange noises coming from the basement."</div>
+            <div class="example-ar">سمع علي أصواتاً غريبة قادمة من القبو.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(40, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(40, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(40, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-41" data-id="41" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="sofa" data-ar="أريكة / كنبة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#41 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">Sofa</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈsoʊ.fə/</span>
+                <span>• سُوفَا</span>
+              </div>
+              <div class="silent-note">💡 مرادف أمريكي: Couch</div>
+            </div>
+            <button class="fav-btn" id="fav-41" onclick="toggleFav(41)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أريكة / كنبة</div>
+          <div class="example-box">
+            <div class="example-en en">"This wide sofa is comfortable enough for the whole family."</div>
+            <div class="example-ar">هذه الأريكة الواسعة مريحة بما يكفي لجميع أفراد العائلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(41, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(41, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(41, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-42" data-id="42" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="armchair" data-ar="كرسي بذراعين">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#42 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">Armchair</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈɑːrm.tʃeər/</span>
+                <span>• آرْمْتْشِير</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-42" onclick="toggleFav(42)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كرسي بذراعين</div>
+          <div class="example-box">
+            <div class="example-en en">"He sat in the cozy armchair with a good book."</div>
+            <div class="example-ar">جلس في الكرسي المريح ذي الذراعين ومعه كتاب ممتع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(42, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(42, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(42, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-43" data-id="43" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="coffee table" data-ar="طاولة القهوة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#43 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">Coffee table</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkɒf.i ˌteɪ.bəl/</span>
+                <span>• كُوفِي تَيْبُل</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-43" onclick="toggleFav(43)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طاولة القهوة</div>
+          <div class="example-box">
+            <div class="example-en en">"She placed the dessert tray on the coffee table."</div>
+            <div class="example-ar">وضعت صينية الحلوى على طاولة القهوة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(43, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(43, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(43, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-44" data-id="44" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="tv stand" data-ar="طاولة / حامل التلفاز">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#44 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">TV stand</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌtiːˈviː stænd/</span>
+                <span>• تِي ڤِي سْتَانْد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-44" onclick="toggleFav(44)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طاولة / حامل التلفاز</div>
+          <div class="example-box">
+            <div class="example-en en">"We bought a modern wooden TV stand for the living room."</div>
+            <div class="example-ar">اشترينا طاولة تلفاز خشبية عصرية لغرفة المعيشة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(44, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(44, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(44, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-45" data-id="45" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="bookshelf" data-ar="رف كتب / مكتبة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#45 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">Bookshelf</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbʊk.ʃelf/</span>
+                <span>• بُوكْشِلْف</span>
+              </div>
+              <div class="silent-note">💡 الجمع: Bookshelves</div>
+            </div>
+            <button class="fav-btn" id="fav-45" onclick="toggleFav(45)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رف كتب / مكتبة</div>
+          <div class="example-box">
+            <div class="example-en en">"Her bookshelf is organized neatly by color."</div>
+            <div class="example-ar">رف كتبها مرتّب بدقة حسب الألوان.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(45, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(45, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(45, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-46" data-id="46" data-lesson="home" data-cat="أثاث غرفة المعيشة" data-word="carpet" data-ar="سجادة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#46 • أثاث غرفة المعيشة</div>
+              <div class="word-title en">Carpet</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkɑːr.pɪt/</span>
+                <span>• كَارْبِت</span>
+              </div>
+              <div class="silent-note">💡 السجادة الصغيرة تُسمى Rug</div>
+            </div>
+            <button class="fav-btn" id="fav-46" onclick="toggleFav(46)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سجادة</div>
+          <div class="example-box">
+            <div class="example-en en">"A cozy carpet makes the living room feel warm."</div>
+            <div class="example-ar">السجادة المريحة تمنح غرفة المعيشة إحساساً بالدفء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(46, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(46, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(46, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-47" data-id="47" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="bed" data-ar="سرير">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#47 • أثاث غرفة النوم</div>
+              <div class="word-title en">Bed</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/bed/</span>
+                <span>• بِد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-47" onclick="toggleFav(47)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سرير</div>
+          <div class="example-box">
+            <div class="example-en en">"Make your bed every morning to start the day fresh."</div>
+            <div class="example-ar">رتّب سريرك كل صباح لتبدأ يومك بنشاط.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(47, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(47, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(47, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-48" data-id="48" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="wardrobe" data-ar="خزانة ملابس / دولاب">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#48 • أثاث غرفة النوم</div>
+              <div class="word-title en">Wardrobe</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈwɔːr.droʊb/</span>
+                <span>• وُورْدْرُوب</span>
+              </div>
+              <div class="silent-note">💡 أمريكي: Closet</div>
+            </div>
+            <button class="fav-btn" id="fav-48" onclick="toggleFav(48)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خزانة ملابس / دولاب</div>
+          <div class="example-box">
+            <div class="example-en en">"Emma admired the spacious wardrobe in the bedroom."</div>
+            <div class="example-ar">أُعجبت إيما بخزانة الملابس الواسعة في غرفة النوم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(48, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(48, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(48, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-49" data-id="49" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="dresser" data-ar="تسريحة / خزانة بأدراج">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#49 • أثاث غرفة النوم</div>
+              <div class="word-title en">Dresser</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈdres.ər/</span>
+                <span>• دْرِسَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-49" onclick="toggleFav(49)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تسريحة / خزانة بأدراج</div>
+          <div class="example-box">
+            <div class="example-en en">"She arranged her perfumes neatly on the dresser."</div>
+            <div class="example-ar">رتّبت عطورها بعناية على التسريحة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(49, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(49, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(49, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-50" data-id="50" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="pillow" data-ar="وسادة / مخدة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#50 • أثاث غرفة النوم</div>
+              <div class="word-title en">Pillow</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈpɪl.oʊ/</span>
+                <span>• بِلُو</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-50" onclick="toggleFav(50)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">وسادة / مخدة</div>
+          <div class="example-box">
+            <div class="example-en en">"Sarah held up a soft pillow for a pillow fight."</div>
+            <div class="example-ar">رفعت سارة وسادة ناعمة لمعركة الوسائد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(50, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(50, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(50, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-51" data-id="51" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="blanket" data-ar="بطانية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#51 • أثاث غرفة النوم</div>
+              <div class="word-title en">Blanket</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈblæŋ.kɪt/</span>
+                <span>• بْلَانْكِت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-51" onclick="toggleFav(51)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بطانية</div>
+          <div class="example-box">
+            <div class="example-en en">"Keep a warm blanket on the bed for cold nights."</div>
+            <div class="example-ar">احتفظ ببطانية دافئة على السرير لليالي الباردة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(51, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(51, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(51, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-52" data-id="52" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="lamp" data-ar="مصباح / أباجورة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#52 • أثاث غرفة النوم</div>
+              <div class="word-title en">Lamp</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/læmp/</span>
+                <span>• لَامْب</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-52" onclick="toggleFav(52)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مصباح / أباجورة</div>
+          <div class="example-box">
+            <div class="example-en en">"Turn on the bedside lamp when reading at night."</div>
+            <div class="example-ar">شغّل المصباح الجانبي عند القراءة ليلاً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(52, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(52, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(52, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-53" data-id="53" data-lesson="home" data-cat="أثاث غرفة النوم" data-word="nightstand" data-ar="طاولة جانبية / كومودينو">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#53 • أثاث غرفة النوم</div>
+              <div class="word-title en">Nightstand</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈnaɪt.stænd/</span>
+                <span>• نَايْتْسْتَانْد</span>
+              </div>
+              <div class="silent-note">💡 حرفا GH صامتان</div>
+            </div>
+            <button class="fav-btn" id="fav-53" onclick="toggleFav(53)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طاولة جانبية / كومودينو</div>
+          <div class="example-box">
+            <div class="example-en en">"I leave my glasses and phone on the nightstand."</div>
+            <div class="example-ar">أترك نظارتي وهاتفي على الطاولة الجانبية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(53, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(53, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(53, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-54" data-id="54" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="cupboard" data-ar="خزانة / دولاب مطبخ">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#54 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Cupboard</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkʌb.ərd/</span>
+                <span>• كَبَرْد</span>
+              </div>
+              <div class="silent-note">💡 حرف P صامت</div>
+            </div>
+            <button class="fav-btn" id="fav-54" onclick="toggleFav(54)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خزانة / دولاب مطبخ</div>
+          <div class="example-box">
+            <div class="example-en en">"The cups and plates are in the top kitchen cupboard."</div>
+            <div class="example-ar">الأكواب والصحون في خزانة المطبخ العلوية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(54, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(54, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(54, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-55" data-id="55" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="counter" data-ar="سطح المطبخ (الرخامة)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#55 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Counter</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkaʊn.tər/</span>
+                <span>• كَاوْنْتَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-55" onclick="toggleFav(55)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سطح المطبخ (الرخامة)</div>
+          <div class="example-box">
+            <div class="example-en en">"Wipe down the kitchen counter after cooking."</div>
+            <div class="example-ar">امسح سطح المطبخ بعد الانتهاء من الطبخ.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(55, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(55, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(55, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-56" data-id="56" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="sink" data-ar="حوض (مطبخ أو حمام)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#56 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Sink</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/sɪŋk/</span>
+                <span>• سِنْك</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-56" onclick="toggleFav(56)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حوض (مطبخ أو حمام)</div>
+          <div class="example-box">
+            <div class="example-en en">"Please rinse the dishes in the kitchen sink."</div>
+            <div class="example-ar">يرجى شطف الأطباق في حوض المطبخ.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(56, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(56, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(56, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-57" data-id="57" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="fridge" data-ar="ثلاجة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#57 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Fridge</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/frɪdʒ/</span>
+                <span>• فْرِدْج</span>
+              </div>
+              <div class="silent-note">💡 اختصار Refrigerator</div>
+            </div>
+            <button class="fav-btn" id="fav-57" onclick="toggleFav(57)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ثلاجة</div>
+          <div class="example-box">
+            <div class="example-en en">"Put the fresh milk back in the fridge."</div>
+            <div class="example-ar">أعِد الحليب الطازج إلى الثلاجة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(57, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(57, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(57, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-58" data-id="58" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="stove" data-ar="موقد / بوتاجاز">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#58 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Stove</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/stoʊv/</span>
+                <span>• سْتُوڤ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-58" onclick="toggleFav(58)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">موقد / بوتاجاز</div>
+          <div class="example-box">
+            <div class="example-en en">"The stove in the new apartment was dusty at first."</div>
+            <div class="example-ar">كان الموقد في الشقة الجديدة مغبّراً في البداية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(58, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(58, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(58, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-59" data-id="59" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="chair" data-ar="كرسي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#59 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Chair</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/tʃeər/</span>
+                <span>• تْشِير</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-59" onclick="toggleFav(59)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كرسي</div>
+          <div class="example-box">
+            <div class="example-en en">"Pull up a chair and join us at the table."</div>
+            <div class="example-ar">اسحب كرسياً وانضم إلينا على الطاولة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(59, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(59, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(59, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-60" data-id="60" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="table" data-ar="طاولة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#60 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Table</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈteɪ.bəl/</span>
+                <span>• تَيْبُل</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-60" onclick="toggleFav(60)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">طاولة</div>
+          <div class="example-box">
+            <div class="example-en en">"They set the dining table for their guests."</div>
+            <div class="example-ar">جهّزوا طاولة الطعام لضيوفهم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(60, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(60, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(60, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-61" data-id="61" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="shower" data-ar="دُش / مرش استحمام">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#61 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Shower</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈʃaʊ.ər/</span>
+                <span>• شَاوَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-61" onclick="toggleFav(61)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">دُش / مرش استحمام</div>
+          <div class="example-box">
+            <div class="example-en en">"By the end of the day, the apartment had a working shower."</div>
+            <div class="example-ar">بحلول نهاية اليوم، كان في الشقة دُش يعمل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(61, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(61, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(61, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-62" data-id="62" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="bathtub" data-ar="حوض الاستحمام (بانيو)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#62 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Bathtub</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbɑːθ.tʌb/</span>
+                <span>• بَاثْتَب</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-62" onclick="toggleFav(62)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حوض الاستحمام (بانيو)</div>
+          <div class="example-box">
+            <div class="example-en en">"A hot soak in the bathtub helps you relax."</div>
+            <div class="example-ar">الاسترخاء في حوض استحمام دافئ يساعد على الراحة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(62, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(62, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(62, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-63" data-id="63" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="mirror" data-ar="مرآة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#63 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Mirror</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈmɪr.ər/</span>
+                <span>• مِرَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-63" onclick="toggleFav(63)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مرآة</div>
+          <div class="example-box">
+            <div class="example-en en">"There is a large round mirror above the bathroom sink."</div>
+            <div class="example-ar">توجد مرآة دائرية كبيرة فوق حوض الحمام.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(63, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(63, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(63, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-64" data-id="64" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="towel" data-ar="منشفة / فوطة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#64 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Towel</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtaʊ.əl/</span>
+                <span>• تَاوُل</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-64" onclick="toggleFav(64)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">منشفة / فوطة</div>
+          <div class="example-box">
+            <div class="example-en en">"Always keep fresh, clean towels for guests."</div>
+            <div class="example-ar">احتفظ دائماً بمناشف نظيفة ومنعشة للضيوف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(64, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(64, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(64, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-65" data-id="65" data-lesson="home" data-cat="أدوات المطبخ والحمام" data-word="shelf" data-ar="رفّ">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#65 • أدوات المطبخ والحمام</div>
+              <div class="word-title en">Shelf</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ʃelf/</span>
+                <span>• شِلْف</span>
+              </div>
+              <div class="silent-note">💡 الجمع: Shelves</div>
+            </div>
+            <button class="fav-btn" id="fav-65" onclick="toggleFav(65)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رفّ</div>
+          <div class="example-box">
+            <div class="example-en en">"She placed her indoor plant on the sunny shelf."</div>
+            <div class="example-ar">وضعت نبتتها المنزلية على الرف المشمس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(65, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(65, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(65, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-66" data-id="66" data-lesson="home" data-cat="فروقات ومصطلح الدرس" data-word="house" data-ar="منزل (كمبنى)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#66 • فروقات ومصطلح الدرس</div>
+              <div class="word-title en">House</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/haʊs/</span>
+                <span>• هَاوْس</span>
+              </div>
+              <div class="silent-note">💡 المبنى المادي (جدران وسقف)</div>
+            </div>
+            <button class="fav-btn" id="fav-66" onclick="toggleFav(66)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">منزل (كمبنى)</div>
+          <div class="example-box">
+            <div class="example-en en">"They bought a two-story house near the park."</div>
+            <div class="example-ar">اشتروا منزلاً من طابقين بالقرب من الحديقة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(66, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(66, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(66, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-67" data-id="67" data-lesson="home" data-cat="فروقات ومصطلح الدرس" data-word="home" data-ar="بيت / وطن (شعور بالانتماء)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#67 • فروقات ومصطلح الدرس</div>
+              <div class="word-title en">Home</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/hoʊm/</span>
+                <span>• هُوم</span>
+              </div>
+              <div class="silent-note">💡 المكان الذي تشعر فيه بالأمان والانتماء</div>
+            </div>
+            <button class="fav-btn" id="fav-67" onclick="toggleFav(67)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بيت / وطن (شعور بالانتماء)</div>
+          <div class="example-box">
+            <div class="example-en en">"Ali smiled and said, &#x27;Now this feels like home.&#x27;"</div>
+            <div class="example-ar">ابتسم علي وقال: &#x27;الآن أشعر وكأنه بيتي حقاً.&#x27;</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(67, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(67, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(67, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-68" data-id="68" data-lesson="home" data-cat="فروقات ومصطلح الدرس" data-word="clean" data-ar="نظيف / ينظّف">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#68 • فروقات ومصطلح الدرس</div>
+              <div class="word-title en">Clean</div>
+              <div class="ipa">
+                <span class="pos en">adj / verb</span>
+                <span class="en">/kliːn/</span>
+                <span>• كْلِين</span>
+              </div>
+              <div class="silent-note">💡 خالي من الأوساخ والغبار</div>
+            </div>
+            <button class="fav-btn" id="fav-68" onclick="toggleFav(68)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نظيف / ينظّف</div>
+          <div class="example-box">
+            <div class="example-en en">"The kitchen floor is spotless and clean."</div>
+            <div class="example-ar">أرضية المطبخ لامعة ونظيفة تماماً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(68, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(68, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(68, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-69" data-id="69" data-lesson="home" data-cat="فروقات ومصطلح الدرس" data-word="tidy" data-ar="مرتّب / منظّم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#69 • فروقات ومصطلح الدرس</div>
+              <div class="word-title en">Tidy</div>
+              <div class="ipa">
+                <span class="pos en">adj / verb</span>
+                <span class="en">/ˈtaɪ.di/</span>
+                <span>• تَايْدِي</span>
+              </div>
+              <div class="silent-note">💡 كل شيء في مكانه (مرتّب)</div>
+            </div>
+            <button class="fav-btn" id="fav-69" onclick="toggleFav(69)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مرتّب / منظّم</div>
+          <div class="example-box">
+            <div class="example-en en">"A room can be clean, yet still not tidy."</div>
+            <div class="example-ar">قد تكون الغرفة نظيفة، لكنها لا تزال غير مرتبة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(69, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(69, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(69, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-70" data-id="70" data-lesson="home" data-cat="فروقات ومصطلح الدرس" data-word="everything but the kitchen sink" data-ar="كل ما يمكن تخيّله (مبالغة في الحشد)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#70 • فروقات ومصطلح الدرس</div>
+              <div class="word-title en">Everything but the kitchen sink</div>
+              <div class="ipa">
+                <span class="pos en">idiom</span>
+                <span class="en">/ˈev.ri.θɪŋ bʌt ðə ˈkɪtʃ.ən sɪŋk/</span>
+                <span>• إڤْرِيثِنْڠ بَت ذَ كِتْشِن سِنْك</span>
+              </div>
+              <div class="silent-note">💡 تعبير مجازي</div>
+            </div>
+            <button class="fav-btn" id="fav-70" onclick="toggleFav(70)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كل ما يمكن تخيّله (مبالغة في الحشد)</div>
+          <div class="example-box">
+            <div class="example-en en">"It&#x27;s a two-day trip, yet she packed everything but the kitchen sink!"</div>
+            <div class="example-ar">إنها رحلة ليومين فقط، ومع ذلك حزمت كل ما يمكن تخيّله!</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(70, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(70, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(70, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const vocab = [{"id": 1, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Aisle", "pos": "noun", "ipa": "/aɪl/", "arPron": "آيْل", "note": "حرف S صامت (ممر بين رفوف)", "ar": "ممر المتجر", "exEn": "You can find the pasta in aisle four.", "exAr": "يمكنك إيجاد المعكرونة في الممر رقم أربعة."}, {"id": 2, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Lane", "pos": "noun", "ipa": "/leɪn/", "arPron": "لَيْن", "note": "ممر بخطوط (مرور / كاشير / سباحة)", "ar": "مسار / حارة", "exEn": "Please stay in the left lane while driving.", "exAr": "يرجى البقاء في المسار الأيسر أثناء القيادة."}, {"id": 3, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Express lane", "pos": "noun", "ipa": "/ɪkˈspres leɪn/", "arPron": "إكْسْبْرِس لَيْن", "note": "لعدد قليل من المشتريات", "ar": "المسار السريع (عند الدفع)", "exEn": "Ali stepped into the express lane with his small basket.", "exAr": "توجّه علي إلى المسار السريع بسلته الصغيرة."}, {"id": 4, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Bakery", "pos": "noun", "ipa": "/ˈbeɪ.kər.i/", "arPron": "بَيْكَرِي", "note": "", "ar": "مخبز", "exEn": "The warm smell of fresh bread came from the bakery.", "exAr": "فاحت رائحة الخبز الطازج الدافئ من المخبز."}, {"id": 5, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Checkout", "pos": "noun", "ipa": "/ˈtʃek.aʊt/", "arPron": "تْشِك آوْت", "note": "كفعل منفصل: Check out (يدفع ويخرج)", "ar": "نقطة / مكان الدفع", "exEn": "The queue at the checkout was very long today.", "exAr": "كان الطابور عند نقطة الدفع طويلاً جداً اليوم."}, {"id": 6, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Cashier", "pos": "noun", "ipa": "/kæʃˈɪər/", "arPron": "كَاشِير", "note": "", "ar": "أمين الصندوق / الكاشير", "exEn": "James the cashier scanned all the items quickly.", "exAr": "قام الكاشير جيمس بمسح جميع الأغراض بسرعة."}, {"id": 7, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Customer", "pos": "noun", "ipa": "/ˈkʌs.tə.mər/", "arPron": "كَسْتَمَر", "note": "", "ar": "زبون / عميل", "exEn": "Another customer reached for the last bottle of milk.", "exAr": "مدّ زبون آخر يده لأخذ آخر زجاجة حليب."}, {"id": 8, "lesson": "supermarket", "cat": "ممرات وأقسام السوبر ماركت", "word": "Queue / Line", "pos": "noun", "ipa": "/kjuː/ • /laɪn/", "arPron": "كْيُو / لَايْن", "note": "بريطاني: Queue | أمريكي: Line", "ar": "طابور / صف انتظار", "exEn": "We waited in the queue for ten minutes.", "exAr": "انتظرنا في الطابور لمدة عشر دقائق."}, {"id": 9, "lesson": "supermarket", "cat": "العربات والأكياس", "word": "Trolley / Cart", "pos": "noun", "ipa": "/ˈtrɒl.i/ • /kɑːrt/", "arPron": "تْرُولِي / كَارْت", "note": "بريطاني: Trolley | أمريكي: Cart", "ar": "عربة التسوق", "exEn": "Ali pushed his empty trolley into the supermarket.", "exAr": "دفع علي عربة التسوق الفارغة إلى داخل السوبر ماركت."}, {"id": 10, "lesson": "supermarket", "cat": "العربات والأكياس", "word": "Basket", "pos": "noun", "ipa": "/ˈbæs.kɪt/", "arPron": "بَاسْكِت", "note": "", "ar": "سلة التسوق", "exEn": "Grab a basket if you only need a few things.", "exAr": "خذ سلة إذا كنت تحتاج بضعة أغراض فقط."}, {"id": 11, "lesson": "supermarket", "cat": "العربات والأكياس", "word": "Plastic bag", "pos": "noun", "ipa": "/ˈplæs.tɪk bæɡ/", "arPron": "بْلَاسْتِك بَاڠ", "note": "", "ar": "كيس بلاستيكي", "exEn": "He politely refused a plastic bag at checkout.", "exAr": "رفض الكيس البلاستيكي بأدب عند الدفع."}, {"id": 12, "lesson": "supermarket", "cat": "العربات والأكياس", "word": "Reusable bag", "pos": "noun", "ipa": "/ˌriːˈjuː.zə.bəl bæɡ/", "arPron": "رِيُوزَبُل بَاڠ", "note": "", "ar": "كيس قابل لإعادة الاستخدام", "exEn": "Bringing a reusable bag helps protect the environment.", "exAr": "إحضار كيس قابل لإعادة الاستخدام يساعد في حماية البيئة."}, {"id": 13, "lesson": "supermarket", "cat": "العربات والأكياس", "word": "Grocery list", "pos": "noun", "ipa": "/ˈɡroʊ.sər.i lɪst/", "arPron": "ڠْرُوسَرِي لِسْت", "note": "", "ar": "قائمة المشتريات / البقالة", "exEn": "Writing a grocery list keeps you from forgetting items.", "exAr": "كتابة قائمة المشتريات تمنعك من نسيان الأغراض."}, {"id": 14, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Fresh produce", "pos": "noun", "ipa": "/freʃ ˈprɒd.juːs/", "arPron": "فْرِش بْرُودْيُوس", "note": "النبر على المقطع الأول كاسم", "ar": "خضروات وفواكه طازجة", "exEn": "He picked up fresh produce like bananas and tomatoes.", "exAr": "اختار خضروات وفواكه طازجة مثل الموز والطماطم."}, {"id": 15, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Dairy products", "pos": "noun (plural)", "ipa": "/ˈdeə.ri ˈprɒd.ʌkts/", "arPron": "دِيرِي بْرُودَكْتْس", "note": "", "ar": "منتجات الألبان", "exEn": "Milk, yogurt, and cheese are all dairy products.", "exAr": "الحليب والزبادي والجبن كلها من منتجات الألبان."}, {"id": 16, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Frozen food", "pos": "noun", "ipa": "/ˈfroʊ.zən fuːd/", "arPron": "فْرُوزِن فُود", "note": "التصريف الثالث من Freeze", "ar": "طعام مجمّد", "exEn": "Ali hurried to the frozen food section for pizza.", "exAr": "أسرع علي إلى قسم الأطعمة المجمدة لأخذ بيتزا."}, {"id": 17, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Canned food", "pos": "noun", "ipa": "/kænd fuːd/", "arPron": "كَانْد فُود", "note": "", "ar": "طعام معلّب", "exEn": "The canned food was neatly arranged on the shelves.", "exAr": "كانت الأطعمة المعلّبة مرتبة بدقة على الرفوف."}, {"id": 18, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Organic", "pos": "adj", "ipa": "/ɔːrˈɡæn.ɪk/", "arPron": "أُورْڠَانِك", "note": "بدون مبيدات أو مواد كيميائية", "ar": "عضوي / طبيعي", "exEn": "She prefers buying organic apples and vegetables.", "exAr": "هي تفضّل شراء التفاح والخضروات العضوية."}, {"id": 19, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Imported goods", "pos": "noun (plural)", "ipa": "/ɪmˈpɔːr.tɪd ɡʊdz/", "arPron": "إمْبُورْتِد ڠُودْز", "note": "", "ar": "بضائع مستوردة", "exEn": "Imported goods are often slightly more expensive.", "exAr": "البضائع المستوردة غالباً ما تكون أغلى قليلاً."}, {"id": 20, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Brand", "pos": "noun", "ipa": "/brænd/", "arPron": "بْرَانْد", "note": "", "ar": "علامة تجارية / ماركة", "exEn": "He chose his favorite brand of canned beans.", "exAr": "اختار علامته التجارية المفضلة من الفاصولياء المعلبة."}, {"id": 21, "lesson": "supermarket", "cat": "الأطعمة والمنتجات", "word": "Packaging", "pos": "noun", "ipa": "/ˈpæk.ɪ.dʒɪŋ/", "arPron": "بَاكِجِنْڠ", "note": "", "ar": "تغليف / عبوة", "exEn": "The food was tasty, but the packaging was hard to open.", "exAr": "كان الطعام لذيذاً، لكن التغليف كان صعب الفتح."}, {"id": 22, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Discount", "pos": "noun", "ipa": "/ˈdɪs.kaʊnt/", "arPron": "دِسْكَاوْنْت", "note": "", "ar": "خصم / تخفيض", "exEn": "He grabbed a box with a bright discount sticker.", "exAr": "التقط علبة عليها ملصق خصم واضح."}, {"id": 23, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Bargain", "pos": "noun", "ipa": "/ˈbɑːr.ɡɪn/", "arPron": "بَارْڠِن", "note": "سعر ممتاز أقل من المعتاد", "ar": "صفقة رابحة / لقطة", "exEn": "Ali was sure he had found the best bargain of the week.", "exAr": "كان علي متأكداً أنه وجد أفضل صفقة في الأسبوع."}, {"id": 24, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Price tag", "pos": "noun", "ipa": "/ˈpraɪs tæɡ/", "arPron": "بْرَايْس تَاڠ", "note": "", "ar": "بطاقة السعر", "exEn": "Always check the price tag on the shelf before buying.", "exAr": "تحقّق دائماً من بطاقة السعر على الرف قبل الشراء."}, {"id": 25, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Barcode", "pos": "noun", "ipa": "/ˈbɑːr.koʊd/", "arPron": "بَارْكُود", "note": "", "ar": "الباركود (الرمز الشريطي)", "exEn": "The scanner reads the barcode to show the price.", "exAr": "يقرأ الماسح الضوئي الباركود لإظهار السعر."}, {"id": 26, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Stock", "pos": "noun", "ipa": "/stɒk/", "arPron": "سْتُوك", "note": "متوفر: in stock | نفد: out of stock", "ar": "مخزون", "exEn": "Don't worry, we still have more milk in stock.", "exAr": "لا تقلق، لا يزال لدينا المزيد من الحليب في المخزون."}, {"id": 27, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Expiry date", "pos": "noun", "ipa": "/ɪkˈspaɪə.ri deɪt/", "arPron": "إكْسْبَايْرِي دَيْت", "note": "بريطاني | أمريكي: Expiration date", "ar": "تاريخ انتهاء الصلاحية", "exEn": "Check the expiry date before buying dairy products.", "exAr": "تحقّق من تاريخ انتهاء الصلاحية قبل شراء الألبان."}, {"id": 28, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Loyalty card", "pos": "noun", "ipa": "/ˈlɔɪ.əl.ti kɑːrd/", "arPron": "لُويَلْتِي كَارْد", "note": "لجمع نقاط الخصم", "ar": "بطاقة الولاء", "exEn": "He swiped his loyalty card to collect reward points.", "exAr": "مرّر بطاقة الولاء الخاصة به لجمع نقاط المكافآت."}, {"id": 29, "lesson": "supermarket", "cat": "الأسعار والمخزون والدفع", "word": "Receipt", "pos": "noun", "ipa": "/rɪˈsiːt/", "arPron": "رِسِيت", "note": "حرف P صامت", "ar": "إيصال الدفع", "exEn": "Keep your receipt in case you want to return an item.", "exAr": "احتفظ بالإيصال في حال أردت إرجاع أي غرض."}, {"id": 30, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Living room", "pos": "noun", "ipa": "/ˈlɪv.ɪŋ ruːm/", "arPron": "لِڤِنْڠ رُوم", "note": "", "ar": "غرفة المعيشة", "exEn": "Ali ran straight into the living room and jumped on the sofa.", "exAr": "ركض علي مباشرة إلى غرفة المعيشة وقفز على الأريكة."}, {"id": 31, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Bedroom", "pos": "noun", "ipa": "/ˈbed.ruːm/", "arPron": "بِدْرُوم", "note": "", "ar": "غرفة النوم", "exEn": "The bedroom has plenty of natural sunlight.", "exAr": "غرفة النوم يدخلها الكثير من ضوء الشمس الطبيعي."}, {"id": 32, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Kitchen", "pos": "noun", "ipa": "/ˈkɪtʃ.ən/", "arPron": "كِتْشِن", "note": "", "ar": "المطبخ", "exEn": "Omar checked the kitchen and found an empty fridge.", "exAr": "تفقّد عمر المطبخ ووجد ثلاجة فارغة."}, {"id": 33, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Bathroom", "pos": "noun", "ipa": "/ˈbɑːθ.ruːm/", "arPron": "بَاثْرُوم", "note": "", "ar": "الحمام / دورة المياه", "exEn": "The friendly neighbor helped fix the bathroom sink.", "exAr": "ساعد الجار الودود في إصلاح حوض الحمام."}, {"id": 34, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Dining room", "pos": "noun", "ipa": "/ˈdaɪ.nɪŋ ruːm/", "arPron": "دَايْنِنْڠ رُوم", "note": "", "ar": "غرفة الطعام", "exEn": "We gather in the dining room for family dinners.", "exAr": "نجتمع في غرفة الطعام لتناول عشاء العائلة."}, {"id": 35, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Study", "pos": "noun", "ipa": "/ˈstʌd.i/", "arPron": "سْتَدِي", "note": "تُقال أيضاً: Study room", "ar": "غرفة الدراسة / المكتب المنزلي", "exEn": "They carried the heavy bookshelf into the study.", "exAr": "حملوا رف الكتب الثقيل إلى غرفة الدراسة."}, {"id": 36, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Balcony", "pos": "noun", "ipa": "/ˈbæl.kə.ni/", "arPron": "بَالْكَنِي", "note": "", "ar": "شرفة / بلكونة", "exEn": "We love drinking morning coffee out on the balcony.", "exAr": "نحب شرب قهوة الصباح في الشرفة."}, {"id": 37, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Garage", "pos": "noun", "ipa": "/ɡəˈrɑːʒ/", "arPron": "ڠَرَاج", "note": "بريطاني: /ˈɡær.ɑːʒ/", "ar": "المرآب / الكراج", "exEn": "There was a messy pile of moving boxes in the garage.", "exAr": "كانت هناك كومة فوضوية من صناديق النقل في المرآب."}, {"id": 38, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Corridor", "pos": "noun", "ipa": "/ˈkɒr.ɪ.dɔːr/", "arPron": "كُورِدُور", "note": "مرادف شائع: Hallway", "ar": "ممر داخلي / رواق", "exEn": "The bedrooms are at the end of the corridor.", "exAr": "غرف النوم في نهاية الممر الداخلي."}, {"id": 39, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Attic", "pos": "noun", "ipa": "/ˈæt.ɪk/", "arPron": "أَتِك", "note": "المساحة أسفل السقف المائل", "ar": "العلّية", "exEn": "They stored old photo albums up in the attic.", "exAr": "خزّنوا ألبومات الصور القديمة في العلّية."}, {"id": 40, "lesson": "home", "cat": "غرف وأقسام المنزل", "word": "Basement", "pos": "noun", "ipa": "/ˈbeɪs.mənt/", "arPron": "بَيْسْمِنْت", "note": "غرفة أسفل الدور الأرضي", "ar": "القبو / البدروم", "exEn": "Ali heard strange noises coming from the basement.", "exAr": "سمع علي أصواتاً غريبة قادمة من القبو."}, {"id": 41, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "Sofa", "pos": "noun", "ipa": "/ˈsoʊ.fə/", "arPron": "سُوفَا", "note": "مرادف أمريكي: Couch", "ar": "أريكة / كنبة", "exEn": "This wide sofa is comfortable enough for the whole family.", "exAr": "هذه الأريكة الواسعة مريحة بما يكفي لجميع أفراد العائلة."}, {"id": 42, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "Armchair", "pos": "noun", "ipa": "/ˈɑːrm.tʃeər/", "arPron": "آرْمْتْشِير", "note": "", "ar": "كرسي بذراعين", "exEn": "He sat in the cozy armchair with a good book.", "exAr": "جلس في الكرسي المريح ذي الذراعين ومعه كتاب ممتع."}, {"id": 43, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "Coffee table", "pos": "noun", "ipa": "/ˈkɒf.i ˌteɪ.bəl/", "arPron": "كُوفِي تَيْبُل", "note": "", "ar": "طاولة القهوة", "exEn": "She placed the dessert tray on the coffee table.", "exAr": "وضعت صينية الحلوى على طاولة القهوة."}, {"id": 44, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "TV stand", "pos": "noun", "ipa": "/ˌtiːˈviː stænd/", "arPron": "تِي ڤِي سْتَانْد", "note": "", "ar": "طاولة / حامل التلفاز", "exEn": "We bought a modern wooden TV stand for the living room.", "exAr": "اشترينا طاولة تلفاز خشبية عصرية لغرفة المعيشة."}, {"id": 45, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "Bookshelf", "pos": "noun", "ipa": "/ˈbʊk.ʃelf/", "arPron": "بُوكْشِلْف", "note": "الجمع: Bookshelves", "ar": "رف كتب / مكتبة", "exEn": "Her bookshelf is organized neatly by color.", "exAr": "رف كتبها مرتّب بدقة حسب الألوان."}, {"id": 46, "lesson": "home", "cat": "أثاث غرفة المعيشة", "word": "Carpet", "pos": "noun", "ipa": "/ˈkɑːr.pɪt/", "arPron": "كَارْبِت", "note": "السجادة الصغيرة تُسمى Rug", "ar": "سجادة", "exEn": "A cozy carpet makes the living room feel warm.", "exAr": "السجادة المريحة تمنح غرفة المعيشة إحساساً بالدفء."}, {"id": 47, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Bed", "pos": "noun", "ipa": "/bed/", "arPron": "بِد", "note": "", "ar": "سرير", "exEn": "Make your bed every morning to start the day fresh.", "exAr": "رتّب سريرك كل صباح لتبدأ يومك بنشاط."}, {"id": 48, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Wardrobe", "pos": "noun", "ipa": "/ˈwɔːr.droʊb/", "arPron": "وُورْدْرُوب", "note": "أمريكي: Closet", "ar": "خزانة ملابس / دولاب", "exEn": "Emma admired the spacious wardrobe in the bedroom.", "exAr": "أُعجبت إيما بخزانة الملابس الواسعة في غرفة النوم."}, {"id": 49, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Dresser", "pos": "noun", "ipa": "/ˈdres.ər/", "arPron": "دْرِسَر", "note": "", "ar": "تسريحة / خزانة بأدراج", "exEn": "She arranged her perfumes neatly on the dresser.", "exAr": "رتّبت عطورها بعناية على التسريحة."}, {"id": 50, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Pillow", "pos": "noun", "ipa": "/ˈpɪl.oʊ/", "arPron": "بِلُو", "note": "", "ar": "وسادة / مخدة", "exEn": "Sarah held up a soft pillow for a pillow fight.", "exAr": "رفعت سارة وسادة ناعمة لمعركة الوسائد."}, {"id": 51, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Blanket", "pos": "noun", "ipa": "/ˈblæŋ.kɪt/", "arPron": "بْلَانْكِت", "note": "", "ar": "بطانية", "exEn": "Keep a warm blanket on the bed for cold nights.", "exAr": "احتفظ ببطانية دافئة على السرير لليالي الباردة."}, {"id": 52, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Lamp", "pos": "noun", "ipa": "/læmp/", "arPron": "لَامْب", "note": "", "ar": "مصباح / أباجورة", "exEn": "Turn on the bedside lamp when reading at night.", "exAr": "شغّل المصباح الجانبي عند القراءة ليلاً."}, {"id": 53, "lesson": "home", "cat": "أثاث غرفة النوم", "word": "Nightstand", "pos": "noun", "ipa": "/ˈnaɪt.stænd/", "arPron": "نَايْتْسْتَانْد", "note": "حرفا GH صامتان", "ar": "طاولة جانبية / كومودينو", "exEn": "I leave my glasses and phone on the nightstand.", "exAr": "أترك نظارتي وهاتفي على الطاولة الجانبية."}, {"id": 54, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Cupboard", "pos": "noun", "ipa": "/ˈkʌb.ərd/", "arPron": "كَبَرْد", "note": "حرف P صامت", "ar": "خزانة / دولاب مطبخ", "exEn": "The cups and plates are in the top kitchen cupboard.", "exAr": "الأكواب والصحون في خزانة المطبخ العلوية."}, {"id": 55, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Counter", "pos": "noun", "ipa": "/ˈkaʊn.tər/", "arPron": "كَاوْنْتَر", "note": "", "ar": "سطح المطبخ (الرخامة)", "exEn": "Wipe down the kitchen counter after cooking.", "exAr": "امسح سطح المطبخ بعد الانتهاء من الطبخ."}, {"id": 56, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Sink", "pos": "noun", "ipa": "/sɪŋk/", "arPron": "سِنْك", "note": "", "ar": "حوض (مطبخ أو حمام)", "exEn": "Please rinse the dishes in the kitchen sink.", "exAr": "يرجى شطف الأطباق في حوض المطبخ."}, {"id": 57, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Fridge", "pos": "noun", "ipa": "/frɪdʒ/", "arPron": "فْرِدْج", "note": "اختصار Refrigerator", "ar": "ثلاجة", "exEn": "Put the fresh milk back in the fridge.", "exAr": "أعِد الحليب الطازج إلى الثلاجة."}, {"id": 58, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Stove", "pos": "noun", "ipa": "/stoʊv/", "arPron": "سْتُوڤ", "note": "", "ar": "موقد / بوتاجاز", "exEn": "The stove in the new apartment was dusty at first.", "exAr": "كان الموقد في الشقة الجديدة مغبّراً في البداية."}, {"id": 59, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Chair", "pos": "noun", "ipa": "/tʃeər/", "arPron": "تْشِير", "note": "", "ar": "كرسي", "exEn": "Pull up a chair and join us at the table.", "exAr": "اسحب كرسياً وانضم إلينا على الطاولة."}, {"id": 60, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Table", "pos": "noun", "ipa": "/ˈteɪ.bəl/", "arPron": "تَيْبُل", "note": "", "ar": "طاولة", "exEn": "They set the dining table for their guests.", "exAr": "جهّزوا طاولة الطعام لضيوفهم."}, {"id": 61, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Shower", "pos": "noun", "ipa": "/ˈʃaʊ.ər/", "arPron": "شَاوَر", "note": "", "ar": "دُش / مرش استحمام", "exEn": "By the end of the day, the apartment had a working shower.", "exAr": "بحلول نهاية اليوم، كان في الشقة دُش يعمل."}, {"id": 62, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Bathtub", "pos": "noun", "ipa": "/ˈbɑːθ.tʌb/", "arPron": "بَاثْتَب", "note": "", "ar": "حوض الاستحمام (بانيو)", "exEn": "A hot soak in the bathtub helps you relax.", "exAr": "الاسترخاء في حوض استحمام دافئ يساعد على الراحة."}, {"id": 63, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Mirror", "pos": "noun", "ipa": "/ˈmɪr.ər/", "arPron": "مِرَر", "note": "", "ar": "مرآة", "exEn": "There is a large round mirror above the bathroom sink.", "exAr": "توجد مرآة دائرية كبيرة فوق حوض الحمام."}, {"id": 64, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Towel", "pos": "noun", "ipa": "/ˈtaʊ.əl/", "arPron": "تَاوُل", "note": "", "ar": "منشفة / فوطة", "exEn": "Always keep fresh, clean towels for guests.", "exAr": "احتفظ دائماً بمناشف نظيفة ومنعشة للضيوف."}, {"id": 65, "lesson": "home", "cat": "أدوات المطبخ والحمام", "word": "Shelf", "pos": "noun", "ipa": "/ʃelf/", "arPron": "شِلْف", "note": "الجمع: Shelves", "ar": "رفّ", "exEn": "She placed her indoor plant on the sunny shelf.", "exAr": "وضعت نبتتها المنزلية على الرف المشمس."}, {"id": 66, "lesson": "home", "cat": "فروقات ومصطلح الدرس", "word": "House", "pos": "noun", "ipa": "/haʊs/", "arPron": "هَاوْس", "note": "المبنى المادي (جدران وسقف)", "ar": "منزل (كمبنى)", "exEn": "They bought a two-story house near the park.", "exAr": "اشتروا منزلاً من طابقين بالقرب من الحديقة."}, {"id": 67, "lesson": "home", "cat": "فروقات ومصطلح الدرس", "word": "Home", "pos": "noun", "ipa": "/hoʊm/", "arPron": "هُوم", "note": "المكان الذي تشعر فيه بالأمان والانتماء", "ar": "بيت / وطن (شعور بالانتماء)", "exEn": "Ali smiled and said, 'Now this feels like home.'", "exAr": "ابتسم علي وقال: 'الآن أشعر وكأنه بيتي حقاً.'"}, {"id": 68, "lesson": "home", "cat": "فروقات ومصطلح الدرس", "word": "Clean", "pos": "adj / verb", "ipa": "/kliːn/", "arPron": "كْلِين", "note": "خالي من الأوساخ والغبار", "ar": "نظيف / ينظّف", "exEn": "The kitchen floor is spotless and clean.", "exAr": "أرضية المطبخ لامعة ونظيفة تماماً."}, {"id": 69, "lesson": "home", "cat": "فروقات ومصطلح الدرس", "word": "Tidy", "pos": "adj / verb", "ipa": "/ˈtaɪ.di/", "arPron": "تَايْدِي", "note": "كل شيء في مكانه (مرتّب)", "ar": "مرتّب / منظّم", "exEn": "A room can be clean, yet still not tidy.", "exAr": "قد تكون الغرفة نظيفة، لكنها لا تزال غير مرتبة."}, {"id": 70, "lesson": "home", "cat": "فروقات ومصطلح الدرس", "word": "Everything but the kitchen sink", "pos": "idiom", "ipa": "/ˈev.ri.θɪŋ bʌt ðə ˈkɪtʃ.ən sɪŋk/", "arPron": "إڤْرِيثِنْڠ بَت ذَ كِتْشِن سِنْك", "note": "تعبير مجازي", "ar": "كل ما يمكن تخيّله (مبالغة في الحشد)", "exEn": "It's a two-day trip, yet she packed everything but the kitchen sink!", "exAr": "إنها رحلة ليومين فقط، ومع ذلك حزمت كل ما يمكن تخيّله!"}];
+    let currentLesson = "all";
+    let currentCat = "الكل";
+    let accent = "en-US";
+    let favs = [];
+    let showFavOnly = false;
+    let autoPlaying = false;
+    let autoIndex = 0;
+
+    const banner = document.getElementById("ql-banner");
+    if (banner) banner.style.display = "none";
+
+    try {
+      favs = JSON.parse(localStorage.getItem("supermarket_home_favs") || "[]");
+    } catch (e) {
+      favs = [];
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("accent-us").classList.toggle("active", lang === "en-US");
+      document.getElementById("accent-gb").classList.toggle("active", lang === "en-GB");
+    }
+
+    function setLesson(lesson) {
+      currentLesson = lesson;
+      currentCat = "الكل";
+      document.getElementById("lesson-all").classList.toggle("active", lesson === "all");
+      document.getElementById("lesson-supermarket").classList.toggle("active", lesson === "supermarket");
+      document.getElementById("lesson-home").classList.toggle("active", lesson === "home");
+      renderTabs();
+      applyFilters();
+    }
+
+    function getWordForSpeech(word) {
+      if (word === "Trolley / Cart") return accent === "en-GB" ? "Trolley" : "Cart";
+      if (word === "Queue / Line") return accent === "en-GB" ? "Queue" : "Line";
+      return word;
+    }
+
+    function speakById(id, mode) {
+      const item = vocab.find(v => v.id === id);
+      if (!item) return;
+      const wordToRead = getWordForSpeech(item.word);
+      if (mode === "slow") speak(wordToRead, 0.55, id);
+      else if (mode === "normal") speak(wordToRead, 0.95, id);
+      else speak(item.exEn, 0.92, id);
+    }
+
+    function speak(text, rate, cardId, onEnd) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+      if (cardId) {
+        const el = document.getElementById("card-" + cardId);
+        if (el) el.classList.add("speaking");
+      }
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = accent;
+      utter.rate = rate || 0.95;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang === accent) || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (match) utter.voice = match;
+      utter.onend = () => {
+        document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function toggleFav(id) {
+      if (favs.includes(id)) favs = favs.filter(x => x !== id);
+      else favs.push(id);
+      try { localStorage.setItem("supermarket_home_favs", JSON.stringify(favs)); } catch (e) {}
+      syncFavUI();
+      applyFilters();
+    }
+
+    function syncFavUI() {
+      document.getElementById("fav-count").textContent = favs.length;
+      vocab.forEach(item => {
+        const btn = document.getElementById("fav-" + item.id);
+        if (btn) btn.classList.toggle("active", favs.includes(item.id));
+      });
+    }
+
+    function toggleFavFilter() {
+      showFavOnly = !showFavOnly;
+      document.getElementById("fav-filter").classList.toggle("active", showFavOnly);
+      applyFilters();
+    }
+
+    function getLessonItems() {
+      return vocab.filter(item => currentLesson === "all" || item.lesson === currentLesson);
+    }
+
+    function selectCategory(idx) {
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      currentCat = cats[idx] || "الكل";
+      renderTabs();
+      applyFilters();
+    }
+
+    function getVisibleItems() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      return vocab.filter(item => {
+        const matchLesson = currentLesson === "all" || item.lesson === currentLesson;
+        const matchCat = currentCat === "الكل" || item.cat === currentCat;
+        const matchFav = !showFavOnly || favs.includes(item.id);
+        const matchQ = !q || item.word.toLowerCase().includes(q) || item.ar.includes(q);
+        return matchLesson && matchCat && matchFav && matchQ;
+      });
+    }
+
+    function applyFilters() {
+      const visibleIds = new Set(getVisibleItems().map(v => v.id));
+      let count = 0;
+      vocab.forEach(item => {
+        const el = document.getElementById("card-" + item.id);
+        if (!el) return;
+        const show = visibleIds.has(item.id);
+        el.classList.toggle("hidden", !show);
+        if (show) count++;
+      });
+      document.getElementById("stats-line").textContent = "عدد المفردات المعروضة: " + count;
+    }
+
+    function toggleAutoPlay() {
+      const btn = document.getElementById("auto-play-btn");
+      if (autoPlaying) {
+        autoPlaying = false;
+        window.speechSynthesis.cancel();
+        btn.textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const list = getVisibleItems();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIndex = 0;
+      btn.textContent = "⏹️ إيقاف التشغيل";
+      playNextInQueue(list);
+    }
+
+    function playNextInQueue(list) {
+      if (!autoPlaying || autoIndex >= list.length) {
+        autoPlaying = false;
+        document.getElementById("auto-play-btn").textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const item = list[autoIndex];
+      const el = document.getElementById("card-" + item.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      const wordToRead = getWordForSpeech(item.word);
+      speak(wordToRead, 0.55, item.id, () => {
+        if (!autoPlaying) return;
+        setTimeout(() => {
+          speak(wordToRead, 0.95, item.id, () => {
+            autoIndex++;
+            setTimeout(() => playNextInQueue(list), 500);
+          });
+        }, 350);
+      });
+    }
+
+    function renderTabs() {
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = cats.map((c, idx) =>
+        `<button class="tab ${c === currentCat ? 'active' : ''}" onclick="selectCategory(${idx})">${c}</button>`
+      ).join("");
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {};
+    }
+    syncFavUI();
+    renderTabs();
+    applyFilters();
+  </script>
+</body>
+</html>
