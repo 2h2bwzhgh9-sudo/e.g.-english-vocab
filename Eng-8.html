@@ -1,0 +1,2262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مفردات الحافلات والقطارات، الفنادق، والمعالم السياحية | Transport, Hotels & Attractions</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --accent: #0d9488;
+      --accent-light: #f0fdfa;
+      --warm: #d97706;
+      --warm-light: #fffbeb;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      padding: 26px 18px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.52rem; font-weight: 800; margin-bottom: 6px; }
+    header p { color: #cbd5e1; font-size: 0.9rem; max-width: 720px; margin: 0 auto 14px; }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-light { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-light.active { background: #fff; color: var(--primary); }
+    .container { max-width: 1120px; margin: 18px auto; padding: 0 14px; }
+    .ql-banner {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      padding: 11px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .lesson-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .lesson-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 15px;
+      cursor: pointer;
+      text-align: right;
+      font-family: inherit;
+    }
+    .lesson-card.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .lesson-card h3 { font-size: 0.96rem; color: var(--primary); margin-bottom: 2px; }
+    .lesson-card span { font-size: 0.79rem; color: var(--muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      background: var(--surface);
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .search-box {
+      flex: 1;
+      min-width: 190px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .stats-line {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.hidden { display: none; }
+    .card.speaking {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(13,148,136,0.28);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .word-num { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+    .word-title { font-size: 1.32rem; font-weight: 800; color: var(--primary); }
+    .ipa {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 4px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .pos {
+      font-size: 0.74rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .silent-note {
+      font-size: 0.76rem;
+      background: var(--warm-light);
+      color: var(--warm);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+    .ar-meaning { font-size: 1.12rem; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .example-box {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.89rem;
+    }
+    .example-en { color: #1e293b; font-weight: 600; margin-bottom: 4px; }
+    .example-ar { color: #475569; font-size: 0.84rem; }
+    .audio-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .audio-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 9px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .audio-btn:hover { background: var(--primary-light); border-color: #bfdbfe; color: var(--primary); }
+    .audio-btn.slow:hover { background: var(--accent-light); border-color: #99f6e4; color: #0f766e; }
+    .fav-btn {
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: #cbd5e1;
+      line-height: 1;
+    }
+    .fav-btn.active { color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مفردات الحافلات والقطارات، الفنادق، والمعالم السياحية</h1>
+    <p>64 مفردة وتعبير أساسي مع النطق الصوتي الصحيح بمستويين (بطيء وعادي) وأمثلة مترجمة — موثقة من قواميس أكسفورد وكامبريدج</p>
+    <div class="controls-bar">
+      <button class="btn btn-light active" id="accent-us" onclick="setAccent('en-US')">🇺🇸 اللهجة الأمريكية</button>
+      <button class="btn btn-light" id="accent-gb" onclick="setAccent('en-GB')">🇬🇧 اللهجة البريطانية</button>
+      <button class="btn btn-accent" id="auto-play-btn" onclick="toggleAutoPlay()">▶️ تشغيل القائمة تلقائياً</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ql-banner" id="ql-banner">
+      💡 <b>ملاحظة لمستخدمي الآيفون:</b> جميع الكلمات الـ 64 ظاهرة أدناه. لتفعيل أزرار النطق الصوتي والبحث، ارفع الملف على <b>GitHub Pages</b> وافتح الرابط في <b>Safari</b>.
+    </div>
+
+    <div class="lesson-bar">
+      <button class="lesson-card active" id="lesson-all" onclick="setLesson('all')">
+        <h3>📚 جميع المفردات (64 كلمة)</h3>
+        <span>الحافلات والقطارات + الفنادق + المعالم السياحية</span>
+      </button>
+      <button class="lesson-card" id="lesson-transport" onclick="setLesson('transport')">
+        <h3>🚆 الحافلات والقطارات (21)</h3>
+        <span>المحطات، التذاكر، الخطوط، والتنقل</span>
+      </button>
+      <button class="lesson-card" id="lesson-hotels" onclick="setLesson('hotels')">
+        <h3>🏨 الفنادق وأماكن الإقامة (22)</h3>
+        <span>أنواع السكن، الغرف، المرافق، والحجز</span>
+      </button>
+      <button class="lesson-card" id="lesson-attractions" onclick="setLesson('attractions')">
+        <h3>🏛️ المعالم السياحية والمتاحف (21)</h3>
+        <span>المتاحف، القلاع، الجولات، والأنشطة</span>
+      </button>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" class="search-box" id="search" placeholder="ابحث عن كلمة بالإنجليزية أو العربية..." oninput="applyFilters()" />
+      <button class="tab" id="fav-filter" onclick="toggleFavFilter()">⭐ المفضلة (<span id="fav-count">0</span>)</button>
+    </div>
+
+    <div class="tabs" id="category-tabs"></div>
+    <div class="stats-line" id="stats-line">عدد المفردات المعروضة: 64</div>
+    <div class="grid" id="cards-grid">
+
+      <div class="card" id="card-1" data-id="1" data-lesson="transport" data-cat="القطارات والمحطات" data-word="platform" data-ar="رصيف محطة القطار">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#1 • القطارات والمحطات</div>
+              <div class="word-title en">Platform</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈplæt.fɔːrm/</span>
+                <span>• بْلَاتْفُورْم</span>
+              </div>
+              <div class="silent-note">💡 حرف الجر الشائع: on Platform 5</div>
+            </div>
+            <button class="fav-btn" id="fav-1" onclick="toggleFav(1)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رصيف محطة القطار</div>
+          <div class="example-box">
+            <div class="example-en en">"Our train departs from platform five in ten minutes."</div>
+            <div class="example-ar">يغادر قطارنا من الرصيف رقم خمسة خلال عشر دقائق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(1, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(1, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(1, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-2" data-id="2" data-lesson="transport" data-cat="القطارات والمحطات" data-word="carriage" data-ar="عربة قطار (للركاب)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#2 • القطارات والمحطات</div>
+              <div class="word-title en">Carriage</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈker.ɪdʒ/</span>
+                <span>• كِيرِدْج</span>
+              </div>
+              <div class="silent-note">💡 بريطاني | أمريكي: Car / Passenger car</div>
+            </div>
+            <button class="fav-btn" id="fav-2" onclick="toggleFav(2)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">عربة قطار (للركاب)</div>
+          <div class="example-box">
+            <div class="example-en en">"James reserved seats in the café carriage."</div>
+            <div class="example-ar">حجز جيمس مقاعد في عربة القطار التي تضم المقهى.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(2, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(2, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(2, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-3" data-id="3" data-lesson="transport" data-cat="القطارات والمحطات" data-word="ticket office" data-ar="مكتب بيع التذاكر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#3 • القطارات والمحطات</div>
+              <div class="word-title en">Ticket office</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtɪk.ɪt ˌɒf.ɪs/</span>
+                <span>• تِكِت أُفِس</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /ˈtɪk.ɪt ˌɒf.ɪs/ • أمريكي: /ˈtɪk.ɪt ˌɑː.fɪs/</div>
+            </div>
+            <button class="fav-btn" id="fav-3" onclick="toggleFav(3)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مكتب بيع التذاكر</div>
+          <div class="example-box">
+            <div class="example-en en">"He bought the train tickets at the ticket office."</div>
+            <div class="example-ar">اشترى تذاكر القطار من مكتب التذاكر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(3, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(3, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(3, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-4" data-id="4" data-lesson="transport" data-cat="القطارات والمحطات" data-word="timetable" data-ar="جدول مواعيد القطارات أو الحافلات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#4 • القطارات والمحطات</div>
+              <div class="word-title en">Timetable</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtaɪmˌteɪ.bəl/</span>
+                <span>• تَايْمْتَيْبُل</span>
+              </div>
+              <div class="silent-note">💡 بريطاني | أمريكي: Schedule (/ˈskedʒ.uːl/)</div>
+            </div>
+            <button class="fav-btn" id="fav-4" onclick="toggleFav(4)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جدول مواعيد القطارات أو الحافلات</div>
+          <div class="example-box">
+            <div class="example-en en">"Omar checked the timetable to find the right platform."</div>
+            <div class="example-ar">فحص عمر جدول المواعيد ليعرف الرصيف الصحيح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(4, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(4, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(4, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-5" data-id="5" data-lesson="transport" data-cat="القطارات والمحطات" data-word="conductor" data-ar="مفتش التذاكر / قاطع التذاكر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#5 • القطارات والمحطات</div>
+              <div class="word-title en">Conductor</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/kənˈdʌk.tər/</span>
+                <span>• كَنْدَكْتَر</span>
+              </div>
+              <div class="silent-note">💡 بريطاني أحياناً: Guard (مفتش التذاكر بالقطار)</div>
+            </div>
+            <button class="fav-btn" id="fav-5" onclick="toggleFav(5)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مفتش التذاكر / قاطع التذاكر</div>
+          <div class="example-box">
+            <div class="example-en en">"The conductor checked every passenger&#x27;s ticket on the train."</div>
+            <div class="example-ar">فحص مفتش التذاكر تذكرة كل راكب على متن القطار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(5, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(5, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(5, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-6" data-id="6" data-lesson="transport" data-cat="القطارات والمحطات" data-word="track" data-ar="قضيب السكة الحديدية / مسار القطار">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#6 • القطارات والمحطات</div>
+              <div class="word-title en">Track</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/træk/</span>
+                <span>• تْرَاك</span>
+              </div>
+              <div class="silent-note">💡 السكك الحديدية عموماً: Railway (UK) / Railroad (US)</div>
+            </div>
+            <button class="fav-btn" id="fav-6" onclick="toggleFav(6)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قضيب السكة الحديدية / مسار القطار</div>
+          <div class="example-box">
+            <div class="example-en en">"Passengers must stand behind the yellow line near the track."</div>
+            <div class="example-ar">يجب على الركاب الوقوف خلف الخط الأصفر بالقرب من قضيب القطار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(6, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(6, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(6, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-7" data-id="7" data-lesson="transport" data-cat="القطارات والمحطات" data-word="express train" data-ar="قطار سريع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#7 • القطارات والمحطات</div>
+              <div class="word-title en">Express train</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɪkˈspres treɪn/</span>
+                <span>• إِكْسْبْرِس تْرَيْن</span>
+              </div>
+              <div class="silent-note">💡 قطار سريع يتوقف في محطات رئيسية قليلة</div>
+            </div>
+            <button class="fav-btn" id="fav-7" onclick="toggleFav(7)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قطار سريع</div>
+          <div class="example-box">
+            <div class="example-en en">"The express train reaches Paris in half the usual time."</div>
+            <div class="example-ar">يصل القطار السريع إلى باريس في نصف الوقت المعتاد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(7, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(7, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(7, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-8" data-id="8" data-lesson="transport" data-cat="القطارات والمحطات" data-word="sleeper train" data-ar="قطار نوم (مجهّز بأسرّة)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#8 • القطارات والمحطات</div>
+              <div class="word-title en">Sleeper train</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈsliː.pər treɪn/</span>
+                <span>• سْلِيبَر تْرَيْن</span>
+              </div>
+              <div class="silent-note">💡 قطار ليلي مجهز بأسرّة للمسافات الطويلة</div>
+            </div>
+            <button class="fav-btn" id="fav-8" onclick="toggleFav(8)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قطار نوم (مجهّز بأسرّة)</div>
+          <div class="example-box">
+            <div class="example-en en">"They took an overnight sleeper train to Rome."</div>
+            <div class="example-ar">استقلّوا قطار نوم ليلياً متجهاً إلى روما.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(8, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(8, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(8, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-9" data-id="9" data-lesson="transport" data-cat="الحافلات والطرق" data-word="bus stop" data-ar="موقف حافلات (على الطريق)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#9 • الحافلات والطرق</div>
+              <div class="word-title en">Bus stop</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbʌs stɒp/</span>
+                <span>• بَس سْتُوب</span>
+              </div>
+              <div class="silent-note">💡 نقطة توقف على الطريق؛ المحطة الرئيسية: Bus station</div>
+            </div>
+            <button class="fav-btn" id="fav-9" onclick="toggleFav(9)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">موقف حافلات (على الطريق)</div>
+          <div class="example-box">
+            <div class="example-en en">"Wait at the bus stop until the number ten bus arrives."</div>
+            <div class="example-ar">انتظر عند موقف الحافلات حتى تصل الحافلة رقم عشرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(9, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(9, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(9, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-10" data-id="10" data-lesson="transport" data-cat="الحافلات والطرق" data-word="bus station" data-ar="محطة حافلات رئيسية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#10 • الحافلات والطرق</div>
+              <div class="word-title en">Bus station</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈbʌs ˌsteɪ.ʃən/</span>
+                <span>• بَس سْتَيْشِن</span>
+              </div>
+              <div class="silent-note">💡 المبنى أو المحطة الرئيسية لانطلاق الحافلات</div>
+            </div>
+            <button class="fav-btn" id="fav-10" onclick="toggleFav(10)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">محطة حافلات رئيسية</div>
+          <div class="example-box">
+            <div class="example-en en">"All intercity buses depart from the central bus station."</div>
+            <div class="example-ar">تنطلق جميع الحافلات بين المدن من محطة الحافلات المركزية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(10, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(10, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(10, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-11" data-id="11" data-lesson="transport" data-cat="الحافلات والطرق" data-word="driver" data-ar="سائق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#11 • الحافلات والطرق</div>
+              <div class="word-title en">Driver</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈdraɪ.vər/</span>
+                <span>• دْرَايْڤَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-11" onclick="toggleFav(11)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سائق</div>
+          <div class="example-box">
+            <div class="example-en en">"Ask the bus driver if this route stops near the museum."</div>
+            <div class="example-ar">اسأل سائق الحافلة عمّا إذا كان هذا الخط يتوقف قرب المتحف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(11, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(11, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(11, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-12" data-id="12" data-lesson="transport" data-cat="الحافلات والطرق" data-word="route" data-ar="خط سير / مسار الرحلة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#12 • الحافلات والطرق</div>
+              <div class="word-title en">Route</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ruːt/ • /raʊt/</span>
+                <span>• رُوت / رَاوْت</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /ruːt/ • أمريكي: /ruːt/ أو /raʊt/</div>
+            </div>
+            <button class="fav-btn" id="fav-12" onclick="toggleFav(12)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خط سير / مسار الرحلة</div>
+          <div class="example-box">
+            <div class="example-en en">"Emma was busy checking the bus routes for later."</div>
+            <div class="example-ar">كانت إيما مشغولة بمراجعة خطوط سير الحافلات لوقت لاحق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(12, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(12, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(12, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-13" data-id="13" data-lesson="transport" data-cat="الحافلات والطرق" data-word="double-decker" data-ar="حافلة ذات طابقين">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#13 • الحافلات والطرق</div>
+              <div class="word-title en">Double-decker</div>
+              <div class="ipa">
+                <span class="pos en">noun / adj</span>
+                <span class="en">/ˌdʌb.əlˈdek.ər/</span>
+                <span>• دَبُل دِكَر</span>
+              </div>
+              <div class="silent-note">💡 حافلة ذات طابقين (شهيرة في لندن)</div>
+            </div>
+            <button class="fav-btn" id="fav-13" onclick="toggleFav(13)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حافلة ذات طابقين</div>
+          <div class="example-box">
+            <div class="example-en en">"We sat on the top floor of a red double-decker bus."</div>
+            <div class="example-ar">جلسنا في الطابق العلوي لحافلة حمراء ذات طابقين.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(13, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(13, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(13, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-14" data-id="14" data-lesson="transport" data-cat="الحافلات والطرق" data-word="coach" data-ar="حافلة سفر مريحة / حافلة سياحية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#14 • الحافلات والطرق</div>
+              <div class="word-title en">Coach</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/koʊtʃ/</span>
+                <span>• كُوتْش</span>
+              </div>
+              <div class="silent-note">💡 حافلة مريحة للسفر الطويل بين المدن أو للرحلات السياحية</div>
+            </div>
+            <button class="fav-btn" id="fav-14" onclick="toggleFav(14)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حافلة سفر مريحة / حافلة سياحية</div>
+          <div class="example-box">
+            <div class="example-en en">"We traveled by coach because it was cheaper than the train."</div>
+            <div class="example-ar">سافرنا بالحافلة السياحية لأنها كانت أرخص من القطار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(14, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(14, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(14, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-15" data-id="15" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="fare" data-ar="أجرة المواصلات (قطار / حافلة / تاكسي)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#15 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Fare</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/fer/</span>
+                <span>• فِير</span>
+              </div>
+              <div class="silent-note">💡 أجرة المواصلات فقط؛ Fee رسوم خدمة/تأشيرة/دخول</div>
+            </div>
+            <button class="fav-btn" id="fav-15" onclick="toggleFav(15)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أجرة المواصلات (قطار / حافلة / تاكسي)</div>
+          <div class="example-box">
+            <div class="example-en en">"The train fare to Paris is quite expensive."</div>
+            <div class="example-ar">أجرة القطار إلى باريس مرتفعة جداً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(15, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(15, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(15, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-16" data-id="16" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="ticket" data-ar="تذكرة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#16 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Ticket</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtɪk.ɪt/</span>
+                <span>• تِكِت</span>
+              </div>
+              <div class="silent-note">💡 بطاقة أو وثيقة إثبات الدفع للدخول أو الركوب</div>
+            </div>
+            <button class="fav-btn" id="fav-16" onclick="toggleFav(16)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تذكرة</div>
+          <div class="example-box">
+            <div class="example-en en">"Keep your ticket until the end of the journey."</div>
+            <div class="example-ar">احتفظ بتذكرتك حتى نهاية الرحلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(16, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(16, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(16, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-17" data-id="17" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="seat" data-ar="مقعد">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#17 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Seat</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/siːt/</span>
+                <span>• سِيت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-17" onclick="toggleFav(17)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مقعد</div>
+          <div class="example-box">
+            <div class="example-en en">"Is this window seat taken or free?"</div>
+            <div class="example-ar">هل هذا المقعد المجاور للنافذة محجوز أم شاغر؟</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(17, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(17, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(17, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-18" data-id="18" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="reservation" data-ar="حجز مسبق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#18 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Reservation</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌrez.ərˈveɪ.ʃən/</span>
+                <span>• رِزَرْڤَيْشِن</span>
+              </div>
+              <div class="silent-note">💡 الفعل: Reserve • مرادف شائع: Booking</div>
+            </div>
+            <button class="fav-btn" id="fav-18" onclick="toggleFav(18)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حجز مسبق</div>
+          <div class="example-box">
+            <div class="example-en en">"You need a seat reservation for the high-speed train."</div>
+            <div class="example-ar">تحتاج إلى حجز مقعد مسبق للقطار فائق السرعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(18, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(18, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(18, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-19" data-id="19" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="journey" data-ar="رحلة (مسار الانتقال بين مكانين)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#19 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Journey</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈdʒɜːr.ni/</span>
+                <span>• دْجِيرْنِي</span>
+              </div>
+              <div class="silent-note">💡 الانتقال من نقطة لأخرى (يركّز على المسافة والوقت)؛ Trip رحلة كاملة ذهاباً وإياباً</div>
+            </div>
+            <button class="fav-btn" id="fav-19" onclick="toggleFav(19)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رحلة (مسار الانتقال بين مكانين)</div>
+          <div class="example-box">
+            <div class="example-en en">"The journey took ten hours by train."</div>
+            <div class="example-ar">استغرقت الرحلة عشر ساعات بالقطار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(19, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(19, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(19, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-20" data-id="20" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="commute" data-ar="يتنقل يومياً (للعمل أو الدراسة) / مشوار يومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#20 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Commute</div>
+              <div class="ipa">
+                <span class="pos en">verb / noun</span>
+                <span class="en">/kəˈmjuːt/</span>
+                <span>• كَمْيُوت</span>
+              </div>
+              <div class="silent-note">💡 الانتقال اليومي المتكرر بين المنزل والعمل أو الدراسة</div>
+            </div>
+            <button class="fav-btn" id="fav-20" onclick="toggleFav(20)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يتنقل يومياً (للعمل أو الدراسة) / مشوار يومي</div>
+          <div class="example-box">
+            <div class="example-en en">"She commutes forty minutes to work every morning."</div>
+            <div class="example-ar">تتنقل أربعين دقيقة يومياً إلى عملها كل صباح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(20, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(20, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(20, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-21" data-id="21" data-lesson="transport" data-cat="التذاكر والتنقل ومصطلح الدرس" data-word="backseat driver" data-ar="شخص متدخّل يعطي نصائح وتوجيهات غير مطلوبة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#21 • التذاكر والتنقل ومصطلح الدرس</div>
+              <div class="word-title en">Backseat driver</div>
+              <div class="ipa">
+                <span class="pos en">idiom / noun</span>
+                <span class="en">/ˌbæk.siːt ˈdraɪ.vər/</span>
+                <span>• بَاكْسِيت دْرَايْڤَر</span>
+              </div>
+              <div class="silent-note">💡 تعبير مجازي</div>
+            </div>
+            <button class="fav-btn" id="fav-21" onclick="toggleFav(21)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">شخص متدخّل يعطي نصائح وتوجيهات غير مطلوبة</div>
+          <div class="example-box">
+            <div class="example-en en">"Stop being a backseat driver and let me do my job."</div>
+            <div class="example-ar">توقّف عن التدخل وإعطاء توجيهات غير لازمة ودعني أؤدي عملي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(21, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(21, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(21, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-22" data-id="22" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="accommodation" data-ar="إقامة / سكن">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#22 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Accommodation</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/əˌkɒm.əˈdeɪ.ʃən/</span>
+                <span>• أَكُومَدَيْشِن</span>
+              </div>
+              <div class="silent-note">💡 اسم غير معدود في البريطانية (سكن / إقامة)</div>
+            </div>
+            <button class="fav-btn" id="fav-22" onclick="toggleFav(22)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">إقامة / سكن</div>
+          <div class="example-box">
+            <div class="example-en en">"We booked our hotel accommodation two months in advance."</div>
+            <div class="example-ar">حجزنا إقامتنا الفندقية مسبقاً بشهرين.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(22, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(22, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(22, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-23" data-id="23" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="hotel" data-ar="فندق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#23 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Hotel</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/hoʊˈtel/</span>
+                <span>• هُوتِل</span>
+              </div>
+              <div class="silent-note">💡 النبر (Stress) على المقطع الثاني tel</div>
+            </div>
+            <button class="fav-btn" id="fav-23" onclick="toggleFav(23)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">فندق</div>
+          <div class="example-box">
+            <div class="example-en en">"They stayed at a comfortable hotel overlooking the ocean."</div>
+            <div class="example-ar">أقاموا في فندق مريح يطل على المحيط.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(23, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(23, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(23, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-24" data-id="24" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="hostel" data-ar="نُزُل شباب / سكن اقتصادي مشترك">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#24 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Hostel</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈhɒs.təl/</span>
+                <span>• هُوسْتُل</span>
+              </div>
+              <div class="silent-note">💡 سكن اقتصادي بغرف وحمامات مشتركة غالباً للطلاب والرحّالة</div>
+            </div>
+            <button class="fav-btn" id="fav-24" onclick="toggleFav(24)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نُزُل شباب / سكن اقتصادي مشترك</div>
+          <div class="example-box">
+            <div class="example-en en">"Backpackers often stay in a hostel to save money."</div>
+            <div class="example-ar">يقيم الرحّالة غالباً في نُزُل الشباب لتوفير المال.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(24, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(24, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(24, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-25" data-id="25" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="guesthouse" data-ar="دار ضيافة / فندق عائلي صغير">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#25 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Guesthouse</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈɡest.haʊs/</span>
+                <span>• ڠِسْتْهَاوْس</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-25" onclick="toggleFav(25)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">دار ضيافة / فندق عائلي صغير</div>
+          <div class="example-box">
+            <div class="example-en en">"The family-run guesthouse felt warm and welcoming."</div>
+            <div class="example-ar">كانت دار الضيافة العائلية دافئة ومرحّبة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(25, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(25, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(25, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-26" data-id="26" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="resort" data-ar="منتجع سياحي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#26 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Resort</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/rɪˈzɔːrt/</span>
+                <span>• رِزُورْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-26" onclick="toggleFav(26)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">منتجع سياحي</div>
+          <div class="example-box">
+            <div class="example-en en">"The beach resort offers pools, sports, and dining in one place."</div>
+            <div class="example-ar">يوفّر المنتجع الشاطئي مسابح ورياضات ومطاعم في مكان واحد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(26, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(26, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(26, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-27" data-id="27" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="motel" data-ar="موتيل (فندق على الطريق السريع)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#27 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Motel</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/moʊˈtel/</span>
+                <span>• مُوتِل</span>
+              </div>
+              <div class="silent-note">💡 اختصار Motor Hotel (فندق على الطرق السريعة بموقف سيارات أمام الغرف)</div>
+            </div>
+            <button class="fav-btn" id="fav-27" onclick="toggleFav(27)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">موتيل (فندق على الطريق السريع)</div>
+          <div class="example-box">
+            <div class="example-en en">"We stopped at a roadside motel during our long road trip."</div>
+            <div class="example-ar">توقفنا في موتيل على جانب الطريق خلال رحلتنا البرية الطويلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(27, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(27, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(27, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-28" data-id="28" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="bed and breakfast" data-ar="مبيت وإفطار (مكان إقامة صغير يشمل الفطور)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#28 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Bed and breakfast</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌbed ən ˈbrek.fəst/</span>
+                <span>• بِد أَن بْرِيكْفَسْت</span>
+              </div>
+              <div class="silent-note">💡 الاختصار الشائع: B&amp;B</div>
+            </div>
+            <button class="fav-btn" id="fav-28" onclick="toggleFav(28)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مبيت وإفطار (مكان إقامة صغير يشمل الفطور)</div>
+          <div class="example-box">
+            <div class="example-en en">"They booked a charming bed and breakfast in the countryside."</div>
+            <div class="example-ar">حجزوا مكان مبيت وإفطار جميلاً في الريف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(28, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(28, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(28, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-29" data-id="29" data-lesson="hotels" data-cat="أنواع أماكن الإقامة" data-word="inn" data-ar="نُزُل صغير / خان">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#29 • أنواع أماكن الإقامة</div>
+              <div class="word-title en">Inn</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɪn/</span>
+                <span>• إِن</span>
+              </div>
+              <div class="silent-note">💡 نُزُل صغير أو خان تاريخي يقدّم الطعام والمبيت</div>
+            </div>
+            <button class="fav-btn" id="fav-29" onclick="toggleFav(29)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نُزُل صغير / خان</div>
+          <div class="example-box">
+            <div class="example-en en">"Travelers rested for the night at an old country inn."</div>
+            <div class="example-ar">استراح المسافرون لليلة واحدة في نُزُل ريفي قديم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(29, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(29, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(29, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-30" data-id="30" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="single room / double room" data-ar="غرفة مفردة / غرفة مزدوجة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#30 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Single room / Double room</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈsɪŋ.ɡəl ruːm/ • /ˈdʌb.əl ruːm/</span>
+                <span>• سِنْڠُل رُوم / دَبُل رُوم</span>
+              </div>
+              <div class="silent-note">💡 Single لشخص واحد • Double لشخصين</div>
+            </div>
+            <button class="fav-btn" id="fav-30" onclick="toggleFav(30)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غرفة مفردة / غرفة مزدوجة</div>
+          <div class="example-box">
+            <div class="example-en en">"Emma asked to reserve a double room for five nights."</div>
+            <div class="example-ar">طلبت إيما حجز غرفة مزدوجة لمدة خمس ليالٍ.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(30, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(30, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(30, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-31" data-id="31" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="suite" data-ar="جناح فندقي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#31 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Suite</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/swiːt/</span>
+                <span>• سْوِيت</span>
+              </div>
+              <div class="silent-note">💡 تُنطق تماماً مثل كلمة Sweet (وليست Suit)</div>
+            </div>
+            <button class="fav-btn" id="fav-31" onclick="toggleFav(31)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جناح فندقي</div>
+          <div class="example-box">
+            <div class="example-en en">"A suite is available for your dates since double rooms are booked."</div>
+            <div class="example-ar">يتوفر جناح لتواريخك نظراً لأن الغرف المزدوجة محجوزة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(31, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(31, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(31, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-32" data-id="32" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="reception" data-ar="مكتب الاستقبال">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#32 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Reception</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/rɪˈsep.ʃən/</span>
+                <span>• رِسِبْشِن</span>
+              </div>
+              <div class="silent-note">💡 مرادف أمريكي شائع: Front desk</div>
+            </div>
+            <button class="fav-btn" id="fav-32" onclick="toggleFav(32)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مكتب الاستقبال</div>
+          <div class="example-box">
+            <div class="example-en en">"Collect your room key card from reception when you arrive."</div>
+            <div class="example-ar">استلم بطاقة مفتاح غرفتك من الاستقبال عند وصولك.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(32, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(32, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(32, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-33" data-id="33" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="lobby" data-ar="بهو الفندق / الردهة الرئيسية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#33 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Lobby</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈlɒb.i/</span>
+                <span>• لُوبِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-33" onclick="toggleFav(33)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بهو الفندق / الردهة الرئيسية</div>
+          <div class="example-box">
+            <div class="example-en en">"Let&#x27;s meet in the hotel lobby at eight o&#x27;clock."</div>
+            <div class="example-ar">لنلتقِ في بهو الفندق عند الساعة الثامنة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(33, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(33, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(33, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-34" data-id="34" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="key card" data-ar="بطاقة مفتاح الغرفة الإلكترونية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#34 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Key card</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkiː kɑːrd/</span>
+                <span>• كِي كَارْد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-34" onclick="toggleFav(34)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بطاقة مفتاح الغرفة الإلكترونية</div>
+          <div class="example-box">
+            <div class="example-en en">"Tap your key card on the door lock to enter."</div>
+            <div class="example-ar">مرّر بطاقة المفتاح على قفل الباب للدخول.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(34, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(34, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(34, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-35" data-id="35" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="facilities" data-ar="مرافق وخدمات المكان">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#35 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Facilities</div>
+              <div class="ipa">
+                <span class="pos en">noun (plural)</span>
+                <span class="en">/fəˈsɪl.ə.tiz/</span>
+                <span>• فَسِلَتِيز</span>
+              </div>
+              <div class="silent-note">💡 تشمل: Swimming pool (مسبح)، Gym (نادي رياضي)، Spa (منتجع صحي)</div>
+            </div>
+            <button class="fav-btn" id="fav-35" onclick="toggleFav(35)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مرافق وخدمات المكان</div>
+          <div class="example-box">
+            <div class="example-en en">"The suite includes access to the swimming pool, spa, and gym."</div>
+            <div class="example-ar">يشمل الجناح إمكانية استخدام المسبح والمنتجع الصحي والنادي الرياضي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(35, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(35, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(35, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-36" data-id="36" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="check-in / check-out" data-ar="تسجيل الوصول / تسجيل المغادرة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#36 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Check-in / Check-out</div>
+              <div class="ipa">
+                <span class="pos en">noun / verb</span>
+                <span class="en">/ˈtʃek.ɪn/ • /ˈtʃek.aʊt/</span>
+                <span>• تْشِكْ إِن / تْشِكْ آوْت</span>
+              </div>
+              <div class="silent-note">💡 تسجيل الدخول واستلام المفتاح / تسليم الغرفة والمغادرة</div>
+            </div>
+            <button class="fav-btn" id="fav-36" onclick="toggleFav(36)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تسجيل الوصول / تسجيل المغادرة</div>
+          <div class="example-box">
+            <div class="example-en en">"Check-in time is 2 PM, and check-out is at 11 AM."</div>
+            <div class="example-ar">موعد تسجيل الوصول الساعة الثانية ظهراً، والمغادرة الحادية عشرة صباحاً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(36, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(36, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(36, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-37" data-id="37" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="room service" data-ar="خدمة الغرف (توصيل الطعام والمشروبات للغرفة)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#37 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Room service</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈruːm ˌsɜːr.vɪs/</span>
+                <span>• رُوم سِيرْڤِس</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-37" onclick="toggleFav(37)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خدمة الغرف (توصيل الطعام والمشروبات للغرفة)</div>
+          <div class="example-box">
+            <div class="example-en en">"Room service and laundry are available twenty-four hours."</div>
+            <div class="example-ar">خدمة الغرف وغسيل الملابس متاحة على مدار أربع وعشرين ساعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(37, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(37, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(37, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-38" data-id="38" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="laundry" data-ar="خدمة غسيل وكيّ الملابس">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#38 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Laundry</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈlɔːn.dri/</span>
+                <span>• لُونْدْرِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-38" onclick="toggleFav(38)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خدمة غسيل وكيّ الملابس</div>
+          <div class="example-box">
+            <div class="example-en en">"The hotel offers same-day laundry service for guests."</div>
+            <div class="example-ar">يقدّم الفندق خدمة غسيل الملابس في نفس اليوم للنزلاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(38, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(38, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(38, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-39" data-id="39" data-lesson="hotels" data-cat="الغرف والمرافق والخدمات" data-word="concierge" data-ar="موظف الاستعلامات وخدمات النزلاء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#39 • الغرف والمرافق والخدمات</div>
+              <div class="word-title en">Concierge</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌkɒn.siˈerʒ/</span>
+                <span>• كُونْسِيِيرْج</span>
+              </div>
+              <div class="silent-note">💡 كلمة فرنسية الأصل: موظف مساعدة النزلاء في الحجوزات والجولات</div>
+            </div>
+            <button class="fav-btn" id="fav-39" onclick="toggleFav(39)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">موظف الاستعلامات وخدمات النزلاء</div>
+          <div class="example-box">
+            <div class="example-en en">"The concierge recommended a great local restaurant nearby."</div>
+            <div class="example-ar">رشّح موظف الاستعلامات مطعماً محلياً رائعاً بالجوار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(39, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(39, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(39, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-40" data-id="40" data-lesson="hotels" data-cat="صفات الحجز ومصطلح الدرس" data-word="comfortable / luxurious" data-ar="مريح / فاخر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#40 • صفات الحجز ومصطلح الدرس</div>
+              <div class="word-title en">Comfortable / Luxurious</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈkʌmf.tə.bəl/ • /lʌɡˈʒʊər.i.əs/</span>
+                <span>• كَمْفْتَبُل / لَڠْجُورِيَس</span>
+              </div>
+              <div class="silent-note">💡 Comfortable تُنطق بـ 3 مقاطع غالباً</div>
+            </div>
+            <button class="fav-btn" id="fav-40" onclick="toggleFav(40)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مريح / فاخر</div>
+          <div class="example-box">
+            <div class="example-en en">"They upgraded to a luxurious suite with a sea view."</div>
+            <div class="example-ar">قاموا بالترقية إلى جناح فاخر بإطلالة بحرية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(40, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(40, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(40, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-41" data-id="41" data-lesson="hotels" data-cat="صفات الحجز ومصطلح الدرس" data-word="affordable" data-ar="ذو سعر مناسب / في المتناول">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#41 • صفات الحجز ومصطلح الدرس</div>
+              <div class="word-title en">Affordable</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/əˈfɔːr.də.bəl/</span>
+                <span>• أَفُورْدَبُل</span>
+              </div>
+              <div class="silent-note">💡 سعر معقول في متناول اليد (أرقى وصفاً من Cheap)</div>
+            </div>
+            <button class="fav-btn" id="fav-41" onclick="toggleFav(41)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ذو سعر مناسب / في المتناول</div>
+          <div class="example-box">
+            <div class="example-en en">"We found an affordable hotel near the city center."</div>
+            <div class="example-ar">وجدنا فندقاً بسعر مناسب بالقرب من وسط المدينة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(41, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(41, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(41, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-42" data-id="42" data-lesson="hotels" data-cat="صفات الحجز ومصطلح الدرس" data-word="available / fully booked" data-ar="متاح / محجوز بالكامل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#42 • صفات الحجز ومصطلح الدرس</div>
+              <div class="word-title en">Available / Fully booked</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/əˈveɪ.lə.bəl/ • /ˌfʊl.i ˈbʊkt/</span>
+                <span>• أَڤَيْلَبُل / فُلِي بُكْت</span>
+              </div>
+              <div class="silent-note">💡 Available متاح للحجز • Fully booked محجوز بالكامل</div>
+            </div>
+            <button class="fav-btn" id="fav-42" onclick="toggleFav(42)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متاح / محجوز بالكامل</div>
+          <div class="example-box">
+            <div class="example-en en">"Please confirm if a room is available or fully booked."</div>
+            <div class="example-ar">يرجى تأكيد ما إذا كانت الغرفة متاحة أم محجوزة بالكامل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(42, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(42, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(42, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-43" data-id="43" data-lesson="hotels" data-cat="صفات الحجز ومصطلح الدرس" data-word="sleep on it" data-ar="يؤجّل القرار للغد ليفكّر فيه بتمهّل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#43 • صفات الحجز ومصطلح الدرس</div>
+              <div class="word-title en">Sleep on it</div>
+              <div class="ipa">
+                <span class="pos en">idiom</span>
+                <span class="en">/sliːp ɒn ɪt/</span>
+                <span>• سْلِيب أُن إِت</span>
+              </div>
+              <div class="silent-note">💡 تعبير مجازي</div>
+            </div>
+            <button class="fav-btn" id="fav-43" onclick="toggleFav(43)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يؤجّل القرار للغد ليفكّر فيه بتمهّل</div>
+          <div class="example-box">
+            <div class="example-en en">"I like the hotel offer, so I&#x27;ll sleep on it before booking."</div>
+            <div class="example-ar">يعجبني عرض الفندق، لذا سأفكر فيه حتى الغد قبل الحجز.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(43, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(43, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(43, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-44" data-id="44" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="tourist attraction" data-ar="معلم سياحي / مكان جذب سياحي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#44 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Tourist attraction</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtʊər.ɪst əˌtræk.ʃən/</span>
+                <span>• تُورِسْت أَتْرَاكْشِن</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-44" onclick="toggleFav(44)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">معلم سياحي / مكان جذب سياحي</div>
+          <div class="example-box">
+            <div class="example-en en">"Our group visited some of the city&#x27;s famous tourist attractions."</div>
+            <div class="example-ar">زارت مجموعتنا بعض المعالم السياحية الشهيرة في المدينة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(44, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(44, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(44, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-45" data-id="45" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="museum" data-ar="متحف">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#45 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Museum</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/mjuːˈziː.əm/</span>
+                <span>• مْيُوزِيَم</span>
+              </div>
+              <div class="silent-note">💡 مبنى دائم لحفظ الآثار والمقتنيات؛ Exhibition معرض مؤقت</div>
+            </div>
+            <button class="fav-btn" id="fav-45" onclick="toggleFav(45)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متحف</div>
+          <div class="example-box">
+            <div class="example-en en">"We started at the museum, where Omar read every label."</div>
+            <div class="example-ar">بدأنا بالمتحف، حيث قرأ عمر كل بطاقة تعريف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(45, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(45, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(45, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-46" data-id="46" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="art gallery" data-ar="معرض فنون">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#46 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Art gallery</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈɑːrt ˌɡæl.ər.i/</span>
+                <span>• آرْت ڠَالَرِي</span>
+              </div>
+              <div class="silent-note">💡 مكان مخصص لعرض اللوحات والمنحوتات الفنية</div>
+            </div>
+            <button class="fav-btn" id="fav-46" onclick="toggleFav(46)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">معرض فنون</div>
+          <div class="example-box">
+            <div class="example-en en">"The art gallery displays modern paintings and sculptures."</div>
+            <div class="example-ar">يعرض معرض الفنون لوحات ومنحوتات حديثة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(46, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(46, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(46, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-47" data-id="47" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="monument" data-ar="نُصُب تذكاري / معلم أثري">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#47 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Monument</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈmɒn.jə.mənt/</span>
+                <span>• مُونْيَمَنْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-47" onclick="toggleFav(47)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نُصُب تذكاري / معلم أثري</div>
+          <div class="example-box">
+            <div class="example-en en">"Sarah posed dramatically in front of a giant monument."</div>
+            <div class="example-ar">وقفت سارة بشكل درامي أمام نُصُب تذكاري عملاق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(47, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(47, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(47, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-48" data-id="48" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="castle" data-ar="قلعة / حصن">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#48 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Castle</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈkæs.əl/</span>
+                <span>• كَاسُل</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /ˈkɑː.səl/ — حرف T صامت</div>
+            </div>
+            <button class="fav-btn" id="fav-48" onclick="toggleFav(48)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قلعة / حصن</div>
+          <div class="example-box">
+            <div class="example-en en">"This historical castle was once home to kings."</div>
+            <div class="example-ar">كانت هذه القلعة التاريخية ذات يوم موطناً للملوك.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(48, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(48, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(48, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-49" data-id="49" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="palace" data-ar="قصر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#49 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Palace</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈpæl.ɪs/</span>
+                <span>• بَالِس</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-49" onclick="toggleFav(49)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قصر</div>
+          <div class="example-box">
+            <div class="example-en en">"We joined a guided tour of the castle and royal palace."</div>
+            <div class="example-ar">انضممنا إلى جولة مع مرشد للقلعة والقصر الملكي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(49, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(49, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(49, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-50" data-id="50" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="zoo" data-ar="حديقة حيوان">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#50 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Zoo</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/zuː/</span>
+                <span>• زُو</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-50" onclick="toggleFav(50)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حديقة حيوان</div>
+          <div class="example-box">
+            <div class="example-en en">"After lunch, we visited the zoo and saw the lions."</div>
+            <div class="example-ar">بعد الغداء، زرنا حديقة الحيوان وشاهدنا الأسود.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(50, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(50, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(50, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-51" data-id="51" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="aquarium" data-ar="متحف أحياء مائية / حوض أسماك ضخم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#51 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Aquarium</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/əˈkwer.i.əm/</span>
+                <span>• أَكْوِيرِيَم</span>
+              </div>
+              <div class="silent-note">💡 مبنى أحواض مائية ضخمة؛ Fish tank حوض سمك منزلي صغير</div>
+            </div>
+            <button class="fav-btn" id="fav-51" onclick="toggleFav(51)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متحف أحياء مائية / حوض أسماك ضخم</div>
+          <div class="example-box">
+            <div class="example-en en">"Emma loved watching the dolphins at the aquarium."</div>
+            <div class="example-ar">أحبّت إيما مشاهدة الدلافين في متحف الأحياء المائية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(51, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(51, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(51, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-52" data-id="52" data-lesson="attractions" data-cat="المعالم السياحية والثقافية" data-word="theme park" data-ar="مدينة ملاهي / مدينة ألعاب ترفيهية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#52 • المعالم السياحية والثقافية</div>
+              <div class="word-title en">Theme park</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈθiːm pɑːrk/</span>
+                <span>• ثِيم بَارْك</span>
+              </div>
+              <div class="silent-note">💡 مرادف شائع: Amusement park (مدينة ملاهي)</div>
+            </div>
+            <button class="fav-btn" id="fav-52" onclick="toggleFav(52)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مدينة ملاهي / مدينة ألعاب ترفيهية</div>
+          <div class="example-box">
+            <div class="example-en en">"Sarah screamed on the roller coaster at the theme park."</div>
+            <div class="example-ar">صرخت سارة على قطار الملاهي في مدينة الألعاب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(52, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(52, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(52, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-53" data-id="53" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="sightseeing" data-ar="مشاهدة المعالم السياحية والتجول">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#53 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Sightseeing</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈsaɪtˌsiː.ɪŋ/</span>
+                <span>• سَايْتْسِيِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 متلازمة شائعة: Go sightseeing</div>
+            </div>
+            <button class="fav-btn" id="fav-53" onclick="toggleFav(53)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مشاهدة المعالم السياحية والتجول</div>
+          <div class="example-box">
+            <div class="example-en en">"We spent the whole afternoon sightseeing around the old town."</div>
+            <div class="example-ar">قضينا فترة بعد الظهر كاملة في مشاهدة المعالم بالبلدة القديمة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(53, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(53, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(53, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-54" data-id="54" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="guided tour" data-ar="جولة سياحية مع مرشد">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#54 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Guided tour</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌɡaɪ.dɪd ˈtʊər/</span>
+                <span>• ڠَايْدِد تُور</span>
+              </div>
+              <div class="silent-note">💡 المرشد السياحي: Tour guide</div>
+            </div>
+            <button class="fav-btn" id="fav-54" onclick="toggleFav(54)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جولة سياحية مع مرشد</div>
+          <div class="example-box">
+            <div class="example-en en">"James acted like a tour guide during the guided tour."</div>
+            <div class="example-ar">تقمّص جيمس دور المرشد السياحي أثناء الجولة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(54, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(54, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(54, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-55" data-id="55" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="entry fee" data-ar="رسوم الدخول">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#55 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Entry fee</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈen.tri fiː/</span>
+                <span>• إِنْتْرِي فِي</span>
+              </div>
+              <div class="silent-note">💡 مرادف: Admission fee</div>
+            </div>
+            <button class="fav-btn" id="fav-55" onclick="toggleFav(55)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رسوم الدخول</div>
+          <div class="example-box">
+            <div class="example-en en">"The entry fees were high, and the park was crowded."</div>
+            <div class="example-ar">كانت رسوم الدخول مرتفعة، وكانت الحديقة مزدحمة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(55, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(55, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(55, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-56" data-id="56" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="souvenir" data-ar="هدية تذكارية / تذكار سفر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#56 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Souvenir</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌsuː.vəˈnɪər/</span>
+                <span>• سُوڤَنِير</span>
+              </div>
+              <div class="silent-note">💡 حرف O قبل U يُنطق كمدّ طويل /uː/</div>
+            </div>
+            <button class="fav-btn" id="fav-56" onclick="toggleFav(56)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">هدية تذكارية / تذكار سفر</div>
+          <div class="example-box">
+            <div class="example-en en">"Omar bought a small souvenir keychain from the gift shop."</div>
+            <div class="example-ar">اشترى عمر ميدالية مفاتيح تذكارية صغيرة من متجر الهدايا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(56, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(56, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(56, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-57" data-id="57" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="photography" data-ar="التصوير الفوتوغرافي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#57 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Photography</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/fəˈtɒɡ.rə.fi/</span>
+                <span>• فَتُوغْرَفِي</span>
+              </div>
+              <div class="silent-note">💡 الصورة: Photograph • المصوّر: Photographer</div>
+            </div>
+            <button class="fav-btn" id="fav-57" onclick="toggleFav(57)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">التصوير الفوتوغرافي</div>
+          <div class="example-box">
+            <div class="example-en en">"Emma took endless photography shots for her social media."</div>
+            <div class="example-ar">التقطت إيما لقطات تصوير لا تنتهي لحساباتها الاجتماعية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(57, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(57, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(57, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-58" data-id="58" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="excursion" data-ar="رحلة ترفيهية قصيرة / نزهة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#58 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Excursion</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ɪkˈskɜːr.ʒən/</span>
+                <span>• إِكْسْكِيرْجِن</span>
+              </div>
+              <div class="silent-note">💡 رحلة ترفيهية أو استكشافية قصيرة ليوم أو نصف يوم</div>
+            </div>
+            <button class="fav-btn" id="fav-58" onclick="toggleFav(58)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رحلة ترفيهية قصيرة / نزهة</div>
+          <div class="example-box">
+            <div class="example-en en">"It was an unforgettable excursion with close friends."</div>
+            <div class="example-ar">كانت رحلة ترفيهية قصيرة لا تُنسى مع الأصدقاء المقربين.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(58, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(58, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(58, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-59" data-id="59" data-lesson="attractions" data-cat="الأنشطة السياحية والتنظيم" data-word="exhibition" data-ar="معرض مؤقت (فني أو علمي أو تاريخي)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#59 • الأنشطة السياحية والتنظيم</div>
+              <div class="word-title en">Exhibition</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌek.sɪˈbɪʃ.ən/</span>
+                <span>• إِكْسِبِشِن</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: Exhibition • أمريكي أحياناً: Exhibit</div>
+            </div>
+            <button class="fav-btn" id="fav-59" onclick="toggleFav(59)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">معرض مؤقت (فني أو علمي أو تاريخي)</div>
+          <div class="example-box">
+            <div class="example-en en">"The museum is hosting a temporary exhibition on ancient Egypt."</div>
+            <div class="example-ar">يستضيف المتحف معرضاً مؤقتاً عن مصر القديمة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(59, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(59, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(59, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-60" data-id="60" data-lesson="attractions" data-cat="الصفات السياحية ومصطلح الدرس" data-word="historical" data-ar="تاريخي / مرتبط بالتاريخ">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#60 • الصفات السياحية ومصطلح الدرس</div>
+              <div class="word-title en">Historical</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/hɪˈstɒr.ɪ.kəl/</span>
+                <span>• هِسْتُورِكُل</span>
+              </div>
+              <div class="silent-note">💡 متعلق بالتاريخ؛ Historic حدث تاريخي مفصلي ومهم</div>
+            </div>
+            <button class="fav-btn" id="fav-60" onclick="toggleFav(60)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تاريخي / مرتبط بالتاريخ</div>
+          <div class="example-box">
+            <div class="example-en en">"We explored several historical buildings in the capital."</div>
+            <div class="example-ar">استكشفنا عدة مبانٍ تاريخية في العاصمة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(60, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(60, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(60, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-61" data-id="61" data-lesson="attractions" data-cat="الصفات السياحية ومصطلح الدرس" data-word="cultural" data-ar="ثقافي / حضاري">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#61 • الصفات السياحية ومصطلح الدرس</div>
+              <div class="word-title en">Cultural</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈkʌl.tʃər.əl/</span>
+                <span>• كَلتْشَرُل</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-61" onclick="toggleFav(61)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ثقافي / حضاري</div>
+          <div class="example-box">
+            <div class="example-en en">"The festival celebrates the city&#x27;s rich cultural heritage."</div>
+            <div class="example-ar">يحتفي المهرجان بالتراث الثقافي الغني للمدينة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(61, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(61, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(61, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-62" data-id="62" data-lesson="attractions" data-cat="الصفات السياحية ومصطلح الدرس" data-word="famous" data-ar="مشهور / معروف">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#62 • الصفات السياحية ومصطلح الدرس</div>
+              <div class="word-title en">Famous</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈfeɪ.məs/</span>
+                <span>• فَيْمَس</span>
+              </div>
+              <div class="silent-note">💡 مرادف شائع: Well-known</div>
+            </div>
+            <button class="fav-btn" id="fav-62" onclick="toggleFav(62)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مشهور / معروف</div>
+          <div class="example-box">
+            <div class="example-en en">"The Louvre is one of the most famous museums in the world."</div>
+            <div class="example-ar">متحف اللوفر هو أحد أشهر المتاحف في العالم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(62, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(62, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(62, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-63" data-id="63" data-lesson="attractions" data-cat="الصفات السياحية ومصطلح الدرس" data-word="crowded" data-ar="مزدحم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#63 • الصفات السياحية ومصطلح الدرس</div>
+              <div class="word-title en">Crowded</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈkraʊ.dɪd/</span>
+                <span>• كْرَاوْدِد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-63" onclick="toggleFav(63)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مزدحم</div>
+          <div class="example-box">
+            <div class="example-en en">"The theme park is usually very crowded on weekends."</div>
+            <div class="example-ar">تكون مدينة الملاهي مزدحمة جداً عادةً في عطلة نهاية الأسبوع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(63, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(63, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(63, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-64" data-id="64" data-lesson="attractions" data-cat="الصفات السياحية ومصطلح الدرس" data-word="paint the town red" data-ar="يخرج للاحتفال والسهر بمرح وصخب في المدينة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#64 • الصفات السياحية ومصطلح الدرس</div>
+              <div class="word-title en">Paint the town red</div>
+              <div class="ipa">
+                <span class="pos en">idiom</span>
+                <span class="en">/peɪnt ðə taʊn red/</span>
+                <span>• بَيْنْت ذَ تَاوْن رِد</span>
+              </div>
+              <div class="silent-note">💡 تعبير مجازي</div>
+            </div>
+            <button class="fav-btn" id="fav-64" onclick="toggleFav(64)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يخرج للاحتفال والسهر بمرح وصخب في المدينة</div>
+          <div class="example-box">
+            <div class="example-en en">"We finished our exams today, so tonight we&#x27;re going to paint the town red."</div>
+            <div class="example-ar">أنهينا اختباراتنا اليوم، لذا سنخرج الليلة للاحتفال والمرح في المدينة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(64, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(64, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(64, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const vocab = [{"id": 1, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Platform", "pos": "noun", "ipa": "/ˈplæt.fɔːrm/", "arPron": "بْلَاتْفُورْم", "note": "حرف الجر الشائع: on Platform 5", "ar": "رصيف محطة القطار", "exEn": "Our train departs from platform five in ten minutes.", "exAr": "يغادر قطارنا من الرصيف رقم خمسة خلال عشر دقائق."}, {"id": 2, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Carriage", "pos": "noun", "ipa": "/ˈker.ɪdʒ/", "arPron": "كِيرِدْج", "note": "بريطاني | أمريكي: Car / Passenger car", "ar": "عربة قطار (للركاب)", "exEn": "James reserved seats in the café carriage.", "exAr": "حجز جيمس مقاعد في عربة القطار التي تضم المقهى."}, {"id": 3, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Ticket office", "pos": "noun", "ipa": "/ˈtɪk.ɪt ˌɒf.ɪs/", "arPron": "تِكِت أُفِس", "note": "بريطاني: /ˈtɪk.ɪt ˌɒf.ɪs/ • أمريكي: /ˈtɪk.ɪt ˌɑː.fɪs/", "ar": "مكتب بيع التذاكر", "exEn": "He bought the train tickets at the ticket office.", "exAr": "اشترى تذاكر القطار من مكتب التذاكر."}, {"id": 4, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Timetable", "pos": "noun", "ipa": "/ˈtaɪmˌteɪ.bəl/", "arPron": "تَايْمْتَيْبُل", "note": "بريطاني | أمريكي: Schedule (/ˈskedʒ.uːl/)", "ar": "جدول مواعيد القطارات أو الحافلات", "exEn": "Omar checked the timetable to find the right platform.", "exAr": "فحص عمر جدول المواعيد ليعرف الرصيف الصحيح."}, {"id": 5, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Conductor", "pos": "noun", "ipa": "/kənˈdʌk.tər/", "arPron": "كَنْدَكْتَر", "note": "بريطاني أحياناً: Guard (مفتش التذاكر بالقطار)", "ar": "مفتش التذاكر / قاطع التذاكر", "exEn": "The conductor checked every passenger's ticket on the train.", "exAr": "فحص مفتش التذاكر تذكرة كل راكب على متن القطار."}, {"id": 6, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Track", "pos": "noun", "ipa": "/træk/", "arPron": "تْرَاك", "note": "السكك الحديدية عموماً: Railway (UK) / Railroad (US)", "ar": "قضيب السكة الحديدية / مسار القطار", "exEn": "Passengers must stand behind the yellow line near the track.", "exAr": "يجب على الركاب الوقوف خلف الخط الأصفر بالقرب من قضيب القطار."}, {"id": 7, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Express train", "pos": "noun", "ipa": "/ɪkˈspres treɪn/", "arPron": "إِكْسْبْرِس تْرَيْن", "note": "قطار سريع يتوقف في محطات رئيسية قليلة", "ar": "قطار سريع", "exEn": "The express train reaches Paris in half the usual time.", "exAr": "يصل القطار السريع إلى باريس في نصف الوقت المعتاد."}, {"id": 8, "lesson": "transport", "cat": "القطارات والمحطات", "word": "Sleeper train", "pos": "noun", "ipa": "/ˈsliː.pər treɪn/", "arPron": "سْلِيبَر تْرَيْن", "note": "قطار ليلي مجهز بأسرّة للمسافات الطويلة", "ar": "قطار نوم (مجهّز بأسرّة)", "exEn": "They took an overnight sleeper train to Rome.", "exAr": "استقلّوا قطار نوم ليلياً متجهاً إلى روما."}, {"id": 9, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Bus stop", "pos": "noun", "ipa": "/ˈbʌs stɒp/", "arPron": "بَس سْتُوب", "note": "نقطة توقف على الطريق؛ المحطة الرئيسية: Bus station", "ar": "موقف حافلات (على الطريق)", "exEn": "Wait at the bus stop until the number ten bus arrives.", "exAr": "انتظر عند موقف الحافلات حتى تصل الحافلة رقم عشرة."}, {"id": 10, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Bus station", "pos": "noun", "ipa": "/ˈbʌs ˌsteɪ.ʃən/", "arPron": "بَس سْتَيْشِن", "note": "المبنى أو المحطة الرئيسية لانطلاق الحافلات", "ar": "محطة حافلات رئيسية", "exEn": "All intercity buses depart from the central bus station.", "exAr": "تنطلق جميع الحافلات بين المدن من محطة الحافلات المركزية."}, {"id": 11, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Driver", "pos": "noun", "ipa": "/ˈdraɪ.vər/", "arPron": "دْرَايْڤَر", "note": "", "ar": "سائق", "exEn": "Ask the bus driver if this route stops near the museum.", "exAr": "اسأل سائق الحافلة عمّا إذا كان هذا الخط يتوقف قرب المتحف."}, {"id": 12, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Route", "pos": "noun", "ipa": "/ruːt/ • /raʊt/", "arPron": "رُوت / رَاوْت", "note": "بريطاني: /ruːt/ • أمريكي: /ruːt/ أو /raʊt/", "ar": "خط سير / مسار الرحلة", "exEn": "Emma was busy checking the bus routes for later.", "exAr": "كانت إيما مشغولة بمراجعة خطوط سير الحافلات لوقت لاحق."}, {"id": 13, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Double-decker", "pos": "noun / adj", "ipa": "/ˌdʌb.əlˈdek.ər/", "arPron": "دَبُل دِكَر", "note": "حافلة ذات طابقين (شهيرة في لندن)", "ar": "حافلة ذات طابقين", "exEn": "We sat on the top floor of a red double-decker bus.", "exAr": "جلسنا في الطابق العلوي لحافلة حمراء ذات طابقين."}, {"id": 14, "lesson": "transport", "cat": "الحافلات والطرق", "word": "Coach", "pos": "noun", "ipa": "/koʊtʃ/", "arPron": "كُوتْش", "note": "حافلة مريحة للسفر الطويل بين المدن أو للرحلات السياحية", "ar": "حافلة سفر مريحة / حافلة سياحية", "exEn": "We traveled by coach because it was cheaper than the train.", "exAr": "سافرنا بالحافلة السياحية لأنها كانت أرخص من القطار."}, {"id": 15, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Fare", "pos": "noun", "ipa": "/fer/", "arPron": "فِير", "note": "أجرة المواصلات فقط؛ Fee رسوم خدمة/تأشيرة/دخول", "ar": "أجرة المواصلات (قطار / حافلة / تاكسي)", "exEn": "The train fare to Paris is quite expensive.", "exAr": "أجرة القطار إلى باريس مرتفعة جداً."}, {"id": 16, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Ticket", "pos": "noun", "ipa": "/ˈtɪk.ɪt/", "arPron": "تِكِت", "note": "بطاقة أو وثيقة إثبات الدفع للدخول أو الركوب", "ar": "تذكرة", "exEn": "Keep your ticket until the end of the journey.", "exAr": "احتفظ بتذكرتك حتى نهاية الرحلة."}, {"id": 17, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Seat", "pos": "noun", "ipa": "/siːt/", "arPron": "سِيت", "note": "", "ar": "مقعد", "exEn": "Is this window seat taken or free?", "exAr": "هل هذا المقعد المجاور للنافذة محجوز أم شاغر؟"}, {"id": 18, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Reservation", "pos": "noun", "ipa": "/ˌrez.ərˈveɪ.ʃən/", "arPron": "رِزَرْڤَيْشِن", "note": "الفعل: Reserve • مرادف شائع: Booking", "ar": "حجز مسبق", "exEn": "You need a seat reservation for the high-speed train.", "exAr": "تحتاج إلى حجز مقعد مسبق للقطار فائق السرعة."}, {"id": 19, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Journey", "pos": "noun", "ipa": "/ˈdʒɜːr.ni/", "arPron": "دْجِيرْنِي", "note": "الانتقال من نقطة لأخرى (يركّز على المسافة والوقت)؛ Trip رحلة كاملة ذهاباً وإياباً", "ar": "رحلة (مسار الانتقال بين مكانين)", "exEn": "The journey took ten hours by train.", "exAr": "استغرقت الرحلة عشر ساعات بالقطار."}, {"id": 20, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Commute", "pos": "verb / noun", "ipa": "/kəˈmjuːt/", "arPron": "كَمْيُوت", "note": "الانتقال اليومي المتكرر بين المنزل والعمل أو الدراسة", "ar": "يتنقل يومياً (للعمل أو الدراسة) / مشوار يومي", "exEn": "She commutes forty minutes to work every morning.", "exAr": "تتنقل أربعين دقيقة يومياً إلى عملها كل صباح."}, {"id": 21, "lesson": "transport", "cat": "التذاكر والتنقل ومصطلح الدرس", "word": "Backseat driver", "pos": "idiom / noun", "ipa": "/ˌbæk.siːt ˈdraɪ.vər/", "arPron": "بَاكْسِيت دْرَايْڤَر", "note": "تعبير مجازي", "ar": "شخص متدخّل يعطي نصائح وتوجيهات غير مطلوبة", "exEn": "Stop being a backseat driver and let me do my job.", "exAr": "توقّف عن التدخل وإعطاء توجيهات غير لازمة ودعني أؤدي عملي."}, {"id": 22, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Accommodation", "pos": "noun", "ipa": "/əˌkɒm.əˈdeɪ.ʃən/", "arPron": "أَكُومَدَيْشِن", "note": "اسم غير معدود في البريطانية (سكن / إقامة)", "ar": "إقامة / سكن", "exEn": "We booked our hotel accommodation two months in advance.", "exAr": "حجزنا إقامتنا الفندقية مسبقاً بشهرين."}, {"id": 23, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Hotel", "pos": "noun", "ipa": "/hoʊˈtel/", "arPron": "هُوتِل", "note": "النبر (Stress) على المقطع الثاني tel", "ar": "فندق", "exEn": "They stayed at a comfortable hotel overlooking the ocean.", "exAr": "أقاموا في فندق مريح يطل على المحيط."}, {"id": 24, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Hostel", "pos": "noun", "ipa": "/ˈhɒs.təl/", "arPron": "هُوسْتُل", "note": "سكن اقتصادي بغرف وحمامات مشتركة غالباً للطلاب والرحّالة", "ar": "نُزُل شباب / سكن اقتصادي مشترك", "exEn": "Backpackers often stay in a hostel to save money.", "exAr": "يقيم الرحّالة غالباً في نُزُل الشباب لتوفير المال."}, {"id": 25, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Guesthouse", "pos": "noun", "ipa": "/ˈɡest.haʊs/", "arPron": "ڠِسْتْهَاوْس", "note": "", "ar": "دار ضيافة / فندق عائلي صغير", "exEn": "The family-run guesthouse felt warm and welcoming.", "exAr": "كانت دار الضيافة العائلية دافئة ومرحّبة."}, {"id": 26, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Resort", "pos": "noun", "ipa": "/rɪˈzɔːrt/", "arPron": "رِزُورْت", "note": "", "ar": "منتجع سياحي", "exEn": "The beach resort offers pools, sports, and dining in one place.", "exAr": "يوفّر المنتجع الشاطئي مسابح ورياضات ومطاعم في مكان واحد."}, {"id": 27, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Motel", "pos": "noun", "ipa": "/moʊˈtel/", "arPron": "مُوتِل", "note": "اختصار Motor Hotel (فندق على الطرق السريعة بموقف سيارات أمام الغرف)", "ar": "موتيل (فندق على الطريق السريع)", "exEn": "We stopped at a roadside motel during our long road trip.", "exAr": "توقفنا في موتيل على جانب الطريق خلال رحلتنا البرية الطويلة."}, {"id": 28, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Bed and breakfast", "pos": "noun", "ipa": "/ˌbed ən ˈbrek.fəst/", "arPron": "بِد أَن بْرِيكْفَسْت", "note": "الاختصار الشائع: B&B", "ar": "مبيت وإفطار (مكان إقامة صغير يشمل الفطور)", "exEn": "They booked a charming bed and breakfast in the countryside.", "exAr": "حجزوا مكان مبيت وإفطار جميلاً في الريف."}, {"id": 29, "lesson": "hotels", "cat": "أنواع أماكن الإقامة", "word": "Inn", "pos": "noun", "ipa": "/ɪn/", "arPron": "إِن", "note": "نُزُل صغير أو خان تاريخي يقدّم الطعام والمبيت", "ar": "نُزُل صغير / خان", "exEn": "Travelers rested for the night at an old country inn.", "exAr": "استراح المسافرون لليلة واحدة في نُزُل ريفي قديم."}, {"id": 30, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Single room / Double room", "pos": "noun", "ipa": "/ˈsɪŋ.ɡəl ruːm/ • /ˈdʌb.əl ruːm/", "arPron": "سِنْڠُل رُوم / دَبُل رُوم", "note": "Single لشخص واحد • Double لشخصين", "ar": "غرفة مفردة / غرفة مزدوجة", "exEn": "Emma asked to reserve a double room for five nights.", "exAr": "طلبت إيما حجز غرفة مزدوجة لمدة خمس ليالٍ."}, {"id": 31, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Suite", "pos": "noun", "ipa": "/swiːt/", "arPron": "سْوِيت", "note": "تُنطق تماماً مثل كلمة Sweet (وليست Suit)", "ar": "جناح فندقي", "exEn": "A suite is available for your dates since double rooms are booked.", "exAr": "يتوفر جناح لتواريخك نظراً لأن الغرف المزدوجة محجوزة."}, {"id": 32, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Reception", "pos": "noun", "ipa": "/rɪˈsep.ʃən/", "arPron": "رِسِبْشِن", "note": "مرادف أمريكي شائع: Front desk", "ar": "مكتب الاستقبال", "exEn": "Collect your room key card from reception when you arrive.", "exAr": "استلم بطاقة مفتاح غرفتك من الاستقبال عند وصولك."}, {"id": 33, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Lobby", "pos": "noun", "ipa": "/ˈlɒb.i/", "arPron": "لُوبِي", "note": "", "ar": "بهو الفندق / الردهة الرئيسية", "exEn": "Let's meet in the hotel lobby at eight o'clock.", "exAr": "لنلتقِ في بهو الفندق عند الساعة الثامنة."}, {"id": 34, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Key card", "pos": "noun", "ipa": "/ˈkiː kɑːrd/", "arPron": "كِي كَارْد", "note": "", "ar": "بطاقة مفتاح الغرفة الإلكترونية", "exEn": "Tap your key card on the door lock to enter.", "exAr": "مرّر بطاقة المفتاح على قفل الباب للدخول."}, {"id": 35, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Facilities", "pos": "noun (plural)", "ipa": "/fəˈsɪl.ə.tiz/", "arPron": "فَسِلَتِيز", "note": "تشمل: Swimming pool (مسبح)، Gym (نادي رياضي)، Spa (منتجع صحي)", "ar": "مرافق وخدمات المكان", "exEn": "The suite includes access to the swimming pool, spa, and gym.", "exAr": "يشمل الجناح إمكانية استخدام المسبح والمنتجع الصحي والنادي الرياضي."}, {"id": 36, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Check-in / Check-out", "pos": "noun / verb", "ipa": "/ˈtʃek.ɪn/ • /ˈtʃek.aʊt/", "arPron": "تْشِكْ إِن / تْشِكْ آوْت", "note": "تسجيل الدخول واستلام المفتاح / تسليم الغرفة والمغادرة", "ar": "تسجيل الوصول / تسجيل المغادرة", "exEn": "Check-in time is 2 PM, and check-out is at 11 AM.", "exAr": "موعد تسجيل الوصول الساعة الثانية ظهراً، والمغادرة الحادية عشرة صباحاً."}, {"id": 37, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Room service", "pos": "noun", "ipa": "/ˈruːm ˌsɜːr.vɪs/", "arPron": "رُوم سِيرْڤِس", "note": "", "ar": "خدمة الغرف (توصيل الطعام والمشروبات للغرفة)", "exEn": "Room service and laundry are available twenty-four hours.", "exAr": "خدمة الغرف وغسيل الملابس متاحة على مدار أربع وعشرين ساعة."}, {"id": 38, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Laundry", "pos": "noun", "ipa": "/ˈlɔːn.dri/", "arPron": "لُونْدْرِي", "note": "", "ar": "خدمة غسيل وكيّ الملابس", "exEn": "The hotel offers same-day laundry service for guests.", "exAr": "يقدّم الفندق خدمة غسيل الملابس في نفس اليوم للنزلاء."}, {"id": 39, "lesson": "hotels", "cat": "الغرف والمرافق والخدمات", "word": "Concierge", "pos": "noun", "ipa": "/ˌkɒn.siˈerʒ/", "arPron": "كُونْسِيِيرْج", "note": "كلمة فرنسية الأصل: موظف مساعدة النزلاء في الحجوزات والجولات", "ar": "موظف الاستعلامات وخدمات النزلاء", "exEn": "The concierge recommended a great local restaurant nearby.", "exAr": "رشّح موظف الاستعلامات مطعماً محلياً رائعاً بالجوار."}, {"id": 40, "lesson": "hotels", "cat": "صفات الحجز ومصطلح الدرس", "word": "Comfortable / Luxurious", "pos": "adj", "ipa": "/ˈkʌmf.tə.bəl/ • /lʌɡˈʒʊər.i.əs/", "arPron": "كَمْفْتَبُل / لَڠْجُورِيَس", "note": "Comfortable تُنطق بـ 3 مقاطع غالباً", "ar": "مريح / فاخر", "exEn": "They upgraded to a luxurious suite with a sea view.", "exAr": "قاموا بالترقية إلى جناح فاخر بإطلالة بحرية."}, {"id": 41, "lesson": "hotels", "cat": "صفات الحجز ومصطلح الدرس", "word": "Affordable", "pos": "adj", "ipa": "/əˈfɔːr.də.bəl/", "arPron": "أَفُورْدَبُل", "note": "سعر معقول في متناول اليد (أرقى وصفاً من Cheap)", "ar": "ذو سعر مناسب / في المتناول", "exEn": "We found an affordable hotel near the city center.", "exAr": "وجدنا فندقاً بسعر مناسب بالقرب من وسط المدينة."}, {"id": 42, "lesson": "hotels", "cat": "صفات الحجز ومصطلح الدرس", "word": "Available / Fully booked", "pos": "adj", "ipa": "/əˈveɪ.lə.bəl/ • /ˌfʊl.i ˈbʊkt/", "arPron": "أَڤَيْلَبُل / فُلِي بُكْت", "note": "Available متاح للحجز • Fully booked محجوز بالكامل", "ar": "متاح / محجوز بالكامل", "exEn": "Please confirm if a room is available or fully booked.", "exAr": "يرجى تأكيد ما إذا كانت الغرفة متاحة أم محجوزة بالكامل."}, {"id": 43, "lesson": "hotels", "cat": "صفات الحجز ومصطلح الدرس", "word": "Sleep on it", "pos": "idiom", "ipa": "/sliːp ɒn ɪt/", "arPron": "سْلِيب أُن إِت", "note": "تعبير مجازي", "ar": "يؤجّل القرار للغد ليفكّر فيه بتمهّل", "exEn": "I like the hotel offer, so I'll sleep on it before booking.", "exAr": "يعجبني عرض الفندق، لذا سأفكر فيه حتى الغد قبل الحجز."}, {"id": 44, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Tourist attraction", "pos": "noun", "ipa": "/ˈtʊər.ɪst əˌtræk.ʃən/", "arPron": "تُورِسْت أَتْرَاكْشِن", "note": "", "ar": "معلم سياحي / مكان جذب سياحي", "exEn": "Our group visited some of the city's famous tourist attractions.", "exAr": "زارت مجموعتنا بعض المعالم السياحية الشهيرة في المدينة."}, {"id": 45, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Museum", "pos": "noun", "ipa": "/mjuːˈziː.əm/", "arPron": "مْيُوزِيَم", "note": "مبنى دائم لحفظ الآثار والمقتنيات؛ Exhibition معرض مؤقت", "ar": "متحف", "exEn": "We started at the museum, where Omar read every label.", "exAr": "بدأنا بالمتحف، حيث قرأ عمر كل بطاقة تعريف."}, {"id": 46, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Art gallery", "pos": "noun", "ipa": "/ˈɑːrt ˌɡæl.ər.i/", "arPron": "آرْت ڠَالَرِي", "note": "مكان مخصص لعرض اللوحات والمنحوتات الفنية", "ar": "معرض فنون", "exEn": "The art gallery displays modern paintings and sculptures.", "exAr": "يعرض معرض الفنون لوحات ومنحوتات حديثة."}, {"id": 47, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Monument", "pos": "noun", "ipa": "/ˈmɒn.jə.mənt/", "arPron": "مُونْيَمَنْت", "note": "", "ar": "نُصُب تذكاري / معلم أثري", "exEn": "Sarah posed dramatically in front of a giant monument.", "exAr": "وقفت سارة بشكل درامي أمام نُصُب تذكاري عملاق."}, {"id": 48, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Castle", "pos": "noun", "ipa": "/ˈkæs.əl/", "arPron": "كَاسُل", "note": "بريطاني: /ˈkɑː.səl/ — حرف T صامت", "ar": "قلعة / حصن", "exEn": "This historical castle was once home to kings.", "exAr": "كانت هذه القلعة التاريخية ذات يوم موطناً للملوك."}, {"id": 49, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Palace", "pos": "noun", "ipa": "/ˈpæl.ɪs/", "arPron": "بَالِس", "note": "", "ar": "قصر", "exEn": "We joined a guided tour of the castle and royal palace.", "exAr": "انضممنا إلى جولة مع مرشد للقلعة والقصر الملكي."}, {"id": 50, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Zoo", "pos": "noun", "ipa": "/zuː/", "arPron": "زُو", "note": "", "ar": "حديقة حيوان", "exEn": "After lunch, we visited the zoo and saw the lions.", "exAr": "بعد الغداء، زرنا حديقة الحيوان وشاهدنا الأسود."}, {"id": 51, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Aquarium", "pos": "noun", "ipa": "/əˈkwer.i.əm/", "arPron": "أَكْوِيرِيَم", "note": "مبنى أحواض مائية ضخمة؛ Fish tank حوض سمك منزلي صغير", "ar": "متحف أحياء مائية / حوض أسماك ضخم", "exEn": "Emma loved watching the dolphins at the aquarium.", "exAr": "أحبّت إيما مشاهدة الدلافين في متحف الأحياء المائية."}, {"id": 52, "lesson": "attractions", "cat": "المعالم السياحية والثقافية", "word": "Theme park", "pos": "noun", "ipa": "/ˈθiːm pɑːrk/", "arPron": "ثِيم بَارْك", "note": "مرادف شائع: Amusement park (مدينة ملاهي)", "ar": "مدينة ملاهي / مدينة ألعاب ترفيهية", "exEn": "Sarah screamed on the roller coaster at the theme park.", "exAr": "صرخت سارة على قطار الملاهي في مدينة الألعاب."}, {"id": 53, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Sightseeing", "pos": "noun", "ipa": "/ˈsaɪtˌsiː.ɪŋ/", "arPron": "سَايْتْسِيِنْڠ", "note": "متلازمة شائعة: Go sightseeing", "ar": "مشاهدة المعالم السياحية والتجول", "exEn": "We spent the whole afternoon sightseeing around the old town.", "exAr": "قضينا فترة بعد الظهر كاملة في مشاهدة المعالم بالبلدة القديمة."}, {"id": 54, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Guided tour", "pos": "noun", "ipa": "/ˌɡaɪ.dɪd ˈtʊər/", "arPron": "ڠَايْدِد تُور", "note": "المرشد السياحي: Tour guide", "ar": "جولة سياحية مع مرشد", "exEn": "James acted like a tour guide during the guided tour.", "exAr": "تقمّص جيمس دور المرشد السياحي أثناء الجولة."}, {"id": 55, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Entry fee", "pos": "noun", "ipa": "/ˈen.tri fiː/", "arPron": "إِنْتْرِي فِي", "note": "مرادف: Admission fee", "ar": "رسوم الدخول", "exEn": "The entry fees were high, and the park was crowded.", "exAr": "كانت رسوم الدخول مرتفعة، وكانت الحديقة مزدحمة."}, {"id": 56, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Souvenir", "pos": "noun", "ipa": "/ˌsuː.vəˈnɪər/", "arPron": "سُوڤَنِير", "note": "حرف O قبل U يُنطق كمدّ طويل /uː/", "ar": "هدية تذكارية / تذكار سفر", "exEn": "Omar bought a small souvenir keychain from the gift shop.", "exAr": "اشترى عمر ميدالية مفاتيح تذكارية صغيرة من متجر الهدايا."}, {"id": 57, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Photography", "pos": "noun", "ipa": "/fəˈtɒɡ.rə.fi/", "arPron": "فَتُوغْرَفِي", "note": "الصورة: Photograph • المصوّر: Photographer", "ar": "التصوير الفوتوغرافي", "exEn": "Emma took endless photography shots for her social media.", "exAr": "التقطت إيما لقطات تصوير لا تنتهي لحساباتها الاجتماعية."}, {"id": 58, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Excursion", "pos": "noun", "ipa": "/ɪkˈskɜːr.ʒən/", "arPron": "إِكْسْكِيرْجِن", "note": "رحلة ترفيهية أو استكشافية قصيرة ليوم أو نصف يوم", "ar": "رحلة ترفيهية قصيرة / نزهة", "exEn": "It was an unforgettable excursion with close friends.", "exAr": "كانت رحلة ترفيهية قصيرة لا تُنسى مع الأصدقاء المقربين."}, {"id": 59, "lesson": "attractions", "cat": "الأنشطة السياحية والتنظيم", "word": "Exhibition", "pos": "noun", "ipa": "/ˌek.sɪˈbɪʃ.ən/", "arPron": "إِكْسِبِشِن", "note": "بريطاني: Exhibition • أمريكي أحياناً: Exhibit", "ar": "معرض مؤقت (فني أو علمي أو تاريخي)", "exEn": "The museum is hosting a temporary exhibition on ancient Egypt.", "exAr": "يستضيف المتحف معرضاً مؤقتاً عن مصر القديمة."}, {"id": 60, "lesson": "attractions", "cat": "الصفات السياحية ومصطلح الدرس", "word": "Historical", "pos": "adj", "ipa": "/hɪˈstɒr.ɪ.kəl/", "arPron": "هِسْتُورِكُل", "note": "متعلق بالتاريخ؛ Historic حدث تاريخي مفصلي ومهم", "ar": "تاريخي / مرتبط بالتاريخ", "exEn": "We explored several historical buildings in the capital.", "exAr": "استكشفنا عدة مبانٍ تاريخية في العاصمة."}, {"id": 61, "lesson": "attractions", "cat": "الصفات السياحية ومصطلح الدرس", "word": "Cultural", "pos": "adj", "ipa": "/ˈkʌl.tʃər.əl/", "arPron": "كَلتْشَرُل", "note": "", "ar": "ثقافي / حضاري", "exEn": "The festival celebrates the city's rich cultural heritage.", "exAr": "يحتفي المهرجان بالتراث الثقافي الغني للمدينة."}, {"id": 62, "lesson": "attractions", "cat": "الصفات السياحية ومصطلح الدرس", "word": "Famous", "pos": "adj", "ipa": "/ˈfeɪ.məs/", "arPron": "فَيْمَس", "note": "مرادف شائع: Well-known", "ar": "مشهور / معروف", "exEn": "The Louvre is one of the most famous museums in the world.", "exAr": "متحف اللوفر هو أحد أشهر المتاحف في العالم."}, {"id": 63, "lesson": "attractions", "cat": "الصفات السياحية ومصطلح الدرس", "word": "Crowded", "pos": "adj", "ipa": "/ˈkraʊ.dɪd/", "arPron": "كْرَاوْدِد", "note": "", "ar": "مزدحم", "exEn": "The theme park is usually very crowded on weekends.", "exAr": "تكون مدينة الملاهي مزدحمة جداً عادةً في عطلة نهاية الأسبوع."}, {"id": 64, "lesson": "attractions", "cat": "الصفات السياحية ومصطلح الدرس", "word": "Paint the town red", "pos": "idiom", "ipa": "/peɪnt ðə taʊn red/", "arPron": "بَيْنْت ذَ تَاوْن رِد", "note": "تعبير مجازي", "ar": "يخرج للاحتفال والسهر بمرح وصخب في المدينة", "exEn": "We finished our exams today, so tonight we're going to paint the town red.", "exAr": "أنهينا اختباراتنا اليوم، لذا سنخرج الليلة للاحتفال والمرح في المدينة."}];
+    let currentLesson = "all";
+    let currentCat = "الكل";
+    let accent = "en-US";
+    let favs = [];
+    let showFavOnly = false;
+    let autoPlaying = false;
+    let autoIndex = 0;
+
+    const banner = document.getElementById("ql-banner");
+    if (banner) banner.style.display = "none";
+
+    try {
+      favs = JSON.parse(localStorage.getItem("transport_hotels_attractions_favs") || "[]");
+    } catch (e) {
+      favs = [];
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("accent-us").classList.toggle("active", lang === "en-US");
+      document.getElementById("accent-gb").classList.toggle("active", lang === "en-GB");
+    }
+
+    function setLesson(lesson) {
+      currentLesson = lesson;
+      currentCat = "الكل";
+      document.getElementById("lesson-all").classList.toggle("active", lesson === "all");
+      document.getElementById("lesson-transport").classList.toggle("active", lesson === "transport");
+      document.getElementById("lesson-hotels").classList.toggle("active", lesson === "hotels");
+      document.getElementById("lesson-attractions").classList.toggle("active", lesson === "attractions");
+      renderTabs();
+      applyFilters();
+    }
+
+    function getWordForSpeech(word) {
+      if (word.includes(" / ")) {
+        return word.split(" / ")[0].trim();
+      }
+      return word;
+    }
+
+    function speakById(id, mode) {
+      const item = vocab.find(v => v.id === id);
+      if (!item) return;
+      const wordToRead = getWordForSpeech(item.word);
+      if (mode === "slow") speak(wordToRead, 0.55, id);
+      else if (mode === "normal") speak(wordToRead, 0.95, id);
+      else speak(item.exEn, 0.92, id);
+    }
+
+    function speak(text, rate, cardId, onEnd) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+      if (cardId) {
+        const el = document.getElementById("card-" + cardId);
+        if (el) el.classList.add("speaking");
+      }
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = accent;
+      utter.rate = rate || 0.95;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang === accent) || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (match) utter.voice = match;
+      utter.onend = () => {
+        document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function toggleFav(id) {
+      if (favs.includes(id)) favs = favs.filter(x => x !== id);
+      else favs.push(id);
+      try { localStorage.setItem("transport_hotels_attractions_favs", JSON.stringify(favs)); } catch (e) {}
+      syncFavUI();
+      applyFilters();
+    }
+
+    function syncFavUI() {
+      document.getElementById("fav-count").textContent = favs.length;
+      vocab.forEach(item => {
+        const btn = document.getElementById("fav-" + item.id);
+        if (btn) btn.classList.toggle("active", favs.includes(item.id));
+      });
+    }
+
+    function toggleFavFilter() {
+      showFavOnly = !showFavOnly;
+      document.getElementById("fav-filter").classList.toggle("active", showFavOnly);
+      applyFilters();
+    }
+
+    function getLessonItems() {
+      return vocab.filter(item => currentLesson === "all" || item.lesson === currentLesson);
+    }
+
+    function selectCategory(idx) {
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      currentCat = cats[idx] || "الكل";
+      renderTabs();
+      applyFilters();
+    }
+
+    function getVisibleItems() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      return vocab.filter(item => {
+        const matchLesson = currentLesson === "all" || item.lesson === currentLesson;
+        const matchCat = currentCat === "الكل" || item.cat === currentCat;
+        const matchFav = !showFavOnly || favs.includes(item.id);
+        const matchQ = !q || item.word.toLowerCase().includes(q) || item.ar.includes(q);
+        return matchLesson && matchCat && matchFav && matchQ;
+      });
+    }
+
+    function applyFilters() {
+      const visibleIds = new Set(getVisibleItems().map(v => v.id));
+      let count = 0;
+      vocab.forEach(item => {
+        const el = document.getElementById("card-" + item.id);
+        if (!el) return;
+        const show = visibleIds.has(item.id);
+        el.classList.toggle("hidden", !show);
+        if (show) count++;
+      });
+      document.getElementById("stats-line").textContent = "عدد المفردات المعروضة: " + count;
+    }
+
+    function toggleAutoPlay() {
+      const btn = document.getElementById("auto-play-btn");
+      if (autoPlaying) {
+        autoPlaying = false;
+        window.speechSynthesis.cancel();
+        btn.textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const list = getVisibleItems();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIndex = 0;
+      btn.textContent = "⏹️ إيقاف التشغيل";
+      playNextInQueue(list);
+    }
+
+    function playNextInQueue(list) {
+      if (!autoPlaying || autoIndex >= list.length) {
+        autoPlaying = false;
+        document.getElementById("auto-play-btn").textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const item = list[autoIndex];
+      const el = document.getElementById("card-" + item.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      const wordToRead = getWordForSpeech(item.word);
+      speak(wordToRead, 0.55, item.id, () => {
+        if (!autoPlaying) return;
+        setTimeout(() => {
+          speak(wordToRead, 0.95, item.id, () => {
+            autoIndex++;
+            setTimeout(() => playNextInQueue(list), 500);
+          });
+        }, 350);
+      });
+    }
+
+    function renderTabs() {
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = cats.map((c, idx) =>
+        `<button class="tab ${c === currentCat ? 'active' : ''}" onclick="selectCategory(${idx})">${c}</button>`
+      ).join("");
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {};
+    }
+    syncFavUI();
+    renderTabs();
+    applyFilters();
+  </script>
+</body>
+</html>
