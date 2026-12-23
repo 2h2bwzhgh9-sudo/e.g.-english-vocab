@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مفردات مهارات ومسؤوليات العمل | Work Skills & Responsibilities</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --accent: #0d9488;
+      --accent-light: #f0fdfa;
+      --warm: #d97706;
+      --warm-light: #fffbeb;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      padding: 26px 18px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.52rem; font-weight: 800; margin-bottom: 6px; }
+    header p { color: #cbd5e1; font-size: 0.9rem; max-width: 720px; margin: 0 auto 14px; }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-light { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-light.active { background: #fff; color: var(--primary); }
+    .container { max-width: 1120px; margin: 18px auto; padding: 0 14px; }
+    .ql-banner {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      padding: 11px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      background: var(--surface);
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .search-box {
+      flex: 1;
+      min-width: 190px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .stats-line {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.hidden { display: none; }
+    .card.speaking {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(13,148,136,0.28);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .word-num { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+    .word-title { font-size: 1.32rem; font-weight: 800; color: var(--primary); }
+    .ipa {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 4px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .pos {
+      font-size: 0.74rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .silent-note {
+      font-size: 0.76rem;
+      background: var(--warm-light);
+      color: var(--warm);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+    .ar-meaning { font-size: 1.12rem; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .example-box {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.89rem;
+    }
+    .example-en { color: #1e293b; font-weight: 600; margin-bottom: 4px; }
+    .example-ar { color: #475569; font-size: 0.84rem; }
+    .audio-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .audio-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 9px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .audio-btn:hover { background: var(--primary-light); border-color: #bfdbfe; color: var(--primary); }
+    .audio-btn.slow:hover { background: var(--accent-light); border-color: #99f6e4; color: #0f766e; }
+    .fav-btn {
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: #cbd5e1;
+      line-height: 1;
+    }
+    .fav-btn.active { color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مفردات مهارات ومسؤوليات العمل</h1>
+    <p>35 مفردة وتعبيراً أساسياً مع النطق الصوتي الصحيح بمستويين (بطيء وعادي) وأمثلة مترجمة — موثقة من قواميس أكسفورد وكامبريدج</p>
+    <div class="controls-bar">
+      <button class="btn btn-light active" id="accent-us" onclick="setAccent('en-US')">🇺🇸 اللهجة الأمريكية</button>
+      <button class="btn btn-light" id="accent-gb" onclick="setAccent('en-GB')">🇬🇧 اللهجة البريطانية</button>
+      <button class="btn btn-accent" id="auto-play-btn" onclick="toggleAutoPlay()">▶️ تشغيل القائمة تلقائياً</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ql-banner" id="ql-banner">
+      💡 <b>ملاحظة لمستخدمي الآيفون:</b> جميع الكلمات الـ 35 ظاهرة أدناه. لتفعيل أزرار النطق الصوتي والبحث، ارفع الملف على <b>GitHub Pages</b> وافتح الرابط في <b>Safari</b>.
+    </div>
+
+    <div class="toolbar">
+      <input type="text" class="search-box" id="search" placeholder="ابحث عن كلمة بالإنجليزية أو العربية..." oninput="applyFilters()" />
+      <button class="tab" id="fav-filter" onclick="toggleFavFilter()">⭐ المفضلة (<span id="fav-count">0</span>)</button>
+    </div>
+
+    <div class="tabs" id="category-tabs"></div>
+    <div class="stats-line" id="stats-line">عدد المفردات المعروضة: 35</div>
+    <div class="grid" id="cards-grid">
+
+      <div class="card" id="card-1" data-id="1" data-cat="المهارات الأساسية" data-word="communication" data-ar="التواصل / مهارة التواصل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#1 • المهارات الأساسية</div>
+              <div class="word-title en">Communication</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/kəˌmjuː.nɪˈkeɪ.ʃən/</span>
+                <span>• كَمْيُونِكَيْشِن</span>
+              </div>
+              <div class="silent-note">💡 يشمل الإصغاء الجيد والفهم بوضوح، لا التحدث فقط</div>
+            </div>
+            <button class="fav-btn" id="fav-1" onclick="toggleFav(1)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">التواصل / مهارة التواصل</div>
+          <div class="example-box">
+            <div class="example-en en">"Good communication reduces mistakes and strengthens teamwork."</div>
+            <div class="example-ar">التواصل الجيد يقلّل الأخطاء ويعزّز روح العمل الجماعي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(1, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(1, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(1, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-2" data-id="2" data-cat="المهارات الأساسية" data-word="teamwork" data-ar="العمل الجماعي / روح الفريق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#2 • المهارات الأساسية</div>
+              <div class="word-title en">Teamwork</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈtiːm.wɜːrk/</span>
+                <span>• تِيمْوِيرْك</span>
+              </div>
+              <div class="silent-note">💡 كلمة مركبة (Team + Work) — اسم غير معدود</div>
+            </div>
+            <button class="fav-btn" id="fav-2" onclick="toggleFav(2)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">العمل الجماعي / روح الفريق</div>
+          <div class="example-box">
+            <div class="example-en en">"Strong teamwork helps the group achieve shared goals faster."</div>
+            <div class="example-ar">يساعد العمل الجماعي القوي الفريق على تحقيق الأهداف المشتركة بشكل أسرع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(2, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(2, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(2, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-3" data-id="3" data-cat="المهارات الأساسية" data-word="leadership" data-ar="القيادة / مهارة توجيه الآخرين">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#3 • المهارات الأساسية</div>
+              <div class="word-title en">Leadership</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈliː.dər.ʃɪp/</span>
+                <span>• لِيدَرْشِب</span>
+              </div>
+              <div class="silent-note">💡 اللاحقة -ship تحوّل Leader (قائد) إلى مهارة القيادة</div>
+            </div>
+            <button class="fav-btn" id="fav-3" onclick="toggleFav(3)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">القيادة / مهارة توجيه الآخرين</div>
+          <div class="example-box">
+            <div class="example-en en">"Effective leadership inspires employees to do their best work."</div>
+            <div class="example-ar">القيادة الفعّالة تُلهم الموظفين لتقديم أفضل ما لديهم في العمل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(3, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(3, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(3, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-4" data-id="4" data-cat="المهارات الأساسية" data-word="problem-solving" data-ar="حلّ المشكلات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#4 • المهارات الأساسية</div>
+              <div class="word-title en">Problem-solving</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈprɒb.ləmˌsɒl.vɪŋ/</span>
+                <span>• بْرُوبْلَم سُولْڤِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 أمريكي: /ˈprɑː.bləmˌsɑːl.vɪŋ/ — تُوضع شرطة (-) عند استخدامها كمهارة واحدة</div>
+            </div>
+            <button class="fav-btn" id="fav-4" onclick="toggleFav(4)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حلّ المشكلات</div>
+          <div class="example-box">
+            <div class="example-en en">"Employees should apply problem-solving skills to daily challenges."</div>
+            <div class="example-ar">ينبغي على الموظفين تطبيق مهارات حلّ المشكلات في التحديات اليومية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(4, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(4, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(4, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-5" data-id="5" data-cat="المهارات الأساسية" data-word="creativity" data-ar="الإبداع / الابتكار">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#5 • المهارات الأساسية</div>
+              <div class="word-title en">Creativity</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌkriː.eɪˈtɪv.ə.ti/</span>
+                <span>• كْرِيَيْتِڤَتِي</span>
+              </div>
+              <div class="silent-note">💡 الصفة: Creative (مبدع)</div>
+            </div>
+            <button class="fav-btn" id="fav-5" onclick="toggleFav(5)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الإبداع / الابتكار</div>
+          <div class="example-box">
+            <div class="example-en en">"Use creativity to design fresh ideas and smarter solutions."</div>
+            <div class="example-ar">استخدم الإبداع لتصميم أفكار جديدة وحلول أكثر ذكاءً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(5, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(5, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(5, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-6" data-id="6" data-cat="المهارات الأساسية" data-word="organization" data-ar="التنظيم الإداري / المنظّمة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#6 • المهارات الأساسية</div>
+              <div class="word-title en">Organization</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌɔːr.ɡə.nəˈzeɪ.ʃən/</span>
+                <span>• أُورْڠَنَزَيْشِن</span>
+              </div>
+              <div class="silent-note">💡 أمريكي: Organization • بريطاني أيضاً: Organisation</div>
+            </div>
+            <button class="fav-btn" id="fav-6" onclick="toggleFav(6)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">التنظيم الإداري / المنظّمة</div>
+          <div class="example-box">
+            <div class="example-en en">"Good organization keeps every project on schedule."</div>
+            <div class="example-ar">التنظيم الجيد يُبقي كل مشروع ملتزماً بجدوله الزمني.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(6, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(6, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(6, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-7" data-id="7" data-cat="المهارات الأساسية" data-word="planning" data-ar="التخطيط / وضع الخطط">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#7 • المهارات الأساسية</div>
+              <div class="word-title en">Planning</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈplæn.ɪŋ/</span>
+                <span>• بْلَانِنْڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-7" onclick="toggleFav(7)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">التخطيط / وضع الخطط</div>
+          <div class="example-box">
+            <div class="example-en en">"Careful planning prevents unexpected delays at work."</div>
+            <div class="example-ar">التخطيط الدقيق يمنع التأخيرات غير المتوقعة في العمل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(7, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(7, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(7, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-8" data-id="8" data-cat="المهارات الأساسية" data-word="decision-making" data-ar="اتخاذ القرارات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#8 • المهارات الأساسية</div>
+              <div class="word-title en">Decision-making</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/dɪˈsɪʒ.ənˌmeɪ.kɪŋ/</span>
+                <span>• دِسِجِن مَيْكِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 الحسم والاختيار بين البدائل خاصة تحت الضغط</div>
+            </div>
+            <button class="fav-btn" id="fav-8" onclick="toggleFav(8)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">اتخاذ القرارات</div>
+          <div class="example-box">
+            <div class="example-en en">"Quick decision-making is essential for every project manager."</div>
+            <div class="example-ar">اتخاذ القرارات السريع أمر أساسي لكل مدير مشروع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(8, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(8, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(8, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-9" data-id="9" data-cat="المسؤوليات والأفعال الوظيفية" data-word="manage" data-ar="يدير / يوجّه">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#9 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Manage</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/ˈmæn.ɪdʒ/</span>
+                <span>• مَانِدْج</span>
+              </div>
+              <div class="silent-note">💡 الاسم: Management (الإدارة) • Manager (مدير)</div>
+            </div>
+            <button class="fav-btn" id="fav-9" onclick="toggleFav(9)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يدير / يوجّه</div>
+          <div class="example-box">
+            <div class="example-en en">"She manages a team of ten designers efficiently."</div>
+            <div class="example-ar">تدير فريقاً من عشرة مصممين بكفاءة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(9, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(9, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(9, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-10" data-id="10" data-cat="المسؤوليات والأفعال الوظيفية" data-word="organize" data-ar="ينظّم / يرتّب">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#10 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Organize</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/ˈɔːr.ɡə.naɪz/</span>
+                <span>• أُورْڠَنَايْز</span>
+              </div>
+              <div class="silent-note">💡 بريطاني أيضاً: Organise</div>
+            </div>
+            <button class="fav-btn" id="fav-10" onclick="toggleFav(10)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ينظّم / يرتّب</div>
+          <div class="example-box">
+            <div class="example-en en">"Leaders should organize projects and clarify team duties."</div>
+            <div class="example-ar">ينبغي على القادة تنظيم المشاريع وتوضيح واجبات الفريق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(10, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(10, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(10, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-11" data-id="11" data-cat="المسؤوليات والأفعال الوظيفية" data-word="support" data-ar="يدعم / يساند / دعم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#11 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Support</div>
+              <div class="ipa">
+                <span class="pos en">verb / noun</span>
+                <span class="en">/səˈpɔːrt/</span>
+                <span>• سَبُورْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-11" onclick="toggleFav(11)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يدعم / يساند / دعم</div>
+          <div class="example-box">
+            <div class="example-en en">"Colleagues should support each other during busy deadlines."</div>
+            <div class="example-ar">ينبغي أن يساند الزملاء بعضهم بعضاً خلال المواعيد النهائية المزدحمة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(11, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(11, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(11, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-12" data-id="12" data-cat="المسؤوليات والأفعال الوظيفية" data-word="supervise" data-ar="يشرف على / يراقب سير العمل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#12 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Supervise</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/ˈsuː.pər.vaɪz/</span>
+                <span>• سُوبَرْڤَايْز</span>
+              </div>
+              <div class="silent-note">💡 متابعة التنفيذ وجودة العمل والالتزام بالمعايير</div>
+            </div>
+            <button class="fav-btn" id="fav-12" onclick="toggleFav(12)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يشرف على / يراقب سير العمل</div>
+          <div class="example-box">
+            <div class="example-en en">"The manager supervises daily operations to ensure high quality."</div>
+            <div class="example-ar">يشرف المدير على العمليات اليومية لضمان الجودة العالية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(12, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(12, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(12, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-13" data-id="13" data-cat="المسؤوليات والأفعال الوظيفية" data-word="design" data-ar="يصمّم / تصميم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#13 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Design</div>
+              <div class="ipa">
+                <span class="pos en">verb / noun</span>
+                <span class="en">/dɪˈzaɪn/</span>
+                <span>• دِزَايْن</span>
+              </div>
+              <div class="silent-note">💡 حرف g صامت</div>
+            </div>
+            <button class="fav-btn" id="fav-13" onclick="toggleFav(13)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يصمّم / تصميم</div>
+          <div class="example-box">
+            <div class="example-en en">"They worked together to design a new training program."</div>
+            <div class="example-ar">عملوا معاً لتصميم برنامج تدريبي جديد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(13, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(13, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(13, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-14" data-id="14" data-cat="المسؤوليات والأفعال الوظيفية" data-word="plan" data-ar="يخطّط / خطة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#14 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Plan</div>
+              <div class="ipa">
+                <span class="pos en">verb / noun</span>
+                <span class="en">/plæn/</span>
+                <span>• بْلَان</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-14" onclick="toggleFav(14)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يخطّط / خطة</div>
+          <div class="example-box">
+            <div class="example-en en">"We need to plan next month&#x27;s schedule before Thursday."</div>
+            <div class="example-ar">نحتاج إلى التخطيط لجدول الشهر القادم قبل يوم الخميس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(14, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(14, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(14, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-15" data-id="15" data-cat="المسؤوليات والأفعال الوظيفية" data-word="control" data-ar="يتحكم في / يضبط / سيطرة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#15 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Control</div>
+              <div class="ipa">
+                <span class="pos en">verb / noun</span>
+                <span class="en">/kənˈtroʊl/</span>
+                <span>• كَنْتْرُول</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-15" onclick="toggleFav(15)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يتحكم في / يضبط / سيطرة</div>
+          <div class="example-box">
+            <div class="example-en en">"Good budgeting helps companies control their monthly costs."</div>
+            <div class="example-ar">تساعد الميزانية الجيدة الشركات على ضبط تكاليفها الشهرية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(15, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(15, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(15, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-16" data-id="16" data-cat="المسؤوليات والأفعال الوظيفية" data-word="teach" data-ar="يدرّس / يعلّم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#16 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Teach</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/tiːtʃ/</span>
+                <span>• تِيتْش</span>
+              </div>
+              <div class="silent-note">💡 الماضي والتصريف الثالث: Taught (/tɔːt/)</div>
+            </div>
+            <button class="fav-btn" id="fav-16" onclick="toggleFav(16)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يدرّس / يعلّم</div>
+          <div class="example-box">
+            <div class="example-en en">"Senior staff often teach new interns how to use office systems."</div>
+            <div class="example-ar">غالباً ما يعلّم الموظفون القدامى المتدربين الجدد كيفية استخدام أنظمة المكتب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(16, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(16, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(16, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-17" data-id="17" data-cat="المسؤوليات والأفعال الوظيفية" data-word="present" data-ar="يعرض / يقدّم عرضاً توضيحياً">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#17 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Present</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/prɪˈzent/</span>
+                <span>• بْرِزِنْت</span>
+              </div>
+              <div class="silent-note">💡 كفعل يُنبر المقطع الثاني /prɪˈzent/ • وكاسم (هدية) يُنبر الأول /ˈprez.ənt/</div>
+            </div>
+            <button class="fav-btn" id="fav-17" onclick="toggleFav(17)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يعرض / يقدّم عرضاً توضيحياً</div>
+          <div class="example-box">
+            <div class="example-en en">"She will present the quarterly results to the board tomorrow."</div>
+            <div class="example-ar">ستقدّم النتائج الفصلية أمام مجلس الإدارة غداً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(17, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(17, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(17, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-18" data-id="18" data-cat="المسؤوليات والأفعال الوظيفية" data-word="lead" data-ar="يقود / يتصدّر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#18 • المسؤوليات والأفعال الوظيفية</div>
+              <div class="word-title en">Lead</div>
+              <div class="ipa">
+                <span class="pos en">verb</span>
+                <span class="en">/liːd/</span>
+                <span>• لِيد</span>
+              </div>
+              <div class="silent-note">💡 الماضي والتصريف الثالث: Led (/led/)</div>
+            </div>
+            <button class="fav-btn" id="fav-18" onclick="toggleFav(18)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يقود / يتصدّر</div>
+          <div class="example-box">
+            <div class="example-en en">"He was chosen to lead the new marketing project."</div>
+            <div class="example-ar">اختير لقيادة مشروع التسويق الجديد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(18, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(18, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(18, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-19" data-id="19" data-cat="مصطلحات بيئة العمل" data-word="task" data-ar="مهمة محددة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#19 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Task</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/tæsk/</span>
+                <span>• تَاسْك</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /tɑːsk/ — المهام اليومية السريعة: Daily tasks</div>
+            </div>
+            <button class="fav-btn" id="fav-19" onclick="toggleFav(19)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مهمة محددة</div>
+          <div class="example-box">
+            <div class="example-en en">"Every employee has daily tasks to finish before leaving."</div>
+            <div class="example-ar">لدى كل موظف مهام يومية محددة ينهيها قبل المغادرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(19, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(19, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(19, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-20" data-id="20" data-cat="مصطلحات بيئة العمل" data-word="duty" data-ar="واجب وظيفي / التزام مهني">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#20 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Duty</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˈduː.ti/</span>
+                <span>• دُوتِي</span>
+              </div>
+              <div class="silent-note">💡 بريطاني: /ˈdjuː.ti/ — التزام مهني مستمر بحكم الوظيفة</div>
+            </div>
+            <button class="fav-btn" id="fav-20" onclick="toggleFav(20)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">واجب وظيفي / التزام مهني</div>
+          <div class="example-box">
+            <div class="example-en en">"Long-term duties define your success in the company."</div>
+            <div class="example-ar">الواجبات الوظيفية طويلة المدى تحدّد نجاحك في الشركة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(20, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(20, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(20, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-21" data-id="21" data-cat="مصطلحات بيئة العمل" data-word="responsibility" data-ar="مسؤولية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#21 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Responsibility</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/rɪˌspɒn.səˈbɪl.ə.ti/</span>
+                <span>• رِسْبُونْسَبِلَتِي</span>
+              </div>
+              <div class="silent-note">💡 تعبير مهني مهم: Take responsibility for (يتحمل المسؤولية عن)</div>
+            </div>
+            <button class="fav-btn" id="fav-21" onclick="toggleFav(21)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مسؤولية</div>
+          <div class="example-box">
+            <div class="example-en en">"True leaders take full responsibility for their team&#x27;s performance."</div>
+            <div class="example-ar">يتحمّل القادة الحقيقيون المسؤولية الكاملة عن أداء فريقهم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(21, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(21, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(21, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-22" data-id="22" data-cat="مصطلحات بيئة العمل" data-word="role" data-ar="دور وظيفي / وظيفة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#22 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Role</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/roʊl/</span>
+                <span>• رُول</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-22" onclick="toggleFav(22)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">دور وظيفي / وظيفة</div>
+          <div class="example-box">
+            <div class="example-en en">"Each team member plays an important role in the project."</div>
+            <div class="example-ar">يؤدي كل عضو في الفريق دوراً مهماً في المشروع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(22, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(22, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(22, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-23" data-id="23" data-cat="مصطلحات بيئة العمل" data-word="achievement" data-ar="إنجاز / نجاح محقّق">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#23 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Achievement</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/əˈtʃiːv.mənt/</span>
+                <span>• أَتْشِيڤْمَنْت</span>
+              </div>
+              <div class="silent-note">💡 الفعل: Achieve (ينجز / يحقق)</div>
+            </div>
+            <button class="fav-btn" id="fav-23" onclick="toggleFav(23)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">إنجاز / نجاح محقّق</div>
+          <div class="example-box">
+            <div class="example-en en">"Completing the project ahead of schedule was a great achievement."</div>
+            <div class="example-ar">كان إنهاء المشروع قبل الموعد المحدد إنجازاً رائعاً.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(23, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(23, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(23, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-24" data-id="24" data-cat="مصطلحات بيئة العمل" data-word="performance" data-ar="الأداء الوظيفي / مستوى العمل">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#24 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Performance</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/pərˈfɔːr.məns/</span>
+                <span>• بَرْفُورْمَنْس</span>
+              </div>
+              <div class="silent-note">💡 الفعل: Perform (يؤدي)</div>
+            </div>
+            <button class="fav-btn" id="fav-24" onclick="toggleFav(24)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الأداء الوظيفي / مستوى العمل</div>
+          <div class="example-box">
+            <div class="example-en en">"Regular feedback helps employees improve their performance."</div>
+            <div class="example-ar">تساعد الملاحظات المنتظمة الموظفين على تحسين أدائهم الوظيفي.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(24, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(24, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(24, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-25" data-id="25" data-cat="مصطلحات بيئة العمل" data-word="progress" data-ar="تقدّم / تطوّر إيجابي (أو يتقدّم)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#25 • مصطلحات بيئة العمل</div>
+              <div class="word-title en">Progress</div>
+              <div class="ipa">
+                <span class="pos en">noun / verb</span>
+                <span class="en">/ˈprɒɡ.res/ (noun) • /prəˈɡres/ (verb)</span>
+                <span>• بْرُوغْرِس / بْرَغْرِس</span>
+              </div>
+              <div class="silent-note">💡 كاسم يُنبر المقطع الأول • وكفعل يُنبر المقطع الثاني</div>
+            </div>
+            <button class="fav-btn" id="fav-25" onclick="toggleFav(25)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تقدّم / تطوّر إيجابي (أو يتقدّم)</div>
+          <div class="example-box">
+            <div class="example-en en">"Being reliable and flexible ensures steady progress at work."</div>
+            <div class="example-ar">التحلي بالموثوقية والمرونة يضمن تحقيق تقدّم مستمر في العمل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(25, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(25, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(25, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-26" data-id="26" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="efficient" data-ar="كفء (ينجز بأقل هدر للوقت والموارد)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#26 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Efficient</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ɪˈfɪʃ.ənt/</span>
+                <span>• إِفِشِنْت</span>
+              </div>
+              <div class="silent-note">💡 الفرق الدقيق: Efficient = بأقل هدر للوقت والموارد | Effective = يحقق الهدف</div>
+            </div>
+            <button class="fav-btn" id="fav-26" onclick="toggleFav(26)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كفء (ينجز بأقل هدر للوقت والموارد)</div>
+          <div class="example-box">
+            <div class="example-en en">"Managers make quick decisions to keep projects efficient."</div>
+            <div class="example-ar">يتخذ المديرون قرارات سريعة للحفاظ على كفاءة المشاريع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(26, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(26, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(26, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-27" data-id="27" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="effective" data-ar="فعّال / مؤثّر (يحقق النتيجة المطلوبة)">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#27 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Effective</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ɪˈfek.tɪv/</span>
+                <span>• إِفِكْتِڤ</span>
+              </div>
+              <div class="silent-note">💡 يركّز على النتيجة النهائية والأثر المطلوب</div>
+            </div>
+            <button class="fav-btn" id="fav-27" onclick="toggleFav(27)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">فعّال / مؤثّر (يحقق النتيجة المطلوبة)</div>
+          <div class="example-box">
+            <div class="example-en en">"Clear goals lead to effective solutions and better results."</div>
+            <div class="example-ar">تؤدي الأهداف الواضحة إلى حلول فعّالة ونتائج أفضل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(27, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(27, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(27, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-28" data-id="28" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="reliable" data-ar="موثوق / يُعتمد عليه">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#28 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Reliable</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/rɪˈlaɪ.ə.bəl/</span>
+                <span>• رِلَايَبُل</span>
+              </div>
+              <div class="silent-note">💡 الفعل: Rely on (يعتمد على)</div>
+            </div>
+            <button class="fav-btn" id="fav-28" onclick="toggleFav(28)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">موثوق / يُعتمد عليه</div>
+          <div class="example-box">
+            <div class="example-en en">"Every employer values a reliable worker who meets deadlines."</div>
+            <div class="example-ar">يُقدّر كل صاحب عمل الموظف الموثوق الذي يلتزم بالمواعيد النهائية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(28, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(28, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(28, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-29" data-id="29" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="flexible" data-ar="مَرِن / يتكيّف بسهولة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#29 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Flexible</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈflek.sə.bəl/</span>
+                <span>• فْلِكْسَبُل</span>
+              </div>
+              <div class="silent-note">💡 الاسم: Flexibility (المرونة)</div>
+            </div>
+            <button class="fav-btn" id="fav-29" onclick="toggleFav(29)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مَرِن / يتكيّف بسهولة</div>
+          <div class="example-box">
+            <div class="example-en en">"Flexible employees adapt smoothly to new workplace changes."</div>
+            <div class="example-ar">يتكيّف الموظفون المرِنون بسلاسة مع التغيّرات الجديدة في بيئة العمل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(29, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(29, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(29, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-30" data-id="30" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="innovative" data-ar="مُبتكِر / ذو أفكار ريادية">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#30 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Innovative</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˈɪn.ə.veɪ.tɪv/</span>
+                <span>• إِنَڤَيْتِڤ</span>
+              </div>
+              <div class="silent-note">💡 بريطاني أيضاً: /ˈɪn.ə.və.tɪv/</div>
+            </div>
+            <button class="fav-btn" id="fav-30" onclick="toggleFav(30)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مُبتكِر / ذو أفكار ريادية</div>
+          <div class="example-box">
+            <div class="example-en en">"Innovative solutions often come from thinking differently."</div>
+            <div class="example-ar">الحلول المبتكرة غالباً ما تنبع من التفكير بطريقة مختلفة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(30, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(30, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(30, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-31" data-id="31" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="responsible" data-ar="مسؤول / جدير بالثقة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#31 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Responsible</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/rɪˈspɒn.sə.bəl/</span>
+                <span>• رِسْبُونْسَبُل</span>
+              </div>
+              <div class="silent-note">💡 حرف الجر الشائع: Responsible for (مسؤول عن)</div>
+            </div>
+            <button class="fav-btn" id="fav-31" onclick="toggleFav(31)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مسؤول / جدير بالثقة</div>
+          <div class="example-box">
+            <div class="example-en en">"She is responsible for organizing the annual company event."</div>
+            <div class="example-ar">هي مسؤولة عن تنظيم الفعالية السنوية للشركة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(31, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(31, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(31, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-32" data-id="32" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="hard-working" data-ar="مجتهد / دؤوب في عمله">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#32 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Hard-working</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en">/ˌhɑːrdˈwɜːr.kɪŋ/</span>
+                <span>• هَارْدْوِيرْكِنْڠ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-32" onclick="toggleFav(32)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مجتهد / دؤوب في عمله</div>
+          <div class="example-box">
+            <div class="example-en en">"Hard-working staff members consistently achieve great results."</div>
+            <div class="example-ar">يحقق الموظفون المجتهدون نتائج رائعة باستمرار.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(32, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(32, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(32, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-33" data-id="33" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="active listening" data-ar="الاستماع النشط">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#33 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Active listening</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en">/ˌæk.tɪv ˈlɪs.ən.ɪŋ/</span>
+                <span>• أَكْتِڤ لِسِنِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 الإصغاء بتركيز وفهم كامل لوجهة نظر المتحدث قبل الرد</div>
+            </div>
+            <button class="fav-btn" id="fav-33" onclick="toggleFav(33)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الاستماع النشط</div>
+          <div class="example-box">
+            <div class="example-en en">"Active listening helps you understand your colleague&#x27;s ideas clearly."</div>
+            <div class="example-ar">يساعدك الاستماع النشط على فهم أفكار زميلك بوضوح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(33, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(33, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(33, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-34" data-id="34" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="on track" data-ar="على المسار الصحيح / وفق الخطة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#34 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">On track</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en">/ɒn træk/</span>
+                <span>• أُن تْرَاك</span>
+              </div>
+              <div class="silent-note">💡 يسير وفق الجدول الزمني المحدد دون تعطيل</div>
+            </div>
+            <button class="fav-btn" id="fav-34" onclick="toggleFav(34)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">على المسار الصحيح / وفق الخطة</div>
+          <div class="example-box">
+            <div class="example-en en">"Quick decisions keep the whole project on track."</div>
+            <div class="example-ar">القرارات السريعة تُبقي المشروع بأكمله على المسار الصحيح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(34, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(34, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(34, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-35" data-id="35" data-cat="صفات الموظف المحترف وتعبيرات الدرس" data-word="wear many hats" data-ar="يقوم بأدوار ومهام متعددة في الوقت نفسه">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#35 • صفات الموظف المحترف وتعبيرات الدرس</div>
+              <div class="word-title en">Wear many hats</div>
+              <div class="ipa">
+                <span class="pos en">idiom</span>
+                <span class="en">/wer ˈmen.i hæts/</span>
+                <span>• وِير مِنِي هَاتْس</span>
+              </div>
+              <div class="silent-note">💡 تعبير مجازي شائع في بيئة العمل والشركات الناشئة</div>
+            </div>
+            <button class="fav-btn" id="fav-35" onclick="toggleFav(35)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يقوم بأدوار ومهام متعددة في الوقت نفسه</div>
+          <div class="example-box">
+            <div class="example-en en">"In my previous job, I wore many hats, from marketing to client events."</div>
+            <div class="example-ar">في وظيفتي السابقة، قمتُ بأدوار متعددة، من التسويق إلى تنظيم فعاليات العملاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(35, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(35, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(35, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const vocab = [{"id": 1, "cat": "المهارات الأساسية", "word": "Communication", "pos": "noun", "ipa": "/kəˌmjuː.nɪˈkeɪ.ʃən/", "arPron": "كَمْيُونِكَيْشِن", "note": "يشمل الإصغاء الجيد والفهم بوضوح، لا التحدث فقط", "ar": "التواصل / مهارة التواصل", "exEn": "Good communication reduces mistakes and strengthens teamwork.", "exAr": "التواصل الجيد يقلّل الأخطاء ويعزّز روح العمل الجماعي."}, {"id": 2, "cat": "المهارات الأساسية", "word": "Teamwork", "pos": "noun", "ipa": "/ˈtiːm.wɜːrk/", "arPron": "تِيمْوِيرْك", "note": "كلمة مركبة (Team + Work) — اسم غير معدود", "ar": "العمل الجماعي / روح الفريق", "exEn": "Strong teamwork helps the group achieve shared goals faster.", "exAr": "يساعد العمل الجماعي القوي الفريق على تحقيق الأهداف المشتركة بشكل أسرع."}, {"id": 3, "cat": "المهارات الأساسية", "word": "Leadership", "pos": "noun", "ipa": "/ˈliː.dər.ʃɪp/", "arPron": "لِيدَرْشِب", "note": "اللاحقة -ship تحوّل Leader (قائد) إلى مهارة القيادة", "ar": "القيادة / مهارة توجيه الآخرين", "exEn": "Effective leadership inspires employees to do their best work.", "exAr": "القيادة الفعّالة تُلهم الموظفين لتقديم أفضل ما لديهم في العمل."}, {"id": 4, "cat": "المهارات الأساسية", "word": "Problem-solving", "pos": "noun", "ipa": "/ˈprɒb.ləmˌsɒl.vɪŋ/", "arPron": "بْرُوبْلَم سُولْڤِنْڠ", "note": "أمريكي: /ˈprɑː.bləmˌsɑːl.vɪŋ/ — تُوضع شرطة (-) عند استخدامها كمهارة واحدة", "ar": "حلّ المشكلات", "exEn": "Employees should apply problem-solving skills to daily challenges.", "exAr": "ينبغي على الموظفين تطبيق مهارات حلّ المشكلات في التحديات اليومية."}, {"id": 5, "cat": "المهارات الأساسية", "word": "Creativity", "pos": "noun", "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/", "arPron": "كْرِيَيْتِڤَتِي", "note": "الصفة: Creative (مبدع)", "ar": "الإبداع / الابتكار", "exEn": "Use creativity to design fresh ideas and smarter solutions.", "exAr": "استخدم الإبداع لتصميم أفكار جديدة وحلول أكثر ذكاءً."}, {"id": 6, "cat": "المهارات الأساسية", "word": "Organization", "pos": "noun", "ipa": "/ˌɔːr.ɡə.nəˈzeɪ.ʃən/", "arPron": "أُورْڠَنَزَيْشِن", "note": "أمريكي: Organization • بريطاني أيضاً: Organisation", "ar": "التنظيم الإداري / المنظّمة", "exEn": "Good organization keeps every project on schedule.", "exAr": "التنظيم الجيد يُبقي كل مشروع ملتزماً بجدوله الزمني."}, {"id": 7, "cat": "المهارات الأساسية", "word": "Planning", "pos": "noun", "ipa": "/ˈplæn.ɪŋ/", "arPron": "بْلَانِنْڠ", "note": "", "ar": "التخطيط / وضع الخطط", "exEn": "Careful planning prevents unexpected delays at work.", "exAr": "التخطيط الدقيق يمنع التأخيرات غير المتوقعة في العمل."}, {"id": 8, "cat": "المهارات الأساسية", "word": "Decision-making", "pos": "noun", "ipa": "/dɪˈsɪʒ.ənˌmeɪ.kɪŋ/", "arPron": "دِسِجِن مَيْكِنْڠ", "note": "الحسم والاختيار بين البدائل خاصة تحت الضغط", "ar": "اتخاذ القرارات", "exEn": "Quick decision-making is essential for every project manager.", "exAr": "اتخاذ القرارات السريع أمر أساسي لكل مدير مشروع."}, {"id": 9, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Manage", "pos": "verb", "ipa": "/ˈmæn.ɪdʒ/", "arPron": "مَانِدْج", "note": "الاسم: Management (الإدارة) • Manager (مدير)", "ar": "يدير / يوجّه", "exEn": "She manages a team of ten designers efficiently.", "exAr": "تدير فريقاً من عشرة مصممين بكفاءة."}, {"id": 10, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Organize", "pos": "verb", "ipa": "/ˈɔːr.ɡə.naɪz/", "arPron": "أُورْڠَنَايْز", "note": "بريطاني أيضاً: Organise", "ar": "ينظّم / يرتّب", "exEn": "Leaders should organize projects and clarify team duties.", "exAr": "ينبغي على القادة تنظيم المشاريع وتوضيح واجبات الفريق."}, {"id": 11, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Support", "pos": "verb / noun", "ipa": "/səˈpɔːrt/", "arPron": "سَبُورْت", "note": "", "ar": "يدعم / يساند / دعم", "exEn": "Colleagues should support each other during busy deadlines.", "exAr": "ينبغي أن يساند الزملاء بعضهم بعضاً خلال المواعيد النهائية المزدحمة."}, {"id": 12, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Supervise", "pos": "verb", "ipa": "/ˈsuː.pər.vaɪz/", "arPron": "سُوبَرْڤَايْز", "note": "متابعة التنفيذ وجودة العمل والالتزام بالمعايير", "ar": "يشرف على / يراقب سير العمل", "exEn": "The manager supervises daily operations to ensure high quality.", "exAr": "يشرف المدير على العمليات اليومية لضمان الجودة العالية."}, {"id": 13, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Design", "pos": "verb / noun", "ipa": "/dɪˈzaɪn/", "arPron": "دِزَايْن", "note": "حرف g صامت", "ar": "يصمّم / تصميم", "exEn": "They worked together to design a new training program.", "exAr": "عملوا معاً لتصميم برنامج تدريبي جديد."}, {"id": 14, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Plan", "pos": "verb / noun", "ipa": "/plæn/", "arPron": "بْلَان", "note": "", "ar": "يخطّط / خطة", "exEn": "We need to plan next month's schedule before Thursday.", "exAr": "نحتاج إلى التخطيط لجدول الشهر القادم قبل يوم الخميس."}, {"id": 15, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Control", "pos": "verb / noun", "ipa": "/kənˈtroʊl/", "arPron": "كَنْتْرُول", "note": "", "ar": "يتحكم في / يضبط / سيطرة", "exEn": "Good budgeting helps companies control their monthly costs.", "exAr": "تساعد الميزانية الجيدة الشركات على ضبط تكاليفها الشهرية."}, {"id": 16, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Teach", "pos": "verb", "ipa": "/tiːtʃ/", "arPron": "تِيتْش", "note": "الماضي والتصريف الثالث: Taught (/tɔːt/)", "ar": "يدرّس / يعلّم", "exEn": "Senior staff often teach new interns how to use office systems.", "exAr": "غالباً ما يعلّم الموظفون القدامى المتدربين الجدد كيفية استخدام أنظمة المكتب."}, {"id": 17, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Present", "pos": "verb", "ipa": "/prɪˈzent/", "arPron": "بْرِزِنْت", "note": "كفعل يُنبر المقطع الثاني /prɪˈzent/ • وكاسم (هدية) يُنبر الأول /ˈprez.ənt/", "ar": "يعرض / يقدّم عرضاً توضيحياً", "exEn": "She will present the quarterly results to the board tomorrow.", "exAr": "ستقدّم النتائج الفصلية أمام مجلس الإدارة غداً."}, {"id": 18, "cat": "المسؤوليات والأفعال الوظيفية", "word": "Lead", "pos": "verb", "ipa": "/liːd/", "arPron": "لِيد", "note": "الماضي والتصريف الثالث: Led (/led/)", "ar": "يقود / يتصدّر", "exEn": "He was chosen to lead the new marketing project.", "exAr": "اختير لقيادة مشروع التسويق الجديد."}, {"id": 19, "cat": "مصطلحات بيئة العمل", "word": "Task", "pos": "noun", "ipa": "/tæsk/", "arPron": "تَاسْك", "note": "بريطاني: /tɑːsk/ — المهام اليومية السريعة: Daily tasks", "ar": "مهمة محددة", "exEn": "Every employee has daily tasks to finish before leaving.", "exAr": "لدى كل موظف مهام يومية محددة ينهيها قبل المغادرة."}, {"id": 20, "cat": "مصطلحات بيئة العمل", "word": "Duty", "pos": "noun", "ipa": "/ˈduː.ti/", "arPron": "دُوتِي", "note": "بريطاني: /ˈdjuː.ti/ — التزام مهني مستمر بحكم الوظيفة", "ar": "واجب وظيفي / التزام مهني", "exEn": "Long-term duties define your success in the company.", "exAr": "الواجبات الوظيفية طويلة المدى تحدّد نجاحك في الشركة."}, {"id": 21, "cat": "مصطلحات بيئة العمل", "word": "Responsibility", "pos": "noun", "ipa": "/rɪˌspɒn.səˈbɪl.ə.ti/", "arPron": "رِسْبُونْسَبِلَتِي", "note": "تعبير مهني مهم: Take responsibility for (يتحمل المسؤولية عن)", "ar": "مسؤولية", "exEn": "True leaders take full responsibility for their team's performance.", "exAr": "يتحمّل القادة الحقيقيون المسؤولية الكاملة عن أداء فريقهم."}, {"id": 22, "cat": "مصطلحات بيئة العمل", "word": "Role", "pos": "noun", "ipa": "/roʊl/", "arPron": "رُول", "note": "", "ar": "دور وظيفي / وظيفة", "exEn": "Each team member plays an important role in the project.", "exAr": "يؤدي كل عضو في الفريق دوراً مهماً في المشروع."}, {"id": 23, "cat": "مصطلحات بيئة العمل", "word": "Achievement", "pos": "noun", "ipa": "/əˈtʃiːv.mənt/", "arPron": "أَتْشِيڤْمَنْت", "note": "الفعل: Achieve (ينجز / يحقق)", "ar": "إنجاز / نجاح محقّق", "exEn": "Completing the project ahead of schedule was a great achievement.", "exAr": "كان إنهاء المشروع قبل الموعد المحدد إنجازاً رائعاً."}, {"id": 24, "cat": "مصطلحات بيئة العمل", "word": "Performance", "pos": "noun", "ipa": "/pərˈfɔːr.məns/", "arPron": "بَرْفُورْمَنْس", "note": "الفعل: Perform (يؤدي)", "ar": "الأداء الوظيفي / مستوى العمل", "exEn": "Regular feedback helps employees improve their performance.", "exAr": "تساعد الملاحظات المنتظمة الموظفين على تحسين أدائهم الوظيفي."}, {"id": 25, "cat": "مصطلحات بيئة العمل", "word": "Progress", "pos": "noun / verb", "ipa": "/ˈprɒɡ.res/ (noun) • /prəˈɡres/ (verb)", "arPron": "بْرُوغْرِس / بْرَغْرِس", "note": "كاسم يُنبر المقطع الأول • وكفعل يُنبر المقطع الثاني", "ar": "تقدّم / تطوّر إيجابي (أو يتقدّم)", "exEn": "Being reliable and flexible ensures steady progress at work.", "exAr": "التحلي بالموثوقية والمرونة يضمن تحقيق تقدّم مستمر في العمل."}, {"id": 26, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Efficient", "pos": "adj", "ipa": "/ɪˈfɪʃ.ənt/", "arPron": "إِفِشِنْت", "note": "الفرق الدقيق: Efficient = بأقل هدر للوقت والموارد | Effective = يحقق الهدف", "ar": "كفء (ينجز بأقل هدر للوقت والموارد)", "exEn": "Managers make quick decisions to keep projects efficient.", "exAr": "يتخذ المديرون قرارات سريعة للحفاظ على كفاءة المشاريع."}, {"id": 27, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Effective", "pos": "adj", "ipa": "/ɪˈfek.tɪv/", "arPron": "إِفِكْتِڤ", "note": "يركّز على النتيجة النهائية والأثر المطلوب", "ar": "فعّال / مؤثّر (يحقق النتيجة المطلوبة)", "exEn": "Clear goals lead to effective solutions and better results.", "exAr": "تؤدي الأهداف الواضحة إلى حلول فعّالة ونتائج أفضل."}, {"id": 28, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Reliable", "pos": "adj", "ipa": "/rɪˈlaɪ.ə.bəl/", "arPron": "رِلَايَبُل", "note": "الفعل: Rely on (يعتمد على)", "ar": "موثوق / يُعتمد عليه", "exEn": "Every employer values a reliable worker who meets deadlines.", "exAr": "يُقدّر كل صاحب عمل الموظف الموثوق الذي يلتزم بالمواعيد النهائية."}, {"id": 29, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Flexible", "pos": "adj", "ipa": "/ˈflek.sə.bəl/", "arPron": "فْلِكْسَبُل", "note": "الاسم: Flexibility (المرونة)", "ar": "مَرِن / يتكيّف بسهولة", "exEn": "Flexible employees adapt smoothly to new workplace changes.", "exAr": "يتكيّف الموظفون المرِنون بسلاسة مع التغيّرات الجديدة في بيئة العمل."}, {"id": 30, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Innovative", "pos": "adj", "ipa": "/ˈɪn.ə.veɪ.tɪv/", "arPron": "إِنَڤَيْتِڤ", "note": "بريطاني أيضاً: /ˈɪn.ə.və.tɪv/", "ar": "مُبتكِر / ذو أفكار ريادية", "exEn": "Innovative solutions often come from thinking differently.", "exAr": "الحلول المبتكرة غالباً ما تنبع من التفكير بطريقة مختلفة."}, {"id": 31, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Responsible", "pos": "adj", "ipa": "/rɪˈspɒn.sə.bəl/", "arPron": "رِسْبُونْسَبُل", "note": "حرف الجر الشائع: Responsible for (مسؤول عن)", "ar": "مسؤول / جدير بالثقة", "exEn": "She is responsible for organizing the annual company event.", "exAr": "هي مسؤولة عن تنظيم الفعالية السنوية للشركة."}, {"id": 32, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Hard-working", "pos": "adj", "ipa": "/ˌhɑːrdˈwɜːr.kɪŋ/", "arPron": "هَارْدْوِيرْكِنْڠ", "note": "", "ar": "مجتهد / دؤوب في عمله", "exEn": "Hard-working staff members consistently achieve great results.", "exAr": "يحقق الموظفون المجتهدون نتائج رائعة باستمرار."}, {"id": 33, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Active listening", "pos": "noun", "ipa": "/ˌæk.tɪv ˈlɪs.ən.ɪŋ/", "arPron": "أَكْتِڤ لِسِنِنْڠ", "note": "الإصغاء بتركيز وفهم كامل لوجهة نظر المتحدث قبل الرد", "ar": "الاستماع النشط", "exEn": "Active listening helps you understand your colleague's ideas clearly.", "exAr": "يساعدك الاستماع النشط على فهم أفكار زميلك بوضوح."}, {"id": 34, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "On track", "pos": "phrase", "ipa": "/ɒn træk/", "arPron": "أُن تْرَاك", "note": "يسير وفق الجدول الزمني المحدد دون تعطيل", "ar": "على المسار الصحيح / وفق الخطة", "exEn": "Quick decisions keep the whole project on track.", "exAr": "القرارات السريعة تُبقي المشروع بأكمله على المسار الصحيح."}, {"id": 35, "cat": "صفات الموظف المحترف وتعبيرات الدرس", "word": "Wear many hats", "pos": "idiom", "ipa": "/wer ˈmen.i hæts/", "arPron": "وِير مِنِي هَاتْس", "note": "تعبير مجازي شائع في بيئة العمل والشركات الناشئة", "ar": "يقوم بأدوار ومهام متعددة في الوقت نفسه", "exEn": "In my previous job, I wore many hats, from marketing to client events.", "exAr": "في وظيفتي السابقة، قمتُ بأدوار متعددة، من التسويق إلى تنظيم فعاليات العملاء."}];
+    let currentCat = "الكل";
+    let accent = "en-US";
+    let favs = [];
+    let showFavOnly = false;
+    let autoPlaying = false;
+    let autoIndex = 0;
+
+    const banner = document.getElementById("ql-banner");
+    if (banner) banner.style.display = "none";
+
+    try {
+      favs = JSON.parse(localStorage.getItem("work_skills_responsibilities_favs") || "[]");
+    } catch (e) {
+      favs = [];
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("accent-us").classList.toggle("active", lang === "en-US");
+      document.getElementById("accent-gb").classList.toggle("active", lang === "en-GB");
+    }
+
+    function speakById(id, mode) {
+      const item = vocab.find(v => v.id === id);
+      if (!item) return;
+      if (mode === "slow") speak(item.word, 0.55, id);
+      else if (mode === "normal") speak(item.word, 0.95, id);
+      else speak(item.exEn, 0.92, id);
+    }
+
+    function speak(text, rate, cardId, onEnd) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+      if (cardId) {
+        const el = document.getElementById("card-" + cardId);
+        if (el) el.classList.add("speaking");
+      }
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = accent;
+      utter.rate = rate || 0.95;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang === accent) || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (match) utter.voice = match;
+      utter.onend = () => {
+        document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function toggleFav(id) {
+      if (favs.includes(id)) favs = favs.filter(x => x !== id);
+      else favs.push(id);
+      try { localStorage.setItem("work_skills_responsibilities_favs", JSON.stringify(favs)); } catch (e) {}
+      syncFavUI();
+      applyFilters();
+    }
+
+    function syncFavUI() {
+      document.getElementById("fav-count").textContent = favs.length;
+      vocab.forEach(item => {
+        const btn = document.getElementById("fav-" + item.id);
+        if (btn) btn.classList.toggle("active", favs.includes(item.id));
+      });
+    }
+
+    function toggleFavFilter() {
+      showFavOnly = !showFavOnly;
+      document.getElementById("fav-filter").classList.toggle("active", showFavOnly);
+      applyFilters();
+    }
+
+    function selectCategory(idx) {
+      const cats = ["الكل", ...new Set(vocab.map(v => v.cat))];
+      currentCat = cats[idx] || "الكل";
+      renderTabs();
+      applyFilters();
+    }
+
+    function getVisibleItems() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      return vocab.filter(item => {
+        const matchCat = currentCat === "الكل" || item.cat === currentCat;
+        const matchFav = !showFavOnly || favs.includes(item.id);
+        const matchQ = !q || item.word.toLowerCase().includes(q) || item.ar.includes(q);
+        return matchCat && matchFav && matchQ;
+      });
+    }
+
+    function applyFilters() {
+      const visibleIds = new Set(getVisibleItems().map(v => v.id));
+      let count = 0;
+      vocab.forEach(item => {
+        const el = document.getElementById("card-" + item.id);
+        if (!el) return;
+        const show = visibleIds.has(item.id);
+        el.classList.toggle("hidden", !show);
+        if (show) count++;
+      });
+      document.getElementById("stats-line").textContent = "عدد المفردات المعروضة: " + count;
+    }
+
+    function toggleAutoPlay() {
+      const btn = document.getElementById("auto-play-btn");
+      if (autoPlaying) {
+        autoPlaying = false;
+        window.speechSynthesis.cancel();
+        btn.textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const list = getVisibleItems();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIndex = 0;
+      btn.textContent = "⏹️ إيقاف التشغيل";
+      playNextInQueue(list);
+    }
+
+    function playNextInQueue(list) {
+      if (!autoPlaying || autoIndex >= list.length) {
+        autoPlaying = false;
+        document.getElementById("auto-play-btn").textContent = "▶️ تشغيل القائمة تلقائياً";
+        return;
+      }
+      const item = list[autoIndex];
+      const el = document.getElementById("card-" + item.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      speak(item.word, 0.55, item.id, () => {
+        if (!autoPlaying) return;
+        setTimeout(() => {
+          speak(item.word, 0.95, item.id, () => {
+            autoIndex++;
+            setTimeout(() => playNextInQueue(list), 500);
+          });
+        }, 350);
+      });
+    }
+
+    function renderTabs() {
+      const cats = ["الكل", ...new Set(vocab.map(v => v.cat))];
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = cats.map((c, idx) =>
+        `<button class="tab ${c === currentCat ? 'active' : ''}" onclick="selectCategory(${idx})">${c}</button>`
+      ).join("");
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {};
+    }
+    syncFavUI();
+    renderTabs();
+    applyFilters();
+  </script>
+</body>
+</html>
