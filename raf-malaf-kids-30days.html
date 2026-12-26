@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رحلة طفلي لتعلّم الإنجليزية في 30 يومًا | رف وملف</title>
+  <style>
+    :root {
+      --bg: #FFFBF4;
+      --surface: #FFFFFF;
+      --teal: #0F766E;
+      --teal-dark: #115E59;
+      --teal-light: #CCFBF1;
+      --teal-soft: #F0FDFA;
+      --amber: #F59E0B;
+      --amber-soft: #FFFBEB;
+      --coral: #F97316;
+      --coral-soft: #FFF7ED;
+      --sky: #0284C7;
+      --sky-soft: #F0F9FF;
+      --pink: #DB2777;
+      --pink-soft: #FDF2F8;
+      --green: #16A34A;
+      --green-soft: #F0FDF4;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E9DFCE;
+      --shadow: 0 8px 24px rgba(15, 118, 110, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 80px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; font-family: "Trebuchet MS", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .ipa { direction: ltr; unicode-bidi: isolate; font-family: "Lucida Sans Unicode", "Segoe UI", Arial, sans-serif; }
+
+    .hero {
+      background: linear-gradient(135deg, #0F766E 0%, #0D9488 55%, #14B8A6 100%);
+      color: #fff;
+      padding: 26px 16px 22px;
+      text-align: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 1.7rem; font-weight: 900; margin-bottom: 6px; }
+    .hero p { font-size: 0.94rem; color: #E6FFFA; max-width: 720px; margin: 0 auto 14px; }
+    .hero-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; align-items: center; }
+    .pill-btn {
+      border: 1.5px solid rgba(255,255,255,0.4);
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .pill-btn.active { background: #fff; color: var(--teal-dark); border-color: #fff; }
+    .progress-pill {
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .main-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 251, 244, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 12px;
+      display: flex;
+      gap: 7px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .nav-btn.active {
+      background: var(--teal);
+      color: #fff;
+      border-color: var(--teal);
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.22);
+    }
+
+    .container { max-width: 1080px; margin: 20px auto; padding: 0 14px; }
+    .section { display: none; }
+    .section.active { display: block; }
+
+    .panel {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .panel-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--teal-dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .panel-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
+    .guide-card { background: var(--amber-soft); border: 1.5px solid #FDE68A; border-radius: 16px; padding: 14px; }
+    .guide-card h4 { color: #92400E; font-size: 0.95rem; margin-bottom: 4px; }
+    .guide-card p { font-size: 0.85rem; color: #475569; }
+
+    .week-block { margin-bottom: 20px; }
+    .week-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--teal-soft);
+      border: 1.5px solid var(--teal-light);
+      color: var(--teal-dark);
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-weight: 900;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .days-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
+    .day-tile {
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.16s, border-color 0.16s;
+      position: relative;
+      font-family: inherit;
+    }
+    .day-tile:hover { transform: translateY(-3px); border-color: var(--teal); }
+    .day-tile.done { background: var(--green-soft); border-color: #86EFAC; }
+    .day-tile.review-tile { background: var(--amber-soft); border-color: #FCD34D; }
+    .day-num { font-size: 0.76rem; font-weight: 800; color: var(--muted); }
+    .day-big { font-size: 1.75rem; font-weight: 900; color: var(--teal-dark); line-height: 1.25; margin: 2px 0; }
+    .day-word { font-size: 0.84rem; font-weight: 700; color: var(--text); }
+    .day-star { position: absolute; top: 8px; left: 8px; font-size: 1rem; }
+
+    .lesson-topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .btn {
+      border: none;
+      border-radius: 14px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s;
+    }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-amber { background: var(--amber); color: #fff; }
+    .btn-soft { background: #fff; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-soft:hover { border-color: var(--teal); color: var(--teal-dark); }
+    .btn-green { background: var(--green); color: #fff; }
+
+    .lesson-hero-grid { display: grid; grid-template-columns: 180px 1fr; gap: 20px; align-items: center; }
+    @media (max-width: 680px) {
+      .lesson-hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .svg-holder { margin: 0 auto; }
+      .audio-row, .word-line { justify-content: center; }
+    }
+    .svg-holder { width: 170px; height: 170px; }
+    .vocab-svg { width: 100%; height: 100%; display: block; }
+    .big-letter-badge {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 12px;
+      background: var(--teal-soft);
+      border: 2px solid var(--teal-light);
+      padding: 6px 18px;
+      border-radius: 18px;
+      margin-bottom: 10px;
+    }
+    .big-letter-badge .letters { font-size: 2.6rem; font-weight: 900; color: var(--teal-dark); line-height: 1.1; }
+    .big-letter-badge .phoneme { font-size: 1.35rem; font-weight: 800; color: var(--coral); background: #fff; padding: 2px 10px; border-radius: 10px; }
+    .word-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+    .word-main { font-size: 2rem; font-weight: 900; color: #0F172A; }
+    .word-ar { font-size: 1.3rem; font-weight: 800; color: var(--teal); }
+    .ipa-tag { font-size: 0.9rem; color: var(--muted); background: #F1F5F9; padding: 3px 10px; border-radius: 8px; font-weight: 700; }
+    .sound-guide-box { background: var(--amber-soft); border: 1.5px solid #FDE68A; border-radius: 14px; padding: 10px 14px; margin: 10px 0 12px; font-size: 0.9rem; }
+    .sentence-box { background: var(--sky-soft); border: 1.5px solid #BAE6FD; border-radius: 14px; padding: 12px 15px; margin: 10px 0 12px; }
+    .sentence-en { font-size: 1.22rem; font-weight: 900; color: #0369A1; }
+    .sentence-ar { font-size: 0.95rem; color: #334155; font-weight: 700; }
+    .audio-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+    .mom-game-box { background: var(--pink-soft); border: 1.5px solid #FBCFE8; border-radius: 16px; padding: 14px 16px; margin-top: 14px; font-size: 0.92rem; }
+    .mom-game-box strong { color: var(--pink); }
+
+    .trace-wrap { background: #FFFDF9; border: 2px dashed #CBD5E1; border-radius: 18px; padding: 12px; text-align: center; }
+    .trace-canvas {
+      width: 100%;
+      max-width: 680px;
+      height: 190px;
+      background: #FFFFFF;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      touch-action: none;
+      cursor: crosshair;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    .trace-tools { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .color-dot { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2px #CBD5E1; cursor: pointer; }
+    .color-dot.active { box-shadow: 0 0 0 3px #0F172A; transform: scale(1.1); }
+
+    .hunt-grid { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 14px 0; }
+    .hunt-bubble {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      border: 2.5px solid var(--border);
+      background: #fff;
+      font-size: 1.7rem;
+      font-weight: 900;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .hunt-bubble.correct { background: var(--green-soft); border-color: var(--green); color: var(--green); transform: scale(1.08); }
+    .hunt-bubble.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+
+    .quiz-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 12px; margin-top: 12px; }
+    .quiz-opt {
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 10px;
+      cursor: pointer;
+      text-align: center;
+      font-family: inherit;
+      font-size: 1.15rem;
+      font-weight: 900;
+      transition: all 0.15s;
+    }
+    .quiz-opt:hover { border-color: var(--teal); }
+    .quiz-opt.correct { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+    .quiz-opt.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+    .quiz-opt .mini-svg { width: 86px; height: 86px; margin: 0 auto 6px; }
+    .feedback-msg { margin-top: 12px; font-weight: 800; font-size: 0.98rem; min-height: 26px; text-align: center; }
+
+    .blend-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+    .blend-card { background: #fff; border: 2px solid var(--border); border-radius: 18px; padding: 16px; text-align: center; }
+    .sound-tiles { display: flex; justify-content: center; gap: 8px; margin: 10px 0; direction: ltr; }
+    .sound-tile {
+      width: 44px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--amber-soft);
+      border: 2px solid #FBBF24;
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #92400E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .blend-word-big { font-size: 1.65rem; font-weight: 900; color: var(--teal-dark); margin: 4px 0; }
+
+    .story-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .story-card { background: var(--sky-soft); border: 2px solid #BAE6FD; border-radius: 18px; padding: 18px; }
+    .story-line {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #0F172A;
+      margin: 6px 0;
+      background: #fff;
+      padding: 8px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .num-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .num-card { background: #fff; border: 2px solid var(--border); border-radius: 18px; padding: 14px; text-align: center; cursor: pointer; }
+    .num-big { font-size: 2.3rem; font-weight: 900; line-height: 1.1; }
+    .dots-row { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin: 8px 0; min-height: 22px; }
+    .count-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+
+    .color-card { border-radius: 18px; padding: 16px; text-align: center; cursor: pointer; border: 2px solid var(--border); background: #fff; }
+    .color-swatch { width: 68px; height: 68px; border-radius: 50%; margin: 0 auto 10px; border: 4px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.14); }
+
+    .flash-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 14px; }
+    .flash-card {
+      background: #fff;
+      border: 2px dashed #CBD5E1;
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .flash-card:hover { transform: translateY(-3px); border-color: var(--teal); border-style: solid; }
+    .flash-card .svg-mini { width: 105px; height: 105px; margin: 0 auto 8px; }
+
+    .pair-card { background: #fff; border: 2px solid var(--border); border-radius: 18px; padding: 16px; margin-bottom: 12px; }
+    .pair-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+
+    .cert-frame {
+      background: linear-gradient(180deg, #FFFDF7 0%, #FEF3C7 100%);
+      border: 8px double #0F766E;
+      border-radius: 24px;
+      padding: 34px 24px;
+      text-align: center;
+      max-width: 780px;
+      margin: 14px auto;
+    }
+    .cert-title { font-size: 2rem; font-weight: 900; color: var(--teal-dark); margin: 8px 0; }
+    .cert-name-display {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--coral);
+      border-bottom: 3px dashed #F59E0B;
+      display: inline-block;
+      min-width: 240px;
+      padding: 4px 18px;
+      margin: 12px 0;
+    }
+    .cert-inputs { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 14px; }
+    .text-in { padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 0.95rem; min-width: 210px; }
+
+    .ref-item { border-right: 4px solid var(--teal); background: #F8FAFC; padding: 10px 14px; border-radius: 10px; margin-bottom: 10px; font-size: 0.9rem; }
+    .key-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 10px; }
+    .key-table th, .key-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: right; }
+    .key-table th { background: var(--teal-soft); color: var(--teal-dark); }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 26px; padding: 16px; }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .hero, .main-nav, .no-print, footer { display: none !important; }
+      .section { display: none !important; }
+      .section.print-target { display: block !important; }
+      .panel { border: none; box-shadow: none; padding: 0; }
+      .flash-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .flash-card { break-inside: avoid; page-break-inside: avoid; border: 1.5px dashed #64748B; }
+      .cert-frame { margin: 0 auto; border-width: 8px; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-badge">📚 متجر رف وملف • من 5 إلى 7 سنوات • 15 دقيقة يوميًا</div>
+    <h1>رحلة طفلي لتعلّم الإنجليزية في 30 يومًا</h1>
+    <p>منهج صوتي تفاعلي متدرّج (SATPIN) لتأسيس الطفل من الصفر: الحروف، الأصوات الصحيحة، دمج الكلمات، القصص، الأرقام، الألوان، والتتبع المباشر بالصوت</p>
+    <div class="hero-controls">
+      <button class="pill-btn active" id="btn-uk" onclick="setAccent('en-GB')">🇬🇧 بريطاني UK (موصى به للصوتيات)</button>
+      <button class="pill-btn" id="btn-us" onclick="setAccent('en-US')">🇺🇸 أمريكي US</button>
+      <button class="pill-btn active" id="btn-sfx" onclick="toggleSfx()">🔔 أصوات التشجيع: شغّالة</button>
+      <span class="progress-pill">⭐ إنجاز طفلي: <span id="star-total">0</span> / 30 يوم</span>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <button class="nav-btn active" id="nav-map" onclick="showTab('map')">🗺️ خريطة الـ 30 يومًا</button>
+    <button class="nav-btn" id="nav-lesson" onclick="showTab('lesson')">📖 درس اليوم (<span id="nav-day-lbl">1</span>)</button>
+    <button class="nav-btn" id="nav-blend" onclick="showTab('blend')">🔤 الدمج والقصص والأصوات</button>
+    <button class="nav-btn" id="nav-themes" onclick="showTab('themes')">🎨 الأرقام والألوان والجسم</button>
+    <button class="nav-btn" id="nav-cards" onclick="showTab('cards')">🃏 بطاقات مصوّرة (30)</button>
+    <button class="nav-btn" id="nav-cert" onclick="showTab('cert')">🏆 التحدي والشهادة والمراجع</button>
+  </nav>
+
+  <main class="container">
+    <section id="sec-map" class="section active">
+      <div class="panel">
+        <div class="panel-title">👩‍👧 دليل الأم السريع: كيف نطبّق درس اليوم في 15 دقيقة؟</div>
+        <p class="panel-sub">لا تحتاجين إلى أي خبرة مسبقة باللغة الإنجليزية؛ اضغطي أزرار النطق المباشر واتبعي هذه الخطوات الأربع كل يوم:</p>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <h4>1️⃣ دقيقتان للتذكّر</h4>
+            <p>افتحي بطاقة من درس سابق واسألي طفلك عن اسم الصورة أو دَعيه يشير إليها. الإشارة أولًا خطوة طبيعية وممتازة!</p>
+          </div>
+          <div class="guide-card">
+            <h4>2️⃣ 5 دقائق للاستماع واللعب</h4>
+            <p>اسمعا الكلمة ببطء ثم بسرعة عادية. فرّقي بين <b>اسم الحرف</b> و<b>صوته النقي</b> دون إضافة حركة في آخره، ثم طبّقا اللعبة المقترحة.</p>
+          </div>
+          <div class="guide-card">
+            <h4>3️⃣ 6 دقائق للتطبيق والتتبّع</h4>
+            <p>يتتبّع الطفل الحرف الكبير والصغير بإصبعه أو القلم على اللوحة التفاعلية، ثم يحل لعبة الحروف والتمرين اليومي.</p>
+          </div>
+          <div class="guide-card">
+            <h4>4️⃣ دقيقتان للختام والتحفيز</h4>
+            <p>ردّدا جملة اليوم مع حركة تمثيلية، ثم اضغطا زر «أكملتُ اليوم ⭐» لتلوين نجمة جديدة في خريطة الرحلة!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">🗺️ خريطة الرحلة التفاعلية (30 يومًا بنظام الصوتيات SATPIN)</div>
+        <p class="panel-sub">بدأنا بحروف <b>S A T P I N</b> بدلًا من A B C لأن هذا التسلسل العلمي (Letters and Sounds) يمكّن الطفل من دمج وقراءة كلمات حقيقية مثل <span class="en"><b>sat, pin, tap</b></span> منذ الأسبوع الأول!</p>
+        <div id="roadmap-container"></div>
+      </div>
+    </section>
+
+    <section id="sec-lesson" class="section">
+      <div class="lesson-topbar">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-soft" onclick="openDay(Math.max(1, currentDay - 1))">⬅️ اليوم السابق</button>
+          <button class="btn btn-soft" onclick="openDay(Math.min(30, currentDay + 1))">اليوم التالي ➡️</button>
+        </div>
+        <button class="btn btn-soft" onclick="showTab('map')">🗺️ العودة للخريطة</button>
+      </div>
+      <div id="lesson-body"></div>
+    </section>
+
+    <section id="sec-blend" class="section">
+      <div class="panel">
+        <div class="panel-title">🧩 مختبر دمج الأصوات وقراءة الكلمات (Phonics Blending Lab)</div>
+        <p class="panel-sub">انطق الأصوات من اليسار إلى اليمين ثم اضغط على زر القراءة لسماع الكلمة المدموجة ببطء وبسرعة عادية:</p>
+        <div class="blend-grid" id="blending-container"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">📚 ثلاث حكايات قصيرة جدًا (يقرؤها الطفل بنفسه!)</div>
+        <p class="panel-sub">مكوّنة بالكامل من الحروف التي تعلّمها الطفل. دَعيه يحاول القراءة أولًا ثم اضغطي على الجملة لسماع النطق الصحيح:</p>
+        <div class="story-grid" id="stories-container"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">👂 تدريب الأذن: التمييز بين الأصوات المتشابهة</div>
+        <p class="panel-sub">اضغطي على الكلمتين المتقابلتين ليلاحظ الطفل الفرق الدقيق في المخرج والنطق:</p>
+        <div id="pairs-container"></div>
+      </div>
+    </section>
+
+    <section id="sec-themes" class="section">
+      <div class="panel">
+        <div class="panel-title">🔢 الأرقام من 1 إلى 10 (Numbers 1–10)</div>
+        <p class="panel-sub">اضغطي على أي رقم لسماع نطقه الصحيح وعدّ النقاط الملوّنة مع طفلك:</p>
+        <div class="num-grid" id="numbers-container"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">🎨 الألوان الأساسية (Colors)</div>
+        <p class="panel-sub">اضغطي على أي لون لسماع نطقه، واطلبي من طفلك الإشارة إلى شيء بنفس اللون في الغرفة:</p>
+        <div class="num-grid" id="colors-container"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">🤸 أجزاء الجسم والأوامر الحركية (Body Parts &amp; Commands)</div>
+        <p class="panel-sub">تعلّم بالحركة! اضغطي زر الكلمة أو زر الأمر الحركي ليطبّقه طفلك بمرح:</p>
+        <div class="blend-grid" id="body-container"></div>
+      </div>
+    </section>
+
+    <section id="sec-cards" class="section">
+      <div class="panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+          <div>
+            <div class="panel-title">🃏 بطاقات الصور التعليمية (30 مفردة مصوّرة)</div>
+            <p class="panel-sub" style="margin-bottom:0;">اضغطي على أي بطاقة للاستماع المباشر، أو اطبعيها بمقاس A4 وقصّيها على الخطوط المتقطعة للّعب والمراجعة!</p>
+          </div>
+          <button class="btn btn-teal no-print" onclick="printSection('sec-cards')">🖨️ طباعة البطاقات للقص (A4)</button>
+        </div>
+        <div class="flash-grid" id="flashcards-container"></div>
+      </div>
+    </section>
+
+    <section id="sec-cert" class="section">
+      <div class="panel no-print">
+        <div class="panel-title">🎯 التحدي الختامي التفاعلي (ماذا أستطيع أن أفعل؟)</div>
+        <p class="panel-sub">تحدٍّ لطيف وممتع من 6 أسئلة لتقييم ما تعلّمه طفلك بعد إكمال الرحلة دون توتر:</p>
+        <div id="final-quiz-container"></div>
+      </div>
+
+      <div class="panel" id="cert-print-box">
+        <div class="panel-title no-print">🏆 شهادة إنجاز طفلي (جاهزة للتخصيص والطباعة A4)</div>
+        <div class="cert-inputs no-print">
+          <input type="text" class="text-in" id="child-name-in" placeholder="اكتبي اسم طفلك هنا..." oninput="updateCert()" />
+          <input type="text" class="text-in" id="cert-date-in" placeholder="التاريخ (مثال: 2026/12/26)" oninput="updateCert()" />
+          <button class="btn btn-teal" onclick="printSection('sec-cert')">🖨️ طباعة / حفظ الشهادة PDF</button>
+        </div>
+        <div class="cert-frame">
+          <div style="font-size:2.4rem;">🌟 🏅 🌟</div>
+          <div style="font-weight:800; color:#0F766E; letter-spacing:1px;">متجر رف وملف • Raf &amp; Malaf</div>
+          <div class="cert-title">شهادة إنجاز وتفوّق</div>
+          <div class="en" style="font-size:1.15rem; font-weight:800; color:#B45309; margin-bottom:10px;">Certificate of Achievement — My 30-Day English Journey</div>
+          <p style="font-size:1.05rem; color:#334155;">بكل فخر وسعادة نمنح هذه الشهادة إلى البطل / البطلة:</p>
+          <div class="cert-name-display" id="cert-name-out">اسم طفلك البطل</div>
+          <p style="font-size:1rem; color:#334155; max-width:560px; margin:8px auto 16px;">
+            لإتمامه بنجاح رحلة تعلّم الحروف والأصوات والكلمات الإنجليزية الأساسية في 30 يومًا، احتفالًا بكل كلمة جديدة وكل محاولة شجاعة!
+          </p>
+          <div style="display:flex; justify-content:space-around; flex-wrap:wrap; gap:16px; margin-top:20px; font-weight:800; color:#475569;">
+            <div>التاريخ: <span id="cert-date-out">____ / ____ / 2026</span></div>
+            <div>توقيع الأم / المعلّمة: ________________</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel no-print">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div class="panel-title" style="margin-bottom:0;">🔑 دليل الإجابات النموذجية للأم (Answer Key)</div>
+          <button class="btn btn-soft" onclick="toggleAnswerKey()">إظهار / إخفاء دليل الإجابات</button>
+        </div>
+        <div id="answer-key-box" style="display:none; margin-top:12px;"></div>
+      </div>
+
+      <div class="panel no-print">
+        <div class="panel-title">📚 المراجع العلمية والتربوية الموثوقة</div>
+        <p class="panel-sub">تم بناء تسلسل الأصوات، الرموز الصوتية (IPA)، والمفردات الأساسية استنادًا إلى المعايير المعتمدة في تعليم الإنجليزية للأطفال:</p>
+        <div class="ref-item">
+          <b>1. UK Department for Education (DfES, 2007) — Letters and Sounds: Principles and Practice of High Quality Phonics (Phases 2 &amp; 3)</b><br/>
+          المرجع الأساسي لتسلسل تدريس الحروف الصوتية بدءًا بمجموعة (S, A, T, P, I, N) لتمكين الطفل من دمج الأصوات وقراءة الكلمات البسيطة مبكرًا.
+        </div>
+        <div class="ref-item">
+          <b>2. Oxford University Press — Oxford Owl: Phonics &amp; Pure Sounds Guide</b><br/>
+          المرجع المعتمد لنطق الأصوات النقية (Pure Sounds) دون إضافة حركات زائدة بعد الحروف الساكنة، وتدريب الدمج الصوتي (Blending) والتحليل (Segmenting).
+        </div>
+        <div class="ref-item">
+          <b>3. Cambridge University Press — Cambridge Dictionary &amp; Pre A1 Starters Wordlist</b><br/>
+          المرجع المعتمد لتدقيق الرموز الصوتية البريطانية والأمريكية (IPA)، واختيار المفردات المحسوسة المناسبة لأطفال الفئة العمرية 5–7 سنوات.
+        </div>
+        <div class="ref-item">
+          <b>4. British Council — LearnEnglish Kids: Teaching English at Home</b><br/>
+          المرجع التربوي لبناء الجلسات المنزلية القصيرة (15 دقيقة يوميًا)، والتعلّم باللعب والحركة (TPR)، وتقبّل الإشارة قبل النطق في المراحل الأولى.
+        </div>
+        <p style="font-size:0.8rem; color:var(--muted); margin-top:8px;">
+          * ملاحظة حقوقية: جميع النصوص التعليمية، الأنشطة، الكود البرمجي، والرسومات المتجهة (SVG) أُعدّت حصريًا لمتجر <b>«رف وملف»</b> للاستخدام التعليمي والتجاري، والمراجع المذكورة هي مصادر تربوية استرشادية ولا تعني اعتمادًا رسميًا من تلك الجهات.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 متجر <b>رف وملف</b> — رحلة طفلي لتعلّم الإنجليزية في 30 يومًا (نسخة تفاعلية قابلة للطباعة)
+  </footer>
+
+  <script>
+    const DATA = {"days": [{"day": 1, "week": 1, "type": "letter", "upper": "S", "lower": "s", "phoneme": "/s/", "arSound": "صوت «س» هامس متواصل (بلا حركة بعده)", "mouthTip": "مدّي صوت «س» بلطف دون إضافة فتحة أو ضمة، ثم قولي الكلمة كاملة.", "word": "sun", "ipaUK": "/sʌn/", "ipaUS": "/sʌn/", "ar": "شمس", "sentence": "I see the sun.", "sentAr": "أرى الشمس.", "game": "ارسمي شمسًا على ورقة وأخفيها خلف ظهرك، ثم أظهريها ببطء وقولي الجملة، واطلبي من طفلك رفع يديه كلما سمع كلمة sun.", "hunt": ["S", "w", "s", "c", "h", "S", "f", "s"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اختر صورتها الصحيحة:", "target": "sun", "options": ["sun", "apple", "pen"]}}, {"day": 2, "week": 1, "type": "letter", "upper": "A", "lower": "a", "phoneme": "/æ/", "arSound": "صوت «أ» قصير بفتح الفم قليلًا للأسفل", "mouthTip": "اخفضي الفك قليلًا وانطقي الصوت الأول قصيرًا كما في بداية apple، وقارنيه بصوت الأمس /s/.", "word": "apple", "ipaUK": "/ˈæp.əl/", "ipaUS": "/ˈæp.əl/", "ar": "تفاحة", "sentence": "An apple, please.", "sentAr": "تفاحة، من فضلك.", "game": "لعبة المتجر الصغير: ضعي بطاقة التفاحة والشمس أمامكما، اطلبي التفاحة بالجملة ثم تبادلا الأدوار.", "hunt": ["A", "j", "z", "a", "A", "e", "a", "n"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال الكلمة:", "pattern": "_pple", "answer": "a", "options": ["a", "s", "t"], "img": "apple"}}, {"day": 3, "week": 1, "type": "letter", "upper": "T", "lower": "t", "phoneme": "/t/", "arSound": "صوت «ت» خفيف وسريع (بدون حركة بعده)", "mouthTip": "ضعي طرف لسانك خلف الأسنان العليا وأطلقي الصوت سريعًا وخفيفًا دون مدّ.", "word": "tiger", "ipaUK": "/ˈtaɪ.ɡər/", "ipaUS": "/ˈtaɪ.ɡɚ/", "ar": "نمر", "sentence": "It's a tiger.", "sentAr": "إنه نمر.", "game": "اصنعي مخالب نمر بيديك؛ اذكري sun وapple وtiger بترتيب عشوائي، ولا يحرّك طفلك يديه إلا عند سماع tiger.", "hunt": ["t", "b", "T", "f", "l", "T", "t", "h"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لبداية كلمة نمر:", "pattern": "_iger", "answer": "t", "options": ["t", "a", "s"], "img": "tiger"}}, {"day": 4, "week": 1, "type": "letter", "upper": "P", "lower": "p", "phoneme": "/p/", "arSound": "صوت «پ» مهموس مع دفعة هواء واضحة", "mouthTip": "أطبقي شفتيك ثم افتحيهما بدفعة هواء قصيرة؛ ضعي كف طفلك أمام فمه ليشعر بالهواء.", "word": "pen", "ipaUK": "/pen/", "ipaUS": "/pen/", "ar": "قلم حبر", "sentence": "This is my pen.", "sentAr": "هذا قلمي.", "game": "ضعي قلمًا بجانب تفاحة؛ أشيري للقلم وقولي الجملة، ثم غيّري مكانه ليلمسه طفلك ويقول pen.", "hunt": ["P", "b", "p", "q", "R", "P", "p", "d"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اضغط على الصورة الصحيحة:", "target": "pen", "options": ["tiger", "pen", "sun"]}}, {"day": 5, "week": 1, "type": "letter", "upper": "I", "lower": "i", "phoneme": "/ɪ/", "arSound": "صوت كسرة قصيرة سريعة ومسترخية", "mouthTip": "انطقي الصوت الأول قصيرًا وخفيفًا دون إطالته مثل «يي»، ثم أعيدي الكلمة كاملة.", "word": "insect", "ipaUK": "/ˈɪn.sekt/", "ipaUS": "/ˈɪn.sekt/", "ar": "حشرة", "sentence": "I see an insect.", "sentAr": "أرى حشرة.", "game": "حرّكي إصبعين على الطاولة كحشرة صغيرة تمشي عند قول insect، وأوقفيهما عند سماع أي كلمة أخرى.", "hunt": ["I", "l", "i", "j", "t", "I", "i", "r"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لبداية الكلمة:", "pattern": "_nsect", "answer": "i", "options": ["i", "p", "a"], "img": "insect"}}, {"day": 6, "week": 1, "type": "letter", "upper": "N", "lower": "n", "phoneme": "/n/", "arSound": "صوت «ن» لطيف يخرج من الأنف", "mouthTip": "ضعي طرف لسانك خلف الأسنان العليا، ومرّري الصوت برفق عبر الأنف دون إضافة حركة.", "word": "nose", "ipaUK": "/nəʊz/", "ipaUS": "/noʊz/", "ar": "أنف", "sentence": "Touch your nose.", "sentAr": "المس أنفك.", "game": "قولي الأمر والمسي أنفك، ثم كرّريه دون إشارة ليطبّقه طفلك وحده، وبعدها يعطيكِ هو الأمر!", "hunt": ["N", "m", "n", "u", "h", "N", "n", "v"], "quiz": {"kind": "blend", "q": "أول دمج للأصوات! استمع واختر الكلمة الناتجة من: p + i + n", "letters": ["p", "i", "n"], "answer": "pin", "arAns": "دبوس", "options": ["pin", "pan", "sit"]}}, {"day": 7, "week": 1, "type": "review", "title": "مراجعة الأسبوع الأول (S A T P I N)", "letters": ["S", "A", "T", "P", "I", "N"], "words": ["sun", "apple", "tiger", "pen", "insect", "nose"], "blendWords": [{"word": "sat", "ipa": "/sæt/", "ar": "جلس", "parts": ["s", "a", "t"]}, {"word": "pin", "ipa": "/pɪn/", "ar": "دبوس", "parts": ["p", "i", "n"]}, {"word": "tap", "ipa": "/tæp/", "ar": "صنبور / ينقر", "parts": ["t", "a", "p"]}, {"word": "pan", "ipa": "/pæn/", "ar": "مقلاة", "parts": ["p", "a", "n"]}], "storyTitle": "الحكاية القصيرة 1", "storyLines": ["Pat sat.", "Pip sat."], "storyAr": "جلس بات. جلس بيب. (بات وبيب اسمان قصيران للتدرّب على القراءة)", "storyQ": "من جلس في الحكاية؟", "storyA": "بات وبيب (Pat & Pip)."}, {"day": 8, "week": 2, "type": "letter", "upper": "M", "lower": "m", "phoneme": "/m/", "arSound": "صوت «م» بإطباق الشفتين", "mouthTip": "في /m/ تنطبق الشفتان معًا، بينما في /n/ يرتفع طرف اللسان؛ وفي الحالتين يمر الصوت من الأنف.", "word": "monkey", "ipaUK": "/ˈmʌŋ.ki/", "ipaUS": "/ˈmʌŋ.ki/", "ar": "قرد", "sentence": "Look at the monkey.", "sentAr": "انظر إلى القرد.", "game": "أخفي بطاقة القرد بين بطاقتين سابقتين، اقلبيها واحدة تلو الأخرى ليصفّق طفلك عند ظهور monkey.", "hunt": ["M", "n", "W", "m", "M", "w", "m", "h"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اضغط على الصورة الصحيحة:", "target": "monkey", "options": ["monkey", "nose", "tiger"]}}, {"day": 9, "week": 2, "type": "letter", "upper": "D", "lower": "d", "phoneme": "/d/", "arSound": "صوت «د» مجهور وسريع", "mouthTip": "طرف اللسان خلف الأسنان العليا مع اهتزاز الصوت — قارنيه مع /t/ المهموسة في tiger.", "word": "dog", "ipaUK": "/dɒɡ/", "ipaUS": "/dɔːɡ/", "ar": "كلب", "sentence": "I see a dog.", "sentAr": "أرى كلبًا.", "game": "اصنعي أذنين بكفّيك فوق رأسك؛ ردّدي أسماء 3 حيوانات ليقلّد طفلك الحركة عند سماع dog فقط.", "hunt": ["D", "b", "d", "p", "O", "D", "d", "q"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال اسم الصورة:", "pattern": "_og", "answer": "d", "options": ["d", "m", "t"], "img": "dog"}}, {"day": 10, "week": 2, "type": "letter", "upper": "G", "lower": "g", "phoneme": "/ɡ/", "arSound": "صوت «ج» غير معطّشة (مثل الجيم المصرية)", "mouthTip": "ارفعي مؤخرة اللسان إلى سقف الفم اللين ثم أطلقي الصوت سريعًا دون حركة بعده.", "word": "goat", "ipaUK": "/ɡəʊt/", "ipaUS": "/ɡoʊt/", "ar": "ماعز", "sentence": "It's a goat.", "sentAr": "هذا ماعز.", "game": "كوّني قرنين بإصبعيك للماعز وأذنين للكلب، بدّلي الحركتين ودعي طفلك ينطق الاسم المناسب.", "hunt": ["G", "c", "g", "q", "C", "G", "g", "d"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لبداية كلمة ماعز:", "pattern": "_oat", "answer": "g", "options": ["g", "d", "n"], "img": "goat"}}, {"day": 11, "week": 2, "type": "letter", "upper": "O", "lower": "o", "phoneme": "/ɒ/", "arSound": "صوت قصير بتدوير خفيف للشفتين (كما في pot)", "mouthTip": "دوري شفتيكِ قليلًا للصوت القصير /ɒ/ في النطق البريطاني (في الأمريكية يميل للانفتاح قليلًا في orange).", "word": "orange", "ipaUK": "/ˈɒr.ɪndʒ/", "ipaUS": "/ˈɔːr.ɪndʒ/", "ar": "برتقالة", "sentence": "I like this orange.", "sentAr": "تعجبني هذه البرتقالة.", "game": "ضعي بطاقتي التفاحة والبرتقالة في طبق؛ اختاري البرتقالة مع الجملة ودعي طفلك يطلبها.", "hunt": ["O", "c", "o", "a", "Q", "O", "o", "e"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اختر الفاكهة الصحيحة:", "target": "orange", "options": ["apple", "orange", "goat"]}}, {"day": 12, "week": 2, "type": "letter", "upper": "C", "lower": "c", "phoneme": "/k/", "arSound": "صوت «ك» سريع من مؤخرة الفم", "mouthTip": "انطقي الصوت الأول /k/ خفيفًا وسريعًا؛ هذا هو الصوت الأساسي الأكثر شيوعًا لحرف c في البداية.", "word": "cat", "ipaUK": "/kæt/", "ipaUS": "/kæt/", "ar": "قطة", "sentence": "It's a cat.", "sentAr": "إنها قطة.", "game": "ارسمي شوارب في الهواء للقطة؛ ناوبي بين حركة القطة والكلب ليرفع طفلك البطاقة الصحيحة ويسمّيها.", "hunt": ["C", "o", "c", "e", "G", "C", "c", "a"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال كلمة قطة:", "pattern": "_at", "answer": "c", "options": ["c", "g", "d"], "img": "cat"}}, {"day": 13, "week": 2, "type": "letter", "upper": "K", "lower": "k", "phoneme": "/k/", "arSound": "صوت «ك» (نفس صوت c لكن بشكل حرف مختلف)", "mouthTip": "قارني بداية kite ببداية cat؛ الصوت واحد (/k/) لكن الحرف المكتوب مختلف.", "word": "kite", "ipaUK": "/kaɪt/", "ipaUS": "/kaɪt/", "ar": "طائرة ورقية", "sentence": "Fly the kite!", "sentAr": "طيّر الطائرة الورقية!", "game": "ارفعي يدك كأنك تمسكين خيط طائرة ورقية وقولي الجملة، ليرفع طفلك صورة الطائرة الورقية.", "hunt": ["K", "h", "k", "x", "R", "K", "k", "t"], "quiz": {"kind": "blend", "q": "ادمج الأصوات واختر الكلمة الصحيحة: c + a + t", "letters": ["c", "a", "t"], "answer": "cat", "arAns": "قطة", "options": ["cat", "dog", "mat"]}}, {"day": 14, "week": 2, "type": "review", "title": "مراجعة الأسبوع الثاني (M D G O C K)", "letters": ["M", "D", "G", "O", "C", "K"], "words": ["monkey", "dog", "goat", "orange", "cat", "kite"], "blendWords": [{"word": "cat", "ipa": "/kæt/", "ar": "قطة", "parts": ["c", "a", "t"]}, {"word": "dog", "ipa": "/dɒɡ/", "ar": "كلب", "parts": ["d", "o", "g"]}, {"word": "mat", "ipa": "/mæt/", "ar": "سجادة صغيرة", "parts": ["m", "a", "t"]}, {"word": "pot", "ipa": "/pɒt/", "ar": "قِدر / إناء", "parts": ["p", "o", "t"]}], "storyTitle": "الحكاية القصيرة 2", "storyLines": ["Dig, Pat!", "Dig, Pip!", "Pat got it."], "storyAr": "احفر يا بات! احفر يا بيب! وجدها بات.", "storyQ": "من وجد الشيء المدفون؟", "storyA": "بات (Pat)."}, {"day": 15, "week": 3, "type": "letter", "upper": "E", "lower": "e", "phoneme": "/e/", "arSound": "صوت قصير متوسط الانفتاح (أخف من فتحة apple)", "mouthTip": "ابتسمي قليلًا وانطقي الصوت الأول في egg قصيرًا، ثم قارنيه ببداية apple.", "word": "egg", "ipaUK": "/eɡ/", "ipaUS": "/eɡ/", "ar": "بيضة", "sentence": "I want an egg.", "sentAr": "أريد بيضة.", "game": "ضعي بطاقات البيضة والتفاحة والبرتقالة على الطاولة، واطلبي البيضة ليقدّمها لكِ طفلك ويسمّيها.", "hunt": ["E", "c", "e", "F", "o", "E", "e", "a"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اضغط على الصورة الصحيحة:", "target": "egg", "options": ["egg", "sun", "orange"]}}, {"day": 16, "week": 3, "type": "letter", "upper": "U", "lower": "u", "phoneme": "/ʌ/", "arSound": "صوت وسطي قصير ومسترخٍ (مثل بداية up)", "mouthTip": "انطقي الصوت الأول في umbrella قصيرًا دون تدوير الشفتين، قبل الانتقال إلى /m/.", "word": "umbrella", "ipaUK": "/ʌmˈbrel.ə/", "ipaUS": "/ʌmˈbrel.ə/", "ar": "مظلّة", "sentence": "Open the umbrella.", "sentAr": "افتح المظلّة.", "game": "انقري بأصابعك على الطاولة كصوت المطر ثم قولي الجملة، ليرفع طفلك ذراعيه فوق رأسه كمظلة.", "hunt": ["U", "v", "u", "n", "V", "U", "u", "w"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لبداية كلمة مظلة:", "pattern": "_mbrella", "answer": "u", "options": ["u", "e", "o"], "img": "umbrella"}}, {"day": 17, "week": 3, "type": "letter", "upper": "R", "lower": "r", "phoneme": "/r/", "arSound": "صوت «ر» ناعم دون تكرير اللسان", "mouthTip": "قرّبي طرف اللسان نحو سقف الفم دون أن يلمسه ودون تكرير الراء العربية.", "word": "rabbit", "ipaUK": "/ˈræb.ɪt/", "ipaUS": "/ˈræb.ɪt/", "ar": "أرنب", "sentence": "The rabbit can jump.", "sentAr": "يستطيع الأرنب أن يقفز.", "game": "اجعلي إصبعين يقفزان على الطاولة كالأرنب؛ يبدأ طفلك القفز كلما سمع كلمة rabbit.", "hunt": ["R", "n", "r", "P", "B", "R", "r", "k"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لبداية كلمة أرنب:", "pattern": "_abbit", "answer": "r", "options": ["r", "g", "u"], "img": "rabbit"}}, {"day": 18, "week": 3, "type": "letter", "upper": "H", "lower": "h", "phoneme": "/h/", "arSound": "صوت «هـ» لطيف كالنَّفَس الهادئ", "mouthTip": "أخرجي نَفَسًا دافئًا خفيفًا نحو كفّك عند بداية hat دون إضافة صوت زائد.", "word": "hat", "ipaUK": "/hæt/", "ipaUS": "/hæt/", "ar": "قبّعة", "sentence": "Put on your hat.", "sentAr": "ارتدِ قبّعتك.", "game": "تظاهري بارتداء قبعة عند قول Put on your hat، وناوبي بينها وبين فتح المظلة Open the umbrella.", "hunt": ["H", "n", "h", "b", "K", "H", "h", "m"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اختر صورتها:", "target": "hat", "options": ["umbrella", "hat", "rabbit"]}}, {"day": 19, "week": 3, "type": "letter", "upper": "B", "lower": "b", "phoneme": "/b/", "arSound": "صوت «ب» مجهور سريع", "mouthTip": "أطبقي شفتيك وافتحيهما سريعًا مع اهتزاز الصوت، ولاحظي أن الهواء هنا أقل بكثير من /p/ في pen.", "word": "ball", "ipaUK": "/bɔːl/", "ipaUS": "/bɔːl/", "ar": "كرة", "sentence": "Roll the ball.", "sentAr": "دحرِج الكرة.", "game": "دحرجي كرة خفيفة على الطاولة مع الجملة؛ أوقفيها وانتظري أن يطلب طفلك الدور بكلمة ball.", "hunt": ["B", "d", "b", "P", "p", "B", "b", "R"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال كلمة كرة:", "pattern": "_all", "answer": "b", "options": ["b", "p", "h"], "img": "ball"}}, {"day": 20, "week": 3, "type": "letter", "upper": "F", "lower": "f", "phoneme": "/f/", "arSound": "صوت «ف» هامس متواصل", "mouthTip": "تلامس الأسنان العليا الشفة السفلى برفق مع خروج هواء مستمر دون اهتزاز في الحلق.", "word": "fish", "ipaUK": "/fɪʃ/", "ipaUS": "/fɪʃ/", "ar": "سمكة", "sentence": "The fish can swim.", "sentAr": "تستطيع السمكة السباحة.", "game": "حرّكي يدك كسمكة تسبح؛ بدّلي بين جملة السمكة والأرنب ليختار طفلك بين حركة السباحة والقفز.", "hunt": ["F", "E", "f", "t", "T", "F", "f", "l"], "quiz": {"kind": "blend", "q": "ادمج الأصوات واختر الكلمة الناتجة: h + a + t", "letters": ["h", "a", "t"], "answer": "hat", "arAns": "قبّعة", "options": ["hat", "red", "sun"]}}, {"day": 21, "week": 3, "type": "review", "title": "مراجعة الأسبوع الثالث (E U R H B F)", "letters": ["E", "U", "R", "H", "B", "F"], "words": ["egg", "umbrella", "rabbit", "hat", "ball", "fish"], "blendWords": [{"word": "hat", "ipa": "/hæt/", "ar": "قبّعة", "parts": ["h", "a", "t"]}, {"word": "red", "ipa": "/red/", "ar": "أحمر", "parts": ["r", "e", "d"]}, {"word": "fun", "ipa": "/fʌn/", "ar": "مَرَح", "parts": ["f", "u", "n"]}, {"word": "bed", "ipa": "/bed/", "ar": "سرير", "parts": ["b", "e", "d"]}], "storyTitle": "الحكاية القصيرة 3", "storyLines": ["Ben hid.", "Pat ran.", "Pat got Ben!"], "storyAr": "اختبأ بن. ركض بات. أمسك بات ببن!", "storyQ": "من الذي اختبأ؟", "storyA": "بن (Ben)."}, {"day": 22, "week": 4, "type": "letter", "upper": "L", "lower": "l", "phoneme": "/l/", "arSound": "صوت «ل» واضح ومتواصل", "mouthTip": "ضعي طرف اللسان خلف الأسنان العليا ودعي الهواء يمر من جانبيه برفق.", "word": "lion", "ipaUK": "/ˈlaɪ.ən/", "ipaUS": "/ˈlaɪ.ən/", "ar": "أسد", "sentence": "Look at the lion.", "sentAr": "انظر إلى الأسد.", "game": "ضعي بطاقات الأسد والنمر والقطة في صف، وقولي الجملة ليشير طفلك للأسد ثم بدّلي أماكنها.", "hunt": ["L", "I", "l", "t", "i", "L", "l", "J"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اضغط على الصورة الصحيحة:", "target": "lion", "options": ["tiger", "lion", "cat"]}}, {"day": 23, "week": 4, "type": "letter", "upper": "J", "lower": "j", "phoneme": "/dʒ/", "arSound": "صوت «ج» عربية فصحى معطّشة", "mouthTip": "صوت واحد متماسك يبدأ بلمسة سريعة لسقف الفم يليها احتكاك لطيف مع اهتزاز الصوت.", "word": "jacket", "ipaUK": "/ˈdʒæk.ɪt/", "ipaUS": "/ˈdʒæk.ɪt/", "ar": "سُترة", "sentence": "Put on your jacket.", "sentAr": "ارتدِ سُترتك.", "game": "مثّلي ارتداء السترة وناوبي بين Put on your jacket وPut on your hat ليمثّل طفلك الأمر الصحيح.", "hunt": ["J", "i", "j", "L", "g", "J", "j", "y"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال كلمة سترة:", "pattern": "_acket", "answer": "j", "options": ["j", "l", "g"], "img": "jacket"}}, {"day": 24, "week": 4, "type": "letter", "upper": "V", "lower": "v", "phoneme": "/v/", "arSound": "صوت «ڤ» (مثل f ولكن مع اهتزاز الحنجرة)", "mouthTip": "ضعي الأسنان العليا بخفة على الشفة السفلى كما في fish وأضيفي اهتزازًا واضحًا في الحلق.", "word": "van", "ipaUK": "/væn/", "ipaUS": "/væn/", "ar": "شاحنة صغيرة", "sentence": "I see a van.", "sentAr": "أرى شاحنة صغيرة.", "game": "مرّري بطاقة الشاحنة على الطاولة وأخفيها تحت كتاب، وكلما ظهرت قولا الجملة معًا.", "hunt": ["V", "u", "v", "W", "w", "V", "v", "y"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص لإكمال كلمة شاحنة صغيرة:", "pattern": "_an", "answer": "v", "options": ["v", "f", "w"], "img": "van"}}, {"day": 25, "week": 4, "type": "letter", "upper": "W", "lower": "w", "phoneme": "/w/", "arSound": "صوت «و» بضمّ الشفتين دون لمس الأسنان", "mouthTip": "ضمّي شفتيك كدائرة صغيرة ثم افتحيهما بسرعة؛ لاحظي أن الأسنان لا تلمس الشفة عكس /v/.", "word": "watch", "ipaUK": "/wɒtʃ/", "ipaUS": "/wɑːtʃ/", "ar": "ساعة يد", "sentence": "It's my watch.", "sentAr": "إنها ساعة يدي.", "game": "أشيري إلى معصمك وقولي الجملة، ثم أشيري إلى معصمك أو أنفك ليسمّي طفلك ما أشرتِ إليه.", "hunt": ["W", "M", "w", "v", "V", "W", "w", "m"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اضغط على الصورة الصحيحة:", "target": "watch", "options": ["van", "watch", "jacket"]}}, {"day": 26, "week": 4, "type": "letter", "upper": "X", "lower": "x", "phoneme": "/ks/", "arSound": "صوتان متتابعان: «كـ» ثم «س» (مثل آخر box)", "mouthTip": "في box ثلاثة حروف لكن أربعة أصوات: /b/ + /ɒ/ + /k/ + /s/، والحرف x يمثّل آخر صوتين.", "word": "box", "ipaUK": "/bɒks/", "ipaUS": "/bɑːks/", "ar": "صندوق", "sentence": "Open the box.", "sentAr": "افتح الصندوق.", "game": "أخفي بطاقة السمكة أو القطة داخل صندوق صغير، وقولي Open the box ليفتحه طفلك ويسمّي ما بداخله.", "hunt": ["X", "k", "x", "z", "Y", "X", "x", "v"], "quiz": {"kind": "missing", "q": "اختر الحرف الناقص في نهاية كلمة صندوق:", "pattern": "bo_", "answer": "x", "options": ["x", "s", "k"], "img": "box"}}, {"day": 27, "week": 4, "type": "letter", "upper": "Y", "lower": "y", "phoneme": "/j/", "arSound": "صوت «ي» في بداية الكلمة (مثل أول «يد»)", "mouthTip": "انطقي البداية مثل الياء العربية في «يد» (الرمز الصوتي /j/ في القواميس يُقرأ «ي» دائمًا).", "word": "yo-yo", "ipaUK": "/ˈjəʊ.jəʊ/", "ipaUS": "/ˈjoʊ.joʊ/", "ar": "لعبة اليويو", "sentence": "I have a yo-yo.", "sentAr": "لديّ لعبة يويو.", "game": "ارفعي يدك واخفضيها كأنك تلعبين باليويو، وليقل طفلك yo-yo كلما هبطت يدك للأسفل.", "hunt": ["Y", "v", "y", "V", "j", "Y", "y", "x"], "quiz": {"kind": "blend", "q": "ادمج الأصوات واختر الكلمة الناتجة: b + o + x", "letters": ["b", "o", "x"], "answer": "box", "arAns": "صندوق", "options": ["box", "van", "win"]}}, {"day": 28, "week": 4, "type": "review", "title": "مراجعة الأسبوع الرابع (L J V W X Y)", "letters": ["L", "J", "V", "W", "X", "Y"], "words": ["lion", "jacket", "van", "watch", "box", "yo-yo"], "blendWords": [{"word": "box", "ipa": "/bɒks/", "ar": "صندوق", "parts": ["b", "o", "x"]}, {"word": "van", "ipa": "/væn/", "ar": "شاحنة صغيرة", "parts": ["v", "a", "n"]}, {"word": "lip", "ipa": "/lɪp/", "ar": "شفة", "parts": ["l", "i", "p"]}, {"word": "vet", "ipa": "/vet/", "ar": "طبيب بيطري", "parts": ["v", "e", "t"]}], "storyTitle": "مراجعة الأوامر الحركية", "storyLines": ["Touch your nose!", "Put on your hat!", "Open the box!"], "storyAr": "المس أنفك! ارتدِ قبّعتك! افتح الصندوق!", "storyQ": "هل يستطيع طفلك تنفيذ الأوامر الثلاثة عند سماعها؟", "storyA": "ممتاز! كرّري الأوامر بترتيب عشوائي للتثبيت."}, {"day": 29, "week": 5, "type": "letter", "upper": "Z", "lower": "z", "phoneme": "/z/", "arSound": "صوت «ز» مع اهتزاز واضح كطنين النحلة", "mouthTip": "نفس موضع اللسان في /s/ (بداية sun)، لكن أضيفي اهتزازًا واضحًا في الحلق ليصبح /z/.", "word": "zebra", "ipaUK": "/ˈzeb.rə/", "ipaUS": "/ˈziː.brə/", "ar": "حمار وحشي", "sentence": "I see a zebra.", "sentAr": "أرى حمارًا وحشيًا.", "game": "اعرضي صور الحمار الوحشي والنمر والأسد؛ اطلبي من طفلك اختيار الحيوانين المخططين ثم الإشارة إلى zebra.", "hunt": ["Z", "s", "z", "N", "x", "Z", "z", "S"], "quiz": {"kind": "listen_pic", "q": "استمع إلى الكلمة، ثم اختر صورتها:", "target": "zebra", "options": ["zebra", "lion", "goat"]}}, {"day": 30, "week": 5, "type": "letter", "upper": "Q", "lower": "q", "phoneme": "/kw/", "arSound": "يقترن بـ u ليُكتب qu ويُنطق «كـو» متتابعين", "mouthTip": "أشيري إلى الحرفين qu معًا؛ انطقي /k/ ثم /w/ متتابعين دون فاصل، ثم قولي queen كاملة.", "word": "queen", "ipaUK": "/kwiːn/", "ipaUS": "/kwiːn/", "ar": "مَلِكة", "sentence": "Hello, Queen Lily!", "sentAr": "مرحبًا أيتها الملكة ليلى!", "game": "اصنعا تاجًا بيديكما فوق الرأس وحيّيا الملكة بالجملة، وتبادلا الأدوار احتفالًا بختام الرحلة!", "hunt": ["Q", "O", "q", "p", "g", "Q", "q", "d"], "quiz": {"kind": "missing", "q": "اختر الحرفين اللذين تبدأ بهما كلمة مَلِكة:", "pattern": "__een", "answer": "qu", "options": ["qu", "ka", "cw"], "img": "queen"}}], "svgs": {"sun": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><g stroke=\"#F59E0B\" stroke-width=\"5\" stroke-linecap=\"round\"><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"25\"/><line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"106\"/><line x1=\"14\" y1=\"60\" x2=\"25\" y2=\"60\"/><line x1=\"95\" y1=\"60\" x2=\"106\" y2=\"60\"/><line x1=\"27\" y1=\"27\" x2=\"35\" y2=\"35\"/><line x1=\"85\" y1=\"85\" x2=\"93\" y2=\"93\"/><line x1=\"93\" y1=\"27\" x2=\"85\" y2=\"35\"/><line x1=\"35\" y1=\"85\" x2=\"27\" y2=\"93\"/></g><circle cx=\"60\" cy=\"60\" r=\"27\" fill=\"#FBBF24\" stroke=\"#F59E0B\" stroke-width=\"3\"/><circle cx=\"51\" cy=\"55\" r=\"3.2\" fill=\"#78350F\"/><circle cx=\"69\" cy=\"55\" r=\"3.2\" fill=\"#78350F\"/><circle cx=\"45\" cy=\"62\" r=\"3.5\" fill=\"#FCA5A5\" opacity=\"0.6\"/><circle cx=\"75\" cy=\"62\" r=\"3.5\" fill=\"#FCA5A5\" opacity=\"0.6\"/><path d=\"M51 66 Q60 74 69 66\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "apple": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><path d=\"M60 36 C42 28 24 44 26 67 C28 89 44 100 56 97 C59 96 61 96 64 97 C76 100 92 89 94 67 C96 44 78 28 60 36 Z\" fill=\"#EF4444\" stroke=\"#B91C1C\" stroke-width=\"3\"/><path d=\"M58 36 Q57 22 65 17\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M62 27 Q80 17 85 31 Q72 38 62 27 Z\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"2.5\"/><ellipse cx=\"42\" cy=\"54\" rx=\"6\" ry=\"11\" transform=\"rotate(-18 42 54)\" fill=\"#FFFFFF\" opacity=\"0.35\"/></svg>", "tiger": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><circle cx=\"33\" cy=\"34\" r=\"12\" fill=\"#F97316\" stroke=\"#9A3412\" stroke-width=\"2.5\"/><circle cx=\"33\" cy=\"34\" r=\"6\" fill=\"#FDE68A\"/><circle cx=\"87\" cy=\"34\" r=\"12\" fill=\"#F97316\" stroke=\"#9A3412\" stroke-width=\"2.5\"/><circle cx=\"87\" cy=\"34\" r=\"6\" fill=\"#FDE68A\"/><ellipse cx=\"60\" cy=\"63\" rx=\"34\" ry=\"30\" fill=\"#FB923C\" stroke=\"#9A3412\" stroke-width=\"3\"/><path d=\"M52 34 L55 44 L58 34 M62 34 L65 44 L68 34\" stroke=\"#7C2D12\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M27 58 L38 60 M28 67 L38 67 M93 58 L82 60 M92 67 L82 67\" stroke=\"#7C2D12\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"74\" rx=\"15\" ry=\"11\" fill=\"#FFF7ED\"/><circle cx=\"47\" cy=\"57\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"73\" cy=\"57\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"48.5\" cy=\"55.5\" r=\"1.4\" fill=\"#FFF\"/><circle cx=\"74.5\" cy=\"55.5\" r=\"1.4\" fill=\"#FFF\"/><polygon points=\"55,66 65,66 60,72\" fill=\"#EC4899\"/><path d=\"M53 76 Q60 82 67 76\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "pen": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><g transform=\"rotate(-38 60 60)\"><rect x=\"26\" y=\"50\" width=\"58\" height=\"20\" rx=\"8\" fill=\"#2563EB\" stroke=\"#1E3A8A\" stroke-width=\"3\"/><rect x=\"46\" y=\"49\" width=\"12\" height=\"22\" fill=\"#FBBF24\" stroke=\"#B45309\" stroke-width=\"2\"/><polygon points=\"84,50 104,60 84,70\" fill=\"#CBD5E1\" stroke=\"#475569\" stroke-width=\"2.5\"/><polygon points=\"97,56.5 105,60 97,63.5\" fill=\"#1E293B\"/><path d=\"M33 49 L33 42 L56 42\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>", "insect": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><g stroke=\"#15803D\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M40 44 Q33 28 24 27\"/><path d=\"M50 42 Q50 26 60 24\"/><path d=\"M46 80 L40 96\"/><path d=\"M62 82 L60 98\"/><path d=\"M78 80 L84 96\"/></g><ellipse cx=\"68\" cy=\"66\" rx=\"26\" ry=\"16\" fill=\"#4ADE80\" stroke=\"#15803D\" stroke-width=\"3\"/><ellipse cx=\"70\" cy=\"60\" rx=\"20\" ry=\"9\" fill=\"#86EFAC\" stroke=\"#16A34A\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"60\" r=\"16\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"56\" r=\"3.5\" fill=\"#1F2937\"/><circle cx=\"47\" cy=\"56\" r=\"3.5\" fill=\"#1F2937\"/><circle cx=\"37\" cy=\"55\" r=\"1.2\" fill=\"#FFF\"/><circle cx=\"48\" cy=\"55\" r=\"1.2\" fill=\"#FFF\"/><path d=\"M36 66 Q42 71 48 66\" fill=\"none\" stroke=\"#14532D\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "nose": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><circle cx=\"60\" cy=\"60\" r=\"38\" fill=\"#FDE6D0\" stroke=\"#EA580C\" stroke-width=\"2.5\" opacity=\"0.45\"/><path d=\"M56 26 C53 45 48 56 39 68 C33 76 38 88 50 86 C55 85 57 88 60 88 C63 88 65 85 70 86 C82 88 87 76 81 68 C72 56 67 45 64 26\" fill=\"#FDBA8C\" stroke=\"#C2410C\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"49\" cy=\"79\" rx=\"5.5\" ry=\"3.2\" fill=\"#9A3412\"/><ellipse cx=\"71\" cy=\"79\" rx=\"5.5\" ry=\"3.2\" fill=\"#9A3412\"/><path d=\"M55 44 Q53 56 50 64\" fill=\"none\" stroke=\"#FFF\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\"0.5\"/></svg>", "monkey": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><circle cx=\"25\" cy=\"56\" r=\"12\" fill=\"#92400E\" stroke=\"#78350F\" stroke-width=\"2.5\"/><circle cx=\"25\" cy=\"56\" r=\"6\" fill=\"#FDE68A\"/><circle cx=\"95\" cy=\"56\" r=\"12\" fill=\"#92400E\" stroke=\"#78350F\" stroke-width=\"2.5\"/><circle cx=\"95\" cy=\"56\" r=\"6\" fill=\"#FDE68A\"/><circle cx=\"60\" cy=\"60\" r=\"32\" fill=\"#92400E\" stroke=\"#78350F\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"53\" r=\"12\" fill=\"#FDE68A\"/><circle cx=\"72\" cy=\"53\" r=\"12\" fill=\"#FDE68A\"/><ellipse cx=\"60\" cy=\"71\" rx=\"22\" ry=\"16\" fill=\"#FDE68A\"/><circle cx=\"48\" cy=\"53\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"72\" cy=\"53\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"49\" cy=\"51.5\" r=\"1.4\" fill=\"#FFF\"/><circle cx=\"73\" cy=\"51.5\" r=\"1.4\" fill=\"#FFF\"/><circle cx=\"56\" cy=\"66\" r=\"2\" fill=\"#78350F\"/><circle cx=\"64\" cy=\"66\" r=\"2\" fill=\"#78350F\"/><path d=\"M49 74 Q60 83 71 74\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "dog": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><ellipse cx=\"29\" cy=\"58\" rx=\"12\" ry=\"24\" transform=\"rotate(14 29 58)\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"3\"/><ellipse cx=\"91\" cy=\"58\" rx=\"12\" ry=\"24\" transform=\"rotate(-14 91 58)\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"58\" r=\"30\" fill=\"#FEF3C7\" stroke=\"#92400E\" stroke-width=\"3\"/><ellipse cx=\"46\" cy=\"52\" rx=\"10\" ry=\"12\" fill=\"#D97706\" opacity=\"0.45\"/><circle cx=\"47\" cy=\"53\" r=\"4.2\" fill=\"#1F2937\"/><circle cx=\"73\" cy=\"53\" r=\"4.2\" fill=\"#1F2937\"/><circle cx=\"48.5\" cy=\"51.5\" r=\"1.5\" fill=\"#FFF\"/><circle cx=\"74.5\" cy=\"51.5\" r=\"1.5\" fill=\"#FFF\"/><ellipse cx=\"60\" cy=\"64\" rx=\"7\" ry=\"5\" fill=\"#1F2937\"/><path d=\"M52 72 Q60 79 68 72\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M56 76 Q60 86 64 76 Z\" fill=\"#F43F5E\"/><rect x=\"40\" y=\"86\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#EF4444\"/></svg>", "goat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><path d=\"M46 36 Q38 18 28 24\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M74 36 Q82 18 92 24\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"29\" cy=\"48\" rx=\"12\" ry=\"6\" transform=\"rotate(-18 29 48)\" fill=\"#FDE68A\" stroke=\"#92400E\" stroke-width=\"2.5\"/><ellipse cx=\"91\" cy=\"48\" rx=\"12\" ry=\"6\" transform=\"rotate(18 91 48)\" fill=\"#FDE68A\" stroke=\"#92400E\" stroke-width=\"2.5\"/><ellipse cx=\"60\" cy=\"60\" rx=\"26\" ry=\"29\" fill=\"#FFFBEB\" stroke=\"#A16207\" stroke-width=\"3\"/><path d=\"M53 87 L60 100 L67 87\" fill=\"#FEF3C7\" stroke=\"#A16207\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"49\" cy=\"55\" r=\"3.8\" fill=\"#1F2937\"/><circle cx=\"71\" cy=\"55\" r=\"3.8\" fill=\"#1F2937\"/><ellipse cx=\"60\" cy=\"70\" rx=\"6\" ry=\"4\" fill=\"#FDA4AF\"/><path d=\"M53 77 Q60 82 67 77\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "orange": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><circle cx=\"60\" cy=\"65\" r=\"33\" fill=\"#FB923C\" stroke=\"#EA580C\" stroke-width=\"3\"/><path d=\"M60 32 L60 22\" stroke=\"#78350F\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M62 27 Q82 16 88 30 Q74 39 62 27 Z\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"2.5\"/><circle cx=\"46\" cy=\"54\" r=\"2\" fill=\"#FDBA74\"/><circle cx=\"42\" cy=\"65\" r=\"2\" fill=\"#FDBA74\"/><circle cx=\"74\" cy=\"72\" r=\"2\" fill=\"#EA580C\" opacity=\"0.4\"/><circle cx=\"68\" cy=\"82\" r=\"2\" fill=\"#EA580C\" opacity=\"0.4\"/><ellipse cx=\"46\" cy=\"52\" rx=\"6\" ry=\"10\" transform=\"rotate(-25 46 52)\" fill=\"#FFF\" opacity=\"0.32\"/></svg>", "cat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><polygon points=\"30,48 34,20 54,36\" fill=\"#FB923C\" stroke=\"#9A3412\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"90,48 86,20 66,36\" fill=\"#FB923C\" stroke=\"#9A3412\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"35,44 37,28 49,38\" fill=\"#FBCFE8\"/><polygon points=\"85,44 83,28 71,38\" fill=\"#FBCFE8\"/><ellipse cx=\"60\" cy=\"65\" rx=\"33\" ry=\"28\" fill=\"#FDBA74\" stroke=\"#9A3412\" stroke-width=\"3\"/><circle cx=\"47\" cy=\"60\" r=\"4.2\" fill=\"#1F2937\"/><circle cx=\"73\" cy=\"60\" r=\"4.2\" fill=\"#1F2937\"/><circle cx=\"48.5\" cy=\"58.5\" r=\"1.5\" fill=\"#FFF\"/><circle cx=\"74.5\" cy=\"58.5\" r=\"1.5\" fill=\"#FFF\"/><polygon points=\"56,67 64,67 60,72\" fill=\"#EC4899\"/><path d=\"M52 75 Q56 79 60 75 Q64 79 68 75\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><g stroke=\"#7C2D12\" stroke-width=\"2.2\" stroke-linecap=\"round\"><line x1=\"22\" y1=\"64\" x2=\"36\" y2=\"66\"/><line x1=\"22\" y1=\"73\" x2=\"36\" y2=\"72\"/><line x1=\"98\" y1=\"64\" x2=\"84\" y2=\"66\"/><line x1=\"98\" y1=\"73\" x2=\"84\" y2=\"72\"/></g></svg>", "kite": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><path d=\"M60 80 Q68 92 56 99 Q46 105 64 109\" fill=\"none\" stroke=\"#64748B\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,16 90,48 60,80 30,48\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"60,16 90,48 60,48\" fill=\"#FBBF24\"/><polygon points=\"60,48 30,48 60,80\" fill=\"#38BDF8\"/><line x1=\"60\" y1=\"16\" x2=\"60\" y2=\"80\" stroke=\"#991B1B\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"48\" x2=\"90\" y2=\"48\" stroke=\"#991B1B\" stroke-width=\"2.5\"/><polygon points=\"55,94 63,91 63,97\" fill=\"#EC4899\"/></svg>", "egg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><path d=\"M60 22 C80 22 92 48 92 70 C92 90 78 100 60 100 C42 100 28 90 28 70 C28 48 40 22 60 22 Z\" fill=\"#FFFFFF\" stroke=\"#D97706\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"68\" r=\"18\" fill=\"#FBBF24\" stroke=\"#F59E0B\" stroke-width=\"2.5\"/><ellipse cx=\"53\" cy=\"61\" rx=\"4\" ry=\"6\" transform=\"rotate(-25 53 61)\" fill=\"#FFF\" opacity=\"0.6\"/></svg>", "umbrella": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><path d=\"M60 24 L60 88 Q60 99 49 99 Q41 99 41 91\" fill=\"none\" stroke=\"#92400E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 62 C20 36 40 24 60 24 C80 24 100 36 100 62 Z\" fill=\"#38BDF8\" stroke=\"#0369A1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M40 62 C40 38 50 24 60 24 C70 24 80 38 80 62 Z\" fill=\"#FBBF24\" stroke=\"#0369A1\" stroke-width=\"2\"/><path d=\"M20 62 C20 38 30 28 42 26 C38 38 39 50 40 62 Z\" fill=\"#F43F5E\"/><circle cx=\"60\" cy=\"21\" r=\"4\" fill=\"#92400E\"/></svg>", "rabbit": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F8FAFC\"/><ellipse cx=\"46\" cy=\"30\" rx=\"8\" ry=\"22\" transform=\"rotate(-10 46 30)\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"2.5\"/><ellipse cx=\"46\" cy=\"31\" rx=\"4\" ry=\"14\" transform=\"rotate(-10 46 31)\" fill=\"#FBCFE8\"/><ellipse cx=\"74\" cy=\"30\" rx=\"8\" ry=\"22\" transform=\"rotate(10 74 30)\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"2.5\"/><ellipse cx=\"74\" cy=\"31\" rx=\"4\" ry=\"14\" transform=\"rotate(10 74 31)\" fill=\"#FBCFE8\"/><ellipse cx=\"60\" cy=\"68\" rx=\"30\" ry=\"27\" fill=\"#F1F5F9\" stroke=\"#64748B\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"64\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"72\" cy=\"64\" r=\"4\" fill=\"#1F2937\"/><circle cx=\"49\" cy=\"62.5\" r=\"1.4\" fill=\"#FFF\"/><circle cx=\"73\" cy=\"62.5\" r=\"1.4\" fill=\"#FFF\"/><ellipse cx=\"60\" cy=\"72\" rx=\"5\" ry=\"3.5\" fill=\"#F472B6\"/><path d=\"M54 78 Q60 83 66 78\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "hat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEFCE8\"/><ellipse cx=\"60\" cy=\"78\" rx=\"45\" ry=\"14\" fill=\"#FBBF24\" stroke=\"#B45309\" stroke-width=\"3\"/><path d=\"M33 74 C33 42 44 32 60 32 C76 32 87 42 87 74 Z\" fill=\"#FCD34D\" stroke=\"#B45309\" stroke-width=\"3\"/><path d=\"M34 65 Q60 73 86 65 L87 74 Q60 82 33 74 Z\" fill=\"#8B5CF6\"/><circle cx=\"80\" cy=\"68\" r=\"6\" fill=\"#A78BFA\" stroke=\"#6D28D9\" stroke-width=\"2\"/></svg>", "ball": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><circle cx=\"60\" cy=\"60\" r=\"36\" fill=\"#FBBF24\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M60 24 A36 36 0 0 1 94 72 Q68 68 60 60 Z\" fill=\"#EF4444\"/><path d=\"M60 24 A36 36 0 0 0 26 72 Q52 68 60 60 Z\" fill=\"#3B82F6\"/><path d=\"M26 72 A36 36 0 0 0 94 72 Q60 78 26 72 Z\" fill=\"#22C55E\"/><circle cx=\"60\" cy=\"60\" r=\"36\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.5\"/></svg>", "fish": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#ECFEFF\"/><polygon points=\"84,60 105,40 105,80\" fill=\"#F97316\" stroke=\"#C2410C\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M46 40 Q58 24 72 40\" fill=\"#FB923C\" stroke=\"#C2410C\" stroke-width=\"2.5\"/><ellipse cx=\"56\" cy=\"60\" rx=\"34\" ry=\"22\" fill=\"#FB923C\" stroke=\"#C2410C\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"54\" r=\"5\" fill=\"#FFF\" stroke=\"#1F2937\" stroke-width=\"2\"/><circle cx=\"37\" cy=\"54\" r=\"2.5\" fill=\"#1F2937\"/><path d=\"M26 65 Q34 71 42 66\" fill=\"none\" stroke=\"#9A3412\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M54 48 Q61 60 54 72 M66 49 Q73 60 66 71\" fill=\"none\" stroke=\"#FED7AA\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"19\" cy=\"42\" r=\"4\" fill=\"#38BDF8\" opacity=\"0.7\"/><circle cx=\"14\" cy=\"30\" r=\"3\" fill=\"#38BDF8\" opacity=\"0.6\"/></svg>", "lion": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><circle cx=\"60\" cy=\"62\" r=\"38\" fill=\"#B45309\" stroke=\"#78350F\" stroke-width=\"3\" stroke-dasharray=\"10 4\"/><circle cx=\"60\" cy=\"62\" r=\"34\" fill=\"#D97706\"/><circle cx=\"38\" cy=\"38\" r=\"9\" fill=\"#FBBF24\" stroke=\"#92400E\" stroke-width=\"2.5\"/><circle cx=\"82\" cy=\"38\" r=\"9\" fill=\"#FBBF24\" stroke=\"#92400E\" stroke-width=\"2.5\"/><circle cx=\"60\" cy=\"62\" r=\"25\" fill=\"#FCD34D\" stroke=\"#92400E\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"57\" r=\"3.8\" fill=\"#1F2937\"/><circle cx=\"70\" cy=\"57\" r=\"3.8\" fill=\"#1F2937\"/><polygon points=\"55,65 65,65 60,71\" fill=\"#92400E\"/><path d=\"M52 74 Q60 80 68 74\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>", "jacket": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><path d=\"M38 28 L82 28 L98 52 L88 64 L79 52 L79 92 L41 92 L41 52 L32 64 L22 52 Z\" fill=\"#2563EB\" stroke=\"#1E3A8A\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"92\" stroke=\"#E2E8F0\" stroke-width=\"4\"/><rect x=\"57\" y=\"34\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#FBBF24\"/><line x1=\"46\" y1=\"70\" x2=\"54\" y2=\"78\" stroke=\"#93C5FD\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"74\" y1=\"70\" x2=\"66\" y2=\"78\" stroke=\"#93C5FD\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "van": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><path d=\"M18 76 L18 46 Q18 36 28 36 L74 36 L94 54 L102 58 L102 76 Z\" fill=\"#0EA5E9\" stroke=\"#0369A1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"73,42 88,55 73,55\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><rect x=\"28\" y=\"43\" width=\"36\" height=\"14\" rx=\"3\" fill=\"#E0F2FE\" stroke=\"#0369A1\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"80\" r=\"11\" fill=\"#334155\" stroke=\"#0F172A\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"80\" r=\"4\" fill=\"#CBD5E1\"/><circle cx=\"82\" cy=\"80\" r=\"11\" fill=\"#334155\" stroke=\"#0F172A\" stroke-width=\"3\"/><circle cx=\"82\" cy=\"80\" r=\"4\" fill=\"#CBD5E1\"/><rect x=\"96\" y=\"63\" width=\"6\" height=\"6\" rx=\"2\" fill=\"#FDE047\"/></svg>", "watch": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><rect x=\"46\" y=\"14\" width=\"28\" height=\"92\" rx=\"8\" fill=\"#92400E\" stroke=\"#78350F\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"26\" fill=\"#FBBF24\" stroke=\"#B45309\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"60\" r=\"20\" fill=\"#FFFBEB\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"46\" stroke=\"#1E293B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"60\" x2=\"72\" y2=\"64\" stroke=\"#EF4444\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"3\" fill=\"#1E293B\"/></svg>", "box": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><polygon points=\"24,48 60,34 96,48 96,86 60,100 24,86\" fill=\"#D97706\" stroke=\"#78350F\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"24,48 60,62 96,48 60,34\" fill=\"#FCD34D\" stroke=\"#78350F\" stroke-width=\"2.5\"/><polygon points=\"24,48 60,62 60,100 24,86\" fill=\"#F59E0B\" stroke=\"#78350F\" stroke-width=\"2.5\"/><polygon points=\"60,34 86,22 104,36 96,48\" fill=\"#FDE68A\" stroke=\"#78350F\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"60,34 34,22 16,36 24,48\" fill=\"#FDE68A\" stroke=\"#78350F\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>", "yo-yo": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF1F2\"/><path d=\"M74 80 Q95 95 103 78 Q108 66 95 62\" fill=\"none\" stroke=\"#B45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"58\" r=\"28\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"3\"/><circle cx=\"62\" cy=\"62\" r=\"28\" fill=\"#F43F5E\" stroke=\"#991B1B\" stroke-width=\"3\"/><polygon points=\"62,45 66,56 78,56 68,63 72,74 62,67 52,74 56,63 46,56 58,56\" fill=\"#FDE047\" stroke=\"#CA8A04\" stroke-width=\"2\"/></svg>", "zebra": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F1F5F9\"/><ellipse cx=\"60\" cy=\"63\" rx=\"28\" ry=\"30\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse cx=\"38\" cy=\"36\" rx=\"7\" ry=\"12\" transform=\"rotate(-18 38 36)\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse cx=\"82\" cy=\"36\" rx=\"7\" ry=\"12\" transform=\"rotate(18 82 36)\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M56 26 L60 36 L64 26\" stroke=\"#1E293B\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M34 52 L48 56 M34 62 L46 64 M86 52 L72 56 M86 62 L74 64\" stroke=\"#1E293B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><ellipse cx=\"60\" cy=\"80\" rx=\"18\" ry=\"12\" fill=\"#475569\"/><circle cx=\"48\" cy=\"56\" r=\"3.8\" fill=\"#1E293B\"/><circle cx=\"72\" cy=\"56\" r=\"3.8\" fill=\"#1E293B\"/><circle cx=\"54\" cy=\"78\" r=\"2.2\" fill=\"#1E293B\"/><circle cx=\"66\" cy=\"78\" r=\"2.2\" fill=\"#1E293B\"/></svg>", "queen": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><polygon points=\"36,42 42,20 53,33 60,16 67,33 78,20 84,42\" fill=\"#FBBF24\" stroke=\"#B45309\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"34\" r=\"3.5\" fill=\"#EC4899\"/><circle cx=\"60\" cy=\"63\" r=\"23\" fill=\"#FDE6D0\" stroke=\"#92400E\" stroke-width=\"2.5\"/><path d=\"M36 60 Q36 38 60 40 Q84 38 84 60\" fill=\"#78350F\"/><circle cx=\"51\" cy=\"62\" r=\"3.2\" fill=\"#1F2937\"/><circle cx=\"69\" cy=\"62\" r=\"3.2\" fill=\"#1F2937\"/><path d=\"M53 72 Q60 77 67 72\" fill=\"none\" stroke=\"#BE185D\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M35 98 Q60 82 85 98 Z\" fill=\"#9333EA\" stroke=\"#6B21A8\" stroke-width=\"2.5\"/></svg>", "book": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#ECFDF5\"/><rect x=\"26\" y=\"24\" width=\"68\" height=\"72\" rx=\"8\" fill=\"#10B981\" stroke=\"#065F46\" stroke-width=\"3\"/><rect x=\"36\" y=\"24\" width=\"52\" height=\"72\" rx=\"4\" fill=\"#059669\"/><rect x=\"44\" y=\"36\" width=\"36\" height=\"16\" rx=\"4\" fill=\"#FEF3C7\" stroke=\"#F59E0B\" stroke-width=\"2\"/><line x1=\"36\" y1=\"24\" x2=\"36\" y2=\"96\" stroke=\"#064E3B\" stroke-width=\"3\"/></svg>", "bag": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><path d=\"M46 32 Q60 16 74 32\" fill=\"none\" stroke=\"#EF4444\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"32\" width=\"64\" height=\"66\" rx=\"18\" fill=\"#3B82F6\" stroke=\"#1D4ED8\" stroke-width=\"3\"/><rect x=\"38\" y=\"60\" width=\"44\" height=\"28\" rx=\"10\" fill=\"#EF4444\" stroke=\"#B91C1C\" stroke-width=\"2.5\"/><line x1=\"42\" y1=\"68\" x2=\"78\" y2=\"68\" stroke=\"#FDE047\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>", "car": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><path d=\"M20 74 L24 56 L38 40 L76 40 L90 56 L100 60 L100 74 Z\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"41,45 57,45 57,56 32,56\" fill=\"#E0F2FE\"/><polygon points=\"62,45 74,45 83,56 62,56\" fill=\"#E0F2FE\"/><circle cx=\"38\" cy=\"78\" r=\"11\" fill=\"#334155\" stroke=\"#0F172A\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"78\" r=\"4\" fill=\"#CBD5E1\"/><circle cx=\"82\" cy=\"78\" r=\"11\" fill=\"#334155\" stroke=\"#0F172A\" stroke-width=\"3\"/><circle cx=\"82\" cy=\"78\" r=\"4\" fill=\"#CBD5E1\"/></svg>", "doll": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"vocab-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FDF2F8\"/><circle cx=\"32\" cy=\"45\" r=\"10\" fill=\"#B45309\"/><circle cx=\"88\" cy=\"45\" r=\"10\" fill=\"#B45309\"/><circle cx=\"60\" cy=\"46\" r=\"20\" fill=\"#FDE6D0\" stroke=\"#92400E\" stroke-width=\"2.5\"/><path d=\"M40 42 Q60 22 80 42\" fill=\"#B45309\"/><circle cx=\"53\" cy=\"47\" r=\"3\" fill=\"#1F2937\"/><circle cx=\"67\" cy=\"47\" r=\"3\" fill=\"#1F2937\"/><path d=\"M54 55 Q60 60 66 55\" fill=\"none\" stroke=\"#DB2777\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"46,66 74,66 84,96 36,96\" fill=\"#F472B6\" stroke=\"#BE185D\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"}, "flashcards": [{"word": "sun", "ipaUK": "/sʌn/", "ipaUS": "/sʌn/", "ar": "شمس", "letter": "Ss", "day": 1}, {"word": "apple", "ipaUK": "/ˈæp.əl/", "ipaUS": "/ˈæp.əl/", "ar": "تفاحة", "letter": "Aa", "day": 2}, {"word": "tiger", "ipaUK": "/ˈtaɪ.ɡər/", "ipaUS": "/ˈtaɪ.ɡɚ/", "ar": "نمر", "letter": "Tt", "day": 3}, {"word": "pen", "ipaUK": "/pen/", "ipaUS": "/pen/", "ar": "قلم حبر", "letter": "Pp", "day": 4}, {"word": "insect", "ipaUK": "/ˈɪn.sekt/", "ipaUS": "/ˈɪn.sekt/", "ar": "حشرة", "letter": "Ii", "day": 5}, {"word": "nose", "ipaUK": "/nəʊz/", "ipaUS": "/noʊz/", "ar": "أنف", "letter": "Nn", "day": 6}, {"word": "monkey", "ipaUK": "/ˈmʌŋ.ki/", "ipaUS": "/ˈmʌŋ.ki/", "ar": "قرد", "letter": "Mm", "day": 8}, {"word": "dog", "ipaUK": "/dɒɡ/", "ipaUS": "/dɔːɡ/", "ar": "كلب", "letter": "Dd", "day": 9}, {"word": "goat", "ipaUK": "/ɡəʊt/", "ipaUS": "/ɡoʊt/", "ar": "ماعز", "letter": "Gg", "day": 10}, {"word": "orange", "ipaUK": "/ˈɒr.ɪndʒ/", "ipaUS": "/ˈɔːr.ɪndʒ/", "ar": "برتقالة", "letter": "Oo", "day": 11}, {"word": "cat", "ipaUK": "/kæt/", "ipaUS": "/kæt/", "ar": "قطة", "letter": "Cc", "day": 12}, {"word": "kite", "ipaUK": "/kaɪt/", "ipaUS": "/kaɪt/", "ar": "طائرة ورقية", "letter": "Kk", "day": 13}, {"word": "egg", "ipaUK": "/eɡ/", "ipaUS": "/eɡ/", "ar": "بيضة", "letter": "Ee", "day": 15}, {"word": "umbrella", "ipaUK": "/ʌmˈbrel.ə/", "ipaUS": "/ʌmˈbrel.ə/", "ar": "مظلّة", "letter": "Uu", "day": 16}, {"word": "rabbit", "ipaUK": "/ˈræb.ɪt/", "ipaUS": "/ˈræb.ɪt/", "ar": "أرنب", "letter": "Rr", "day": 17}, {"word": "hat", "ipaUK": "/hæt/", "ipaUS": "/hæt/", "ar": "قبّعة", "letter": "Hh", "day": 18}, {"word": "ball", "ipaUK": "/bɔːl/", "ipaUS": "/bɔːl/", "ar": "كرة", "letter": "Bb", "day": 19}, {"word": "fish", "ipaUK": "/fɪʃ/", "ipaUS": "/fɪʃ/", "ar": "سمكة", "letter": "Ff", "day": 20}, {"word": "lion", "ipaUK": "/ˈlaɪ.ən/", "ipaUS": "/ˈlaɪ.ən/", "ar": "أسد", "letter": "Ll", "day": 22}, {"word": "jacket", "ipaUK": "/ˈdʒæk.ɪt/", "ipaUS": "/ˈdʒæk.ɪt/", "ar": "سُترة", "letter": "Jj", "day": 23}, {"word": "van", "ipaUK": "/væn/", "ipaUS": "/væn/", "ar": "شاحنة صغيرة", "letter": "Vv", "day": 24}, {"word": "watch", "ipaUK": "/wɒtʃ/", "ipaUS": "/wɑːtʃ/", "ar": "ساعة يد", "letter": "Ww", "day": 25}, {"word": "box", "ipaUK": "/bɒks/", "ipaUS": "/bɑːks/", "ar": "صندوق", "letter": "Xx", "day": 26}, {"word": "yo-yo", "ipaUK": "/ˈjəʊ.jəʊ/", "ipaUS": "/ˈjoʊ.joʊ/", "ar": "لعبة اليويو", "letter": "Yy", "day": 27}, {"word": "zebra", "ipaUK": "/ˈzeb.rə/", "ipaUS": "/ˈziː.brə/", "ar": "حمار وحشي", "letter": "Zz", "day": 29}, {"word": "queen", "ipaUK": "/kwiːn/", "ipaUS": "/kwiːn/", "ar": "مَلِكة", "letter": "Qq", "day": 30}, {"word": "book", "ipaUK": "/bʊk/", "ipaUS": "/bʊk/", "ar": "كتاب", "letter": "Bb", "day": 0}, {"word": "bag", "ipaUK": "/bæɡ/", "ipaUS": "/bæɡ/", "ar": "حقيبة", "letter": "Bb", "day": 0}, {"word": "car", "ipaUK": "/kɑːr/", "ipaUS": "/kɑːr/", "ar": "سيارة", "letter": "Cc", "day": 0}, {"word": "doll", "ipaUK": "/dɒl/", "ipaUS": "/dɑːl/", "ar": "دمية", "letter": "Dd", "day": 0}], "numbers": [{"num": 1, "word": "one", "ipa": "/wʌn/", "ar": "واحد", "color": "#EF4444"}, {"num": 2, "word": "two", "ipa": "/tuː/", "ar": "اثنان", "color": "#F97316"}, {"num": 3, "word": "three", "ipa": "/θriː/", "ar": "ثلاثة", "color": "#F59E0B"}, {"num": 4, "word": "four", "ipa": "/fɔːr/", "ar": "أربعة", "color": "#10B981"}, {"num": 5, "word": "five", "ipa": "/faɪv/", "ar": "خمسة", "color": "#0EA5E9"}, {"num": 6, "word": "six", "ipa": "/sɪks/", "ar": "ستة", "color": "#6366F1"}, {"num": 7, "word": "seven", "ipa": "/ˈsev.ən/", "ar": "سبعة", "color": "#8B5CF6"}, {"num": 8, "word": "eight", "ipa": "/eɪt/", "ar": "ثمانية", "color": "#EC4899"}, {"num": 9, "word": "nine", "ipa": "/naɪn/", "ar": "تسعة", "color": "#14B8A6"}, {"num": 10, "word": "ten", "ipa": "/ten/", "ar": "عشرة", "color": "#E11D48"}], "colors": [{"word": "red", "ipa": "/red/", "ar": "أحمر", "hex": "#EF4444"}, {"word": "blue", "ipa": "/bluː/", "ar": "أزرق", "hex": "#3B82F6"}, {"word": "yellow", "ipa": "/ˈjel.əʊ/", "ar": "أصفر", "hex": "#FACC15"}, {"word": "green", "ipa": "/ɡriːn/", "ar": "أخضر", "hex": "#22C55E"}, {"word": "orange", "ipa": "/ˈɒr.ɪndʒ/", "ar": "برتقالي", "hex": "#F97316"}, {"word": "purple", "ipa": "/ˈpɜː.pəl/", "ar": "بنفسجي", "hex": "#A855F7"}, {"word": "pink", "ipa": "/pɪŋk/", "ar": "وردي", "hex": "#EC4899"}, {"word": "black", "ipa": "/blæk/", "ar": "أسود", "hex": "#1E293B"}], "bodyCommands": [{"word": "head", "ipa": "/hed/", "ar": "رأس", "cmd": "Touch your head!", "cmdAr": "المس رأسك!", "icon": "🙆"}, {"word": "eyes", "ipa": "/aɪz/", "ar": "عينان", "cmd": "Close your eyes!", "cmdAr": "أغمض عينيك!", "icon": "👀"}, {"word": "ears", "ipa": "/ɪəz/", "ar": "أذنان", "cmd": "Touch your ears!", "cmdAr": "المس أذنيك!", "icon": "👂"}, {"word": "nose", "ipa": "/nəʊz/", "ar": "أنف", "cmd": "Touch your nose!", "cmdAr": "المس أنفك!", "icon": "👃"}, {"word": "mouth", "ipa": "/maʊθ/", "ar": "فم", "cmd": "Open your mouth!", "cmdAr": "افتح فمك!", "icon": "👄"}, {"word": "hands", "ipa": "/hændz/", "ar": "يدان", "cmd": "Clap your hands!", "cmdAr": "صفّق بيديك!", "icon": "👏"}, {"word": "knees", "ipa": "/niːz/", "ar": "ركبتان", "cmd": "Touch your knees!", "cmdAr": "المس ركبتيك!", "icon": "🦵"}, {"word": "feet", "ipa": "/fiːt/", "ar": "قدمان", "cmd": "Stomp your feet!", "cmdAr": "اضرب بقدميك!", "icon": "🦶"}], "similarPairs": [{"pair": "/p/ vs /b/", "tip": "في /p/ تخرج دفعة هواء قوية عند نطقها؛ أما /b/ ففيها اهتزاز صوتي وهواء خفيف.", "w1": "pen", "ar1": "قلم حبر", "w2": "Ben", "ar2": "بن (اسم)"}, {"pair": "/f/ vs /v/", "tip": "المخرج واحد (الأسنان العليا على الشفة السفلى)؛ /f/ مهموسة بلا اهتزاز، و/v/ باهتزاز واضح في الحنجرة.", "w1": "fan", "ar1": "مروحة", "w2": "van", "ar2": "شاحنة صغيرة"}, {"pair": "/s/ vs /z/", "tip": "/s/ هامسة كالهسيس اللطيف، بينما /z/ مجهورة باهتزاز كطنين النحلة.", "w1": "sip", "ar1": "يرتشف", "w2": "zip", "ar2": "سحّاب"}, {"pair": "/t/ vs /d/", "tip": "طرف اللسان في نفس المكان؛ /t/ مهموسة خفيفة، و/d/ مجهورة باهتزاز.", "w1": "ten", "ar1": "عشرة", "w2": "den", "ar2": "عرين / مخبأ"}, {"pair": "/æ/ vs /e/", "tip": "في /æ/ نفتح الفم أكثر للأسفل؛ وفي /e/ يكون الفم أقل انفتاحًا وأقرب للابتسامة الخفيفة.", "w1": "pan", "ar1": "مقلاة", "w2": "pen", "ar2": "قلم حبر"}, {"pair": "/w/ vs /v/", "tip": "في /w/ نضم الشفتين دون لمس الأسنان، أما في /v/ فتلامس الأسنان العليا الشفة السفلى.", "w1": "wet", "ar1": "مبلّل", "w2": "vet", "ar2": "طبيب بيطري"}], "finalQuiz": [{"q": "استمع إلى الكلمة ثم اختر صورتها الصحيحة:", "kind": "listen_pic", "target": "zebra", "options": ["zebra", "egg", "kite"]}, {"q": "استمع إلى الكلمة ثم اختر الحرف الذي تبدأ به:", "kind": "listen_letter", "speakWord": "queen", "answer": "q", "options": ["p", "b", "q"]}, {"q": "اختر الكلمة التي تنتهي بالحرف x:", "kind": "text", "answer": "box", "options": ["box", "dog", "cat"]}, {"q": "استمع للكلمة ثم اخترها من البطاقات:", "kind": "listen_word", "speakWord": "tap", "answer": "tap", "options": ["tap", "sit", "pan"]}, {"q": "كم عدد الأصوات في كلمة sun؟ (/s/ - /ʌ/ - /n/)", "kind": "text", "answer": "3 أصوات", "options": ["2 صوتان", "3 أصوات", "4 أصوات"]}, {"q": "استمع إلى الأمر واختر معناه الصحيح:", "kind": "listen_cmd", "speakWord": "Touch your nose.", "answer": "المس أنفك", "options": ["افتح الصندوق", "المس أنفك", "ارتدِ قبّعتك"]}]};
+    let currentDay = 1;
+    let accent = "en-GB";
+    let sfxOn = true;
+    let completedDays = [];
+
+    try {
+      completedDays = JSON.parse(localStorage.getItem("raf_malaf_30days_done") || "[]");
+    } catch (e) {
+      completedDays = [];
+    }
+
+    let audioCtx = null;
+    function playChime(type) {
+      if (!sfxOn) return;
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const notes = type === "win" ? [523.25, 659.25, 783.99, 1046.5]
+                    : type === "good" ? [523.25, 659.25]
+                    : [240];
+        notes.forEach((freq, i) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = type === "wrong" ? "triangle" : "sine";
+          osc.frequency.setValueAtTime(freq, now + i * 0.11);
+          gain.gain.setValueAtTime(0.001, now + i * 0.11);
+          gain.gain.exponentialRampToValueAtTime(0.11, now + i * 0.11 + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.11 + 0.25);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + i * 0.11);
+          osc.stop(now + i * 0.11 + 0.27);
+        });
+      } catch (e) {}
+    }
+
+    function toggleSfx() {
+      sfxOn = !sfxOn;
+      const btn = document.getElementById("btn-sfx");
+      btn.classList.toggle("active", sfxOn);
+      btn.textContent = sfxOn ? "🔔 أصوات التشجيع: شغّالة" : "🔕 أصوات التشجيع: صامت";
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("btn-uk").classList.toggle("active", lang === "en-GB");
+      document.getElementById("btn-us").classList.toggle("active", lang === "en-US");
+      if (document.getElementById("sec-lesson").classList.contains("active")) {
+        renderLesson(currentDay);
+      }
+    }
+
+    function speak(text, rate = 0.9) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = accent;
+      u.rate = rate;
+      const voices = window.speechSynthesis.getVoices();
+      const chosen = voices.find(v => v.lang === accent)
+                  || voices.find(v => v.lang && v.lang.startsWith(accent.slice(0, 2)))
+                  || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (chosen) u.voice = chosen;
+      window.speechSynthesis.speak(u);
+    }
+    if ("speechSynthesis" in window) { window.speechSynthesis.onvoiceschanged = () => {}; }
+
+    function escJS(str) {
+      return String(str).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+    }
+
+    function showTab(tab) {
+      document.querySelectorAll(".section").forEach(s => s.classList.remove("active"));
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById("sec-" + tab).classList.add("active");
+      document.getElementById("nav-" + tab).classList.add("active");
+      if (tab === "lesson") renderLesson(currentDay);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openDay(dayNum) {
+      currentDay = dayNum;
+      document.getElementById("nav-day-lbl").textContent = dayNum;
+      showTab("lesson");
+    }
+
+    function toggleDayDone(dayNum) {
+      if (completedDays.includes(dayNum)) {
+        completedDays = completedDays.filter(d => d !== dayNum);
+      } else {
+        completedDays.push(dayNum);
+        playChime("win");
+      }
+      try { localStorage.setItem("raf_malaf_30days_done", JSON.stringify(completedDays)); } catch (e) {}
+      updateProgressUI();
+      renderRoadmap();
+      renderLesson(currentDay);
+    }
+
+    function updateProgressUI() {
+      document.getElementById("star-total").textContent = completedDays.length;
+    }
+
+    function renderRoadmap() {
+      const weeks = [
+        { w: 1, title: "الأسبوع الأول: المجموعة الأولى (S A T P I N) + أول دمج", days: [1,2,3,4,5,6,7] },
+        { w: 2, title: "الأسبوع الثاني: المجموعة الثانية (M D G O C K) + قراءة كلمات جديدة", days: [8,9,10,11,12,13,14] },
+        { w: 3, title: "الأسبوع الثالث: المجموعة الثالثة (E U R H B F) + القصة الثالثة", days: [15,16,17,18,19,20,21] },
+        { w: 4, title: "الأسبوع الرابع: المجموعة الرابعة (L J V W X Y) + الأوامر الحركية", days: [22,23,24,25,26,27,28] },
+        { w: 5, title: "الختام: الحرفان الأخيران (Z & Q) + التحدي والشهادة", days: [29,30] }
+      ];
+      const container = document.getElementById("roadmap-container");
+      container.innerHTML = weeks.map(wk => {
+        const tiles = wk.days.map(num => {
+          const d = DATA.days.find(x => x.day === num);
+          const done = completedDays.includes(num);
+          if (d.type === "review") {
+            return `<button class="day-tile review-tile ${done ? 'done' : ''}" onclick="openDay(${num})">
+              <span class="day-star">${done ? '⭐' : '☆'}</span>
+              <div class="day-num">اليوم ${num}</div>
+              <div class="day-big">🌟</div>
+              <div class="day-word">مراجعة الأسبوع ${d.week}</div>
+            </button>`;
+          }
+          return `<button class="day-tile ${done ? 'done' : ''}" onclick="openDay(${num})">
+            <span class="day-star">${done ? '⭐' : '☆'}</span>
+            <div class="day-num">اليوم ${num}</div>
+            <div class="day-big en">${d.upper}${d.lower}</div>
+            <div class="day-word"><span class="en">${d.word}</span> <span style="color:var(--muted); font-weight:600;">• ${d.ar}</span></div>
+          </button>`;
+        }).join("");
+        return `<div class="week-block">
+          <div class="week-header"><span>${wk.title}</span><span>${wk.days.filter(n => completedDays.includes(n)).length} / ${wk.days.length} ⭐</span></div>
+          <div class="days-grid">${tiles}</div>
+        </div>`;
+      }).join("");
+    }
+
+    function renderLesson(dayNum) {
+      const d = DATA.days.find(x => x.day === dayNum);
+      const box = document.getElementById("lesson-body");
+      const done = completedDays.includes(dayNum);
+
+      if (d.type === "review") {
+        const cardsHtml = d.words.map(w => {
+          const item = DATA.days.find(x => x.word === w);
+          return `<div class="flash-card" onclick="speak('${escJS(w)}', 0.88)">
+            <div class="svg-mini">${DATA.svgs[w]}</div>
+            <div class="en" style="font-size:1.2rem; font-weight:900; color:var(--teal-dark);">${w}</div>
+            <div style="font-size:0.9rem; font-weight:700; color:var(--muted);">${item ? item.ar : ''}</div>
+            <div style="font-size:0.8rem; color:var(--teal); margin-top:4px;">🔊 اضغط للاستماع</div>
+          </div>`;
+        }).join("");
+
+        const blendHtml = d.blendWords.map(b => `
+          <div class="blend-card">
+            <div class="sound-tiles">${b.parts.map(p => `<div class="sound-tile en">${p}</div>`).join("")}</div>
+            <div class="blend-word-big en">${b.word}</div>
+            <div class="ipa" style="color:var(--muted); font-size:0.85rem;">${b.ipa} • <b>${b.ar}</b></div>
+            <div style="display:flex; gap:6px; justify-content:center; margin-top:8px;">
+              <button class="btn btn-soft" style="padding:6px 12px; font-size:0.82rem;" onclick="speak('${escJS(b.word)}', 0.52)">🐢 بطيء</button>
+              <button class="btn btn-teal" style="padding:6px 12px; font-size:0.82rem;" onclick="speak('${escJS(b.word)}', 0.92)">⚡ عادي</button>
+            </div>
+          </div>
+        `).join("");
+
+        const matchPairs = d.letters.slice(0, 6);
+        const shuffledLowers = [...matchPairs].map(x => x.toLowerCase()).sort(() => Math.random() - 0.5);
+
+        box.innerHTML = `
+          <div class="panel">
+            <div class="panel-title">🌟 اليوم ${d.day}: ${d.title}</div>
+            <p class="panel-sub">مراجعة شاملة وممتعة لحروف وكلمات هذا الأسبوع! اضغطي على كل بطاقة ليسمعها طفلك ويردّدها.</p>
+            <div class="flash-grid">${cardsHtml}</div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">🧩 تمرين دمج الأصوات لهذا الأسبوع</div>
+            <p class="panel-sub">انطقا الأصوات من اليسار إلى اليمين ثم اسمعا الكلمة كاملة:</p>
+            <div class="blend-grid">${blendHtml}</div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">📖 ${d.storyTitle}</div>
+            <div class="story-card">
+              ${d.storyLines.map(ln => `<div class="story-line en" onclick="speak('${escJS(ln)}', 0.82)"><span>${ln}</span><span>🔊</span></div>`).join("")}
+              <p style="margin-top:10px; font-weight:700; color:#334155;">${d.storyAr}</p>
+              <div style="margin-top:8px; background:#fff; padding:10px 12px; border-radius:12px; font-size:0.9rem;">
+                <b>سؤال الفهم:</b> ${d.storyQ} <span style="color:var(--teal); font-weight:800;">(${d.storyA})</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">🎯 تحدي المطابقة: صل الحرف الكبير بشكله الصغير</div>
+            <p class="panel-sub">اضغطي على الحرف الكبير أولًا ثم اضغطي على شكله الصغير المطابق:</p>
+            <div id="match-game-area"></div>
+            <div class="feedback-msg" id="match-feedback"></div>
+          </div>
+
+          <div style="text-align:center; margin-top:16px;">
+            <button class="btn ${done ? 'btn-green' : 'btn-amber'}" style="font-size:1.05rem; padding:13px 26px;" onclick="toggleDayDone(${d.day})">
+              ${done ? '✅ أحسنت! تم إكمال مراجعة الأسبوع ⭐' : '⭐ أتممنا مراجعة اليوم — أضف نجمة!'}
+            </button>
+          </div>
+        `;
+        initMatchGame(matchPairs, shuffledLowers);
+        return;
+      }
+
+      const ipaNote = d.ipaUK !== d.ipaUS ? `UK ${d.ipaUK} • US ${d.ipaUS}` : d.ipaUK;
+      const quizHtml = buildDailyQuizHTML(d);
+
+      box.innerHTML = `
+        <div class="panel">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+            <div class="panel-title" style="margin-bottom:0;">📘 اليوم ${d.day} — الأسبوع ${d.week} (15 دقيقة)</div>
+            <span style="background:var(--amber-soft); color:#92400E; padding:4px 12px; border-radius:999px; font-weight:800; font-size:0.84rem;">
+              ${done ? '⭐ مكتمل' : '✨ درس جديد'}
+            </span>
+          </div>
+
+          <div class="lesson-hero-grid">
+            <div class="svg-holder">${DATA.svgs[d.word]}</div>
+            <div>
+              <div class="big-letter-badge">
+                <span class="letters en">${d.upper} ${d.lower}</span>
+                <span class="phoneme ipa">${d.phoneme}</span>
+              </div>
+              <div class="word-line">
+                <span class="word-main en">${d.word}</span>
+                <span class="word-ar">${d.ar}</span>
+                <span class="ipa-tag ipa">${ipaNote}</span>
+              </div>
+              <div class="sound-guide-box">
+                <b>🗣️ مخرج الصوت للأم:</b> ${d.arSound}.<br/>
+                <span style="color:#475569;">${d.mouthTip}</span>
+              </div>
+              <div class="sentence-box">
+                <div class="sentence-en en">"${d.sentence}"</div>
+                <div class="sentence-ar">${d.sentAr}</div>
+              </div>
+              <div class="audio-row">
+                <button class="btn btn-soft" onclick="speak('${escJS(d.upper)}', 0.8)">🔤 اسم الحرف</button>
+                <button class="btn btn-amber" onclick="speak('${escJS(d.word)}', 0.52)">🐢 الكلمة ببطء</button>
+                <button class="btn btn-teal" onclick="speak('${escJS(d.word)}', 0.92)">⚡ الكلمة عادي</button>
+                <button class="btn btn-soft" onclick="speak('${escJS(d.sentence)}', 0.84)">💬 نطق الجملة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mom-game-box">
+            <strong>🎲 لعبة اليوم مع طفلك (3 دقائق):</strong> ${d.game}
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">✍️ لوحة تتبع وكتابة الحرف (<span class="en">${d.upper} ${d.lower}</span>)</div>
+          <p class="panel-sub">دعي طفلك يتتبع الحرف المنقّط بإصبعه أو القلم من اليسار إلى اليمين على السطور الموجهة:</p>
+          <div class="trace-wrap">
+            <canvas id="trace-canvas" class="trace-canvas" width="680" height="190"></canvas>
+            <div class="trace-tools">
+              <span style="font-size:0.85rem; font-weight:800; color:var(--muted);">لون القلم:</span>
+              <button class="color-dot active" style="background:#0F766E;" onclick="setPenColor('#0F766E', this)"></button>
+              <button class="color-dot" style="background:#EF4444;" onclick="setPenColor('#EF4444', this)"></button>
+              <button class="color-dot" style="background:#2563EB;" onclick="setPenColor('#2563EB', this)"></button>
+              <button class="color-dot" style="background:#9333EA;" onclick="setPenColor('#9333EA', this)"></button>
+              <button class="btn btn-soft" style="padding:7px 13px; font-size:0.84rem;" onclick="initTraceCanvas('${escJS(d.upper)}', '${escJS(d.lower)}')">🧹 مسح والمحاولة مجددًا</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">🔍 نشاط 1: اصطد حرف اليوم (<span class="en">${d.upper} / ${d.lower}</span>)</div>
+          <p class="panel-sub">اضغط على جميع الدوائر التي تحتوي على الحرف الكبير أو الصغير لهذا اليوم:</p>
+          <div class="hunt-grid" id="hunt-grid">
+            ${d.hunt.map((ch, idx) => `<button class="hunt-bubble en" id="hb-${idx}" onclick="checkHunt(${idx}, '${escJS(ch)}', '${escJS(d.upper)}', '${escJS(d.lower)}')">${ch}</button>`).join("")}
+          </div>
+          <div class="feedback-msg" id="hunt-feedback"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">🎯 نشاط 2: تحدي اليوم التفاعلي</div>
+          ${quizHtml}
+          <div class="feedback-msg" id="daily-quiz-feedback"></div>
+        </div>
+
+        <div style="text-align:center; margin-top:16px;">
+          <button class="btn ${done ? 'btn-green' : 'btn-amber'}" style="font-size:1.05rem; padding:13px 26px;" onclick="toggleDayDone(${d.day})">
+            ${done ? '✅ رائع! أتممنا هذا اليوم وحصلنا على النجمة ⭐' : '⭐ أكملنا درس اليوم — لوّن نجمتي!'}
+          </button>
+        </div>
+      `;
+
+      initTraceCanvas(d.upper, d.lower);
+    }
+
+    function checkHunt(idx, ch, upper, lower) {
+      const btn = document.getElementById("hb-" + idx);
+      const fb = document.getElementById("hunt-feedback");
+      if (ch === upper || ch === lower) {
+        btn.classList.remove("wrong");
+        btn.classList.add("correct");
+        playChime("good");
+        speak(upper, 0.85);
+        const found = document.querySelectorAll("#hunt-grid .hunt-bubble.correct").length;
+        if (found >= 4) {
+          fb.style.color = "var(--green)";
+          fb.textContent = "🎉 ممتاز يا بطل! وجدت كل حروف اليوم!";
+          playChime("win");
+        } else {
+          fb.style.color = "var(--teal)";
+          fb.textContent = "👏 أحسنت! ابحث عن بقية الحروف...";
+        }
+      } else {
+        btn.classList.add("wrong");
+        playChime("wrong");
+        fb.style.color = "var(--red)";
+        fb.textContent = "💡 جرّب دائرة أخرى، أنت قريب جدًا!";
+      }
+    }
+
+    function buildDailyQuizHTML(d) {
+      const q = d.quiz;
+      if (q.kind === "listen_pic") {
+        return `
+          <p class="panel-sub">${q.q}</p>
+          <div style="text-align:center; margin-bottom:10px;">
+            <button class="btn btn-teal" onclick="speak('${escJS(q.target)}', 0.78)">🔊 استمع إلى الكلمة</button>
+          </div>
+          <div class="quiz-options">
+            ${q.options.map(opt => `
+              <button class="quiz-opt" onclick="checkDailyOpt(this, '${escJS(opt)}', '${escJS(q.target)}')">
+                <div class="mini-svg">${DATA.svgs[opt]}</div>
+              </button>
+            `).join("")}
+          </div>`;
+      }
+      if (q.kind === "missing") {
+        return `
+          <p class="panel-sub">${q.q}</p>
+          <div style="display:flex; align-items:center; justify-content:center; gap:18px; flex-wrap:wrap; margin-bottom:10px;">
+            <div style="width:95px; height:95px;">${DATA.svgs[q.img]}</div>
+            <div class="en" style="font-size:2.2rem; font-weight:900; color:var(--teal-dark); letter-spacing:2px;">${q.pattern}</div>
+            <button class="btn btn-soft" onclick="speak('${escJS(d.word)}', 0.78)">🔊 اسمع الكلمة</button>
+          </div>
+          <div class="quiz-options">
+            ${q.options.map(opt => `
+              <button class="quiz-opt en" style="font-size:1.7rem;" onclick="checkDailyOpt(this, '${escJS(opt)}', '${escJS(q.answer)}')">${opt}</button>
+            `).join("")}
+          </div>`;
+      }
+      if (q.kind === "blend") {
+        return `
+          <p class="panel-sub">${q.q}</p>
+          <div class="sound-tiles">${q.letters.map(l => `<div class="sound-tile en">${l}</div>`).join("")}</div>
+          <div style="text-align:center; margin-bottom:10px;">
+            <button class="btn btn-amber" onclick="speak('${escJS(q.answer)}', 0.52)">🐢 اسمع الكلمة ببطء</button>
+            <button class="btn btn-teal" onclick="speak('${escJS(q.answer)}', 0.92)">⚡ اسمعها كاملة</button>
+          </div>
+          <div class="quiz-options">
+            ${q.options.map(opt => `
+              <button class="quiz-opt en" style="font-size:1.5rem;" onclick="checkDailyOpt(this, '${escJS(opt)}', '${escJS(q.answer)}', '${escJS(q.arAns)}')">${opt}</button>
+            `).join("")}
+          </div>`;
+      }
+      return "";
+    }
+
+    function checkDailyOpt(btn, chosen, correct, extraAr = "") {
+      const fb = document.getElementById("daily-quiz-feedback");
+      if (chosen === correct) {
+        btn.classList.remove("wrong");
+        btn.classList.add("correct");
+        playChime("win");
+        speak(correct, 0.88);
+        fb.style.color = "var(--green)";
+        fb.textContent = extraAr ? `🌟 رائع جدًا! الإجابة الصحيحة: ${correct} (${extraAr})` : "🌟 أحسنت يا بطل! إجابة صحيحة!";
+      } else {
+        btn.classList.add("wrong");
+        playChime("wrong");
+        fb.style.color = "var(--red)";
+        fb.textContent = "💡 حاول مرة أخرى، استمع جيدًا ثم اختر!";
+      }
+    }
+
+    let selectedUpper = null;
+    function initMatchGame(uppers, lowers) {
+      selectedUpper = null;
+      const area = document.getElementById("match-game-area");
+      area.innerHTML = `
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:480px; margin:0 auto; direction:ltr;">
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            ${uppers.map(u => `<button class="quiz-opt en" id="mu-${u}" onclick="pickUpper('${u}')" style="padding:10px;">${u}</button>`).join("")}
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            ${lowers.map(l => `<button class="quiz-opt en" id="ml-${l}" onclick="pickLower('${l}')" style="padding:10px;">${l}</button>`).join("")}
+          </div>
+        </div>`;
+    }
+    function pickUpper(u) {
+      selectedUpper = u;
+      document.querySelectorAll("[id^='mu-']").forEach(el => { if (!el.classList.contains("correct")) el.style.borderColor = "var(--border)"; });
+      const el = document.getElementById("mu-" + u);
+      if (el && !el.classList.contains("correct")) el.style.borderColor = "var(--amber)";
+      speak(u, 0.85);
+    }
+    function pickLower(l) {
+      const fb = document.getElementById("match-feedback");
+      if (!selectedUpper) {
+        fb.style.color = "var(--amber)";
+        fb.textContent = "👆 اختر الحرف الكبير من اليسار أولًا!";
+        return;
+      }
+      if (selectedUpper.toLowerCase() === l) {
+        document.getElementById("mu-" + selectedUpper).classList.add("correct");
+        document.getElementById("ml-" + l).classList.add("correct");
+        playChime("good");
+        fb.style.color = "var(--green)";
+        fb.textContent = `👏 ممتاز! ${selectedUpper} يطابق ${l}!`;
+        selectedUpper = null;
+      } else {
+        playChime("wrong");
+        fb.style.color = "var(--red)";
+        fb.textContent = "💡 ليست هذه! جرّب حرفًا صغيرًا آخر.";
+      }
+    }
+
+    let penColor = "#0F766E";
+    let isDrawing = false;
+    function setPenColor(col, el) {
+      penColor = col;
+      document.querySelectorAll(".color-dot").forEach(d => d.classList.remove("active"));
+      if (el) el.classList.add("active");
+    }
+
+    function initTraceCanvas(upper, lower) {
+      const canvas = document.getElementById("trace-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const drawLine = (y, color, dashed) => {
+        ctx.save();
+        ctx.beginPath();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2;
+        if (dashed) ctx.setLineDash([8, 8]);
+        ctx.moveTo(16, y);
+        ctx.lineTo(canvas.width - 16, y);
+        ctx.stroke();
+        ctx.restore();
+      };
+      drawLine(38, "#BAE6FD", false);
+      drawLine(88, "#FDE68A", true);
+      drawLine(138, "#86EFAC", false);
+      drawLine(172, "#FECACA", true);
+
+      ctx.save();
+      ctx.font = "900 118px 'Trebuchet MS', Arial, sans-serif";
+      ctx.textBaseline = "alphabetic";
+      ctx.fillStyle = "rgba(15, 118, 110, 0.14)";
+      ctx.strokeStyle = "rgba(15, 118, 110, 0.42)";
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([5, 6]);
+      const samples = [
+        { txt: upper, x: 55 },
+        { txt: upper, x: 185 },
+        { txt: lower, x: 355 },
+        { txt: lower, x: 475 }
+      ];
+      samples.forEach(s => {
+        ctx.fillText(s.txt, s.x, 138);
+        ctx.strokeText(s.txt, s.x, 138);
+      });
+      ctx.restore();
+
+      const getPos = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: (clientX - rect.left) * scaleX, y: (clientY - rect.top) * scaleY };
+      };
+
+      canvas.onpointerdown = (e) => {
+        isDrawing = true;
+        const p = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        ctx.strokeStyle = penColor;
+        ctx.lineWidth = 9;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+      };
+      canvas.onpointermove = (e) => {
+        if (!isDrawing) return;
+        const p = getPos(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      };
+      canvas.onpointerup = () => { isDrawing = false; };
+      canvas.onpointerleave = () => { isDrawing = false; };
+    }
+
+    function renderBlendingTab() {
+      const allBlends = DATA.days.filter(d => d.type === "review").flatMap(d => d.blendWords);
+      document.getElementById("blending-container").innerHTML = allBlends.map(b => `
+        <div class="blend-card">
+          <div class="sound-tiles">${b.parts.map(p => `<div class="sound-tile en">${p}</div>`).join("")}</div>
+          <div class="blend-word-big en">${b.word}</div>
+          <div class="ipa" style="color:var(--muted); font-size:0.86rem;">${b.ipa} • <b>${b.ar}</b></div>
+          <div style="display:flex; gap:6px; justify-content:center; margin-top:10px;">
+            <button class="btn btn-amber" style="padding:7px 12px; font-size:0.82rem;" onclick="speak('${escJS(b.word)}', 0.48)">🐢 بطيء</button>
+            <button class="btn btn-teal" style="padding:7px 12px; font-size:0.82rem;" onclick="speak('${escJS(b.word)}', 0.92)">⚡ ادمج واقرأ</button>
+          </div>
+        </div>
+      `).join("");
+
+      const stories = DATA.days.filter(d => d.type === "review" && d.week <= 3);
+      document.getElementById("stories-container").innerHTML = stories.map(st => `
+        <div class="story-card">
+          <div style="font-weight:900; color:var(--sky); margin-bottom:8px;">📖 ${st.storyTitle} (بعد الأسبوع ${st.week})</div>
+          ${st.storyLines.map(ln => `<div class="story-line en" onclick="speak('${escJS(ln)}', 0.8)"><span>${ln}</span><span>🔊</span></div>`).join("")}
+          <p style="font-size:0.88rem; color:#475569; margin-top:8px;">${st.storyAr}</p>
+          <div style="margin-top:8px; background:#fff; padding:8px 12px; border-radius:10px; font-size:0.86rem;">
+            <b>❓ ${st.storyQ}</b> <span style="color:var(--teal); font-weight:800;">${st.storyA}</span>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("pairs-container").innerHTML = DATA.similarPairs.map(p => `
+        <div class="pair-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span class="ipa" style="font-size:1.15rem; font-weight:900; color:var(--teal-dark); background:var(--teal-soft); padding:4px 12px; border-radius:10px;">${p.pair}</span>
+            <span style="font-size:0.88rem; color:#475569;">${p.tip}</span>
+          </div>
+          <div class="pair-btns">
+            <button class="btn btn-soft" onclick="speak('${escJS(p.w1)}', 0.78)">🔊 <span class="en"><b>${p.w1}</b></span> (${p.ar1})</button>
+            <button class="btn btn-soft" onclick="speak('${escJS(p.w2)}', 0.78)">🔊 <span class="en"><b>${p.w2}</b></span> (${p.ar2})</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderThemesTab() {
+      document.getElementById("numbers-container").innerHTML = DATA.numbers.map(n => `
+        <div class="num-card" onclick="speak('${escJS(n.word)}', 0.85)">
+          <div class="num-big en" style="color:${n.color};">${n.num}</div>
+          <div class="en" style="font-size:1.25rem; font-weight:900;">${n.word}</div>
+          <div class="ipa" style="font-size:0.82rem; color:var(--muted);">${n.ipa} • <b>${n.ar}</b></div>
+          <div class="dots-row">${Array(n.num).fill(`<span class="count-dot" style="background:${n.color};"></span>`).join("")}</div>
+          <div style="font-size:0.78rem; color:var(--teal); font-weight:800;">🔊 استمع</div>
+        </div>
+      `).join("");
+
+      document.getElementById("colors-container").innerHTML = DATA.colors.map(c => `
+        <div class="color-card" onclick="speak('${escJS(c.word)}', 0.85)">
+          <div class="color-swatch" style="background:${c.hex};"></div>
+          <div class="en" style="font-size:1.2rem; font-weight:900;">${c.word}</div>
+          <div class="ipa" style="font-size:0.82rem; color:var(--muted);">${c.ipa} • <b>${c.ar}</b></div>
+          <div style="font-size:0.78rem; color:var(--teal); font-weight:800; margin-top:4px;">🔊 استمع</div>
+        </div>
+      `).join("");
+
+      document.getElementById("body-container").innerHTML = DATA.bodyCommands.map(b => `
+        <div class="blend-card">
+          <div style="font-size:2.4rem;">${b.icon}</div>
+          <div class="en" style="font-size:1.3rem; font-weight:900; color:var(--teal-dark);">${b.word}</div>
+          <div class="ipa" style="font-size:0.84rem; color:var(--muted);">${b.ipa} • <b>${b.ar}</b></div>
+          <div style="background:var(--sky-soft); border-radius:10px; padding:8px; margin:8px 0;">
+            <div class="en" style="font-weight:900; color:#0369A1;">${b.cmd}</div>
+            <div style="font-size:0.84rem; color:#334155;">${b.cmdAr}</div>
+          </div>
+          <div style="display:flex; gap:6px; justify-content:center;">
+            <button class="btn btn-soft" style="padding:6px 10px; font-size:0.8rem;" onclick="speak('${escJS(b.word)}', 0.8)">🔊 الكلمة</button>
+            <button class="btn btn-teal" style="padding:6px 10px; font-size:0.8rem;" onclick="speak('${escJS(b.cmd)}', 0.82)">💬 الأمر</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderFlashcards() {
+      document.getElementById("flashcards-container").innerHTML = DATA.flashcards.map(fc => `
+        <div class="flash-card" onclick="speak('${escJS(fc.word)}', 0.88)">
+          <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:800; color:var(--muted); margin-bottom:4px;">
+            <span class="en">${fc.letter}</span>
+            <span>${fc.day ? 'اليوم ' + fc.day : 'بطاقة إضافية'}</span>
+          </div>
+          <div class="svg-mini">${DATA.svgs[fc.word]}</div>
+          <div class="en" style="font-size:1.3rem; font-weight:900; color:var(--teal-dark);">${fc.word}</div>
+          <div style="font-size:0.95rem; font-weight:800; color:var(--text);">${fc.ar}</div>
+          <div class="ipa" style="font-size:0.8rem; color:var(--muted);">${fc.ipaUK}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderFinalQuiz() {
+      const c = document.getElementById("final-quiz-container");
+      c.innerHTML = DATA.finalQuiz.map((fq, idx) => {
+        let triggerBtn = "";
+        if (fq.kind === "listen_pic") triggerBtn = `<button class="btn btn-teal" onclick="speak('${escJS(fq.target)}', 0.8)">🔊 استمع للكلمة</button>`;
+        else if (fq.speakWord) triggerBtn = `<button class="btn btn-teal" onclick="speak('${escJS(fq.speakWord)}', 0.82)">🔊 استمع الآن</button>`;
+
+        const opts = fq.options.map(opt => {
+          const ans = fq.target || fq.answer;
+          if (fq.kind === "listen_pic") {
+            return `<button class="quiz-opt" onclick="checkFinalOpt(${idx}, this, '${escJS(opt)}', '${escJS(ans)}')"><div class="mini-svg">${DATA.svgs[opt]}</div></button>`;
+          }
+          return `<button class="quiz-opt" onclick="checkFinalOpt(${idx}, this, '${escJS(opt)}', '${escJS(ans)}')">${opt}</button>`;
+        }).join("");
+
+        return `<div class="pair-card">
+          <div style="font-weight:900; color:var(--teal-dark); margin-bottom:8px;">السؤال ${idx + 1}: ${fq.q}</div>
+          ${triggerBtn ? `<div style="margin-bottom:10px;">${triggerBtn}</div>` : ''}
+          <div class="quiz-options">${opts}</div>
+          <div class="feedback-msg" id="fq-fb-${idx}"></div>
+        </div>`;
+      }).join("");
+
+      const rows = DATA.days.map(d => {
+        if (d.type === "review") {
+          return `<tr><td>اليوم ${d.day}</td><td>${d.title}</td><td>كلمات الدمج: <span class="en">${d.blendWords.map(b => b.word).join(', ')}</span> • ${d.storyA}</td></tr>`;
+        }
+        const ans = d.quiz.target || d.quiz.answer;
+        return `<tr><td>اليوم ${d.day}</td><td><span class="en"><b>${d.upper}${d.lower}</b> — ${d.word}</span> (${d.ar})</td><td>صوت: <span class="ipa">${d.phoneme}</span> • إجابة النشاط: <b class="en">${ans}</b></td></tr>`;
+      }).join("");
+
+      document.getElementById("answer-key-box").innerHTML = `
+        <table class="key-table">
+          <thead><tr><th>اليوم</th><th>الدرس والمفردة</th><th>الصوت والإجابة النموذجية</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>`;
+    }
+
+    function checkFinalOpt(idx, btn, chosen, ans) {
+      const fb = document.getElementById("fq-fb-" + idx);
+      if (chosen === ans) {
+        btn.classList.remove("wrong");
+        btn.classList.add("correct");
+        playChime("win");
+        fb.style.color = "var(--green)";
+        fb.textContent = "⭐ أحسنت يا بطل! إجابة صحيحة!";
+      } else {
+        btn.classList.add("wrong");
+        playChime("wrong");
+        fb.style.color = "var(--red)";
+        fb.textContent = "💡 جرّب اختيارًا آخر، أنت تستطيع!";
+      }
+    }
+
+    function toggleAnswerKey() {
+      const b = document.getElementById("answer-key-box");
+      b.style.display = b.style.display === "none" ? "block" : "none";
+    }
+
+    function updateCert() {
+      const name = document.getElementById("child-name-in").value.trim();
+      const dt = document.getElementById("cert-date-in").value.trim();
+      document.getElementById("cert-name-out").textContent = name || "اسم طفلك البطل";
+      document.getElementById("cert-date-out").textContent = dt || "____ / ____ / 2026";
+    }
+
+    function printSection(secId) {
+      document.querySelectorAll(".section").forEach(s => s.classList.remove("print-target"));
+      document.getElementById(secId).classList.add("print-target");
+      window.print();
+    }
+
+    updateProgressUI();
+    renderRoadmap();
+    renderBlendingTab();
+    renderThemesTab();
+    renderFlashcards();
+    renderFinalQuiz();
+  </script>
+</body>
+</html>
