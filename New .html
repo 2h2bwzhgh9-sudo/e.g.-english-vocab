@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موسوعة بطاقات الصور التعليمية للأطفال | رف وملف</title>
+  <style>
+    :root {
+      --bg: #FFFBF4;
+      --surface: #FFFFFF;
+      --teal: #0F766E;
+      --teal-dark: #115E59;
+      --teal-light: #CCFBF1;
+      --teal-soft: #F0FDFA;
+      --amber: #F59E0B;
+      --amber-soft: #FFFBEB;
+      --coral: #EA580C;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E8DFCE;
+      --dash: #CBD5E1;
+      --shadow: 0 8px 22px rgba(15, 118, 110, 0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 70px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; font-family: "Trebuchet MS", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .ipa { direction: ltr; unicode-bidi: isolate; font-family: "Lucida Sans Unicode", "Segoe UI", Arial, sans-serif; }
+
+    /* HEADER */
+    .hero {
+      background: linear-gradient(135deg, #0F766E 0%, #0D9488 55%, #14B8A6 100%);
+      color: #fff;
+      padding: 24px 16px 20px;
+      text-align: center;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .hero h1 { font-size: 1.65rem; font-weight: 900; margin-bottom: 5px; }
+    .hero p { font-size: 0.92rem; color: #E6FFFA; max-width: 680px; margin: 0 auto 14px; }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      align-items: center;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .pill-btn {
+      border: 1.5px solid rgba(255,255,255,0.42);
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .pill-btn.active { background: #fff; color: var(--teal-dark); border-color: #fff; }
+    .pill-btn.play-btn { background: #F59E0B; border-color: #F59E0B; color: #fff; }
+    .pill-btn.play-btn.playing { background: #DC2626; border-color: #DC2626; }
+
+    /* CATEGORY TABS */
+    .cat-bar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 35;
+      background: rgba(255, 251, 244, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 12px;
+    }
+    .cat-bar {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      justify-content: center;
+    }
+    .cat-pill {
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cat-pill:hover { border-color: var(--teal); }
+    .cat-pill.active {
+      background: var(--teal);
+      color: #fff;
+      border-color: var(--teal);
+      box-shadow: 0 4px 10px rgba(15, 118, 110, 0.22);
+    }
+
+    /* MAIN CONTAINER */
+    .container { max-width: 1120px; margin: 18px auto; padding: 0 14px; }
+
+    .section-head {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .section-head h2 {
+      font-size: 1.38rem;
+      font-weight: 900;
+      color: var(--teal-dark);
+      margin-bottom: 6px;
+    }
+    .section-head p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .tools-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+    .search-in {
+      flex: 1;
+      min-width: 210px;
+      max-width: 380px;
+      padding: 10px 16px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #FFFDF9;
+    }
+    .action-btn {
+      border: none;
+      border-radius: 14px;
+      padding: 10px 18px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s;
+    }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-soft { background: #fff; color: var(--text); border: 1.5px solid var(--border); }
+    .btn-soft.active { background: var(--amber-soft); border-color: var(--amber); color: #92400E; }
+
+    .stats-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 4px 12px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--muted);
+    }
+
+    /* FLASHCARDS GRID — MATCHING THE CLEAN STORYBOOK CARD LOOK */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 520px) {
+      .cards-grid { grid-template-columns: repeat(2, 1fr); gap: 11px; }
+    }
+    .flash-card {
+      background: var(--surface);
+      border: 2.2px dashed var(--dash);
+      border-radius: 22px;
+      padding: 14px 12px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .flash-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--teal);
+      border-style: solid;
+      box-shadow: 0 10px 22px rgba(15, 118, 110, 0.12);
+    }
+    .flash-card.speaking {
+      border-color: #F59E0B;
+      border-style: solid;
+      background: #FFFDF7;
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+      transform: scale(1.02);
+    }
+    .card-meta {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 10px;
+      gap: 4px;
+    }
+    .fav-star {
+      background: none;
+      border: none;
+      font-size: 1.15rem;
+      cursor: pointer;
+      color: #CBD5E1;
+      line-height: 1;
+      padding: 2px;
+    }
+    .fav-star.active { color: #F59E0B; }
+
+    .visual-box {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 2px auto 12px;
+      overflow: hidden;
+    }
+    @media (max-width: 520px) {
+      .visual-box { width: 92px; height: 92px; border-radius: 22px; }
+    }
+    .card-svg { width: 100%; height: 100%; display: block; }
+    .emoji-art {
+      font-size: 3.6rem;
+      line-height: 1;
+      filter: drop-shadow(0 3px 4px rgba(15, 23, 42, 0.1));
+    }
+    @media (max-width: 520px) { .emoji-art { font-size: 3rem; } }
+
+    .word-en {
+      font-size: 1.38rem;
+      font-weight: 900;
+      color: var(--teal-dark);
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+    .word-ar {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .word-ipa {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .word-note {
+      margin-top: 6px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: #B45309;
+      background: var(--amber-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .listen-chip {
+      margin-top: 8px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+      padding: 14px;
+    }
+
+    /* PRINT A4 CUT-OUT CARDS */
+    @media print {
+      body { background: #fff; padding: 0; }
+      .hero, .cat-bar-wrap, .section-head, .stats-bar, .fav-star, .listen-chip, footer { display: none !important; }
+      .container { max-width: 100%; margin: 0; padding: 0; }
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+      .flash-card {
+        border: 1.8px dashed #64748B;
+        border-radius: 16px;
+        padding: 10px 8px;
+        box-shadow: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .visual-box { width: 92px; height: 92px; margin-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand-pill">📚 متجر رف وملف • بطاقات تعليمية ناطقة للأطفال</div>
+    <h1>بطاقات الصور التعليمية الشاملة</h1>
+    <p>اضغطي على أي بطاقة للاستماع المباشر بنطق واضح وهادئ مناسب للأطفال، أو اطبعي البطاقات بمقاس A4 وقصّيها على الخطوط المتقطعة للّعب والمراجعة!</p>
+    <div class="controls-row">
+      <button class="pill-btn active" id="acc-uk" onclick="setAccent('en-GB')">🇬🇧 بريطاني UK</button>
+      <button class="pill-btn" id="acc-us" onclick="setAccent('en-US')">🇺🇸 أمريكي US</button>
+      <button class="pill-btn" id="spd-slow" onclick="setSpeed(0.56, 'spd-slow')">🐢 بطيء جدًا</button>
+      <button class="pill-btn active" id="spd-kid" onclick="setSpeed(0.68, 'spd-kid')">🐣 هادئ للأطفال</button>
+      <button class="pill-btn" id="spd-norm" onclick="setSpeed(0.86, 'spd-norm')">⚡ عادي</button>
+      <button class="pill-btn play-btn" id="auto-btn" onclick="toggleAutoPlay()">▶️ تشغيل القسم تلقائيًا</button>
+    </div>
+  </header>
+
+  <nav class="cat-bar-wrap">
+    <div class="cat-bar" id="cat-bar"></div>
+  </nav>
+
+  <main class="container">
+    <section class="section-head">
+      <h2 id="section-title">🃏 جميع بطاقات الصور التعليمية</h2>
+      <p id="section-desc">اضغطي على أي بطاقة لسماع النطق الصحيح فورًا — يشمل الحروف والأرقام والألوان والأشكال والأفعال والأسماء الأساسية والصفات.</p>
+      <div class="tools-line">
+        <input type="text" id="search-box" class="search-in" placeholder="🔍 ابحثي عن كلمة بالإنجليزية أو العربية..." oninput="renderCards()" />
+        <button class="action-btn btn-soft" id="fav-filter-btn" onclick="toggleFavOnly()">⭐ المفضلة (<span id="fav-count">0</span>)</button>
+        <button class="action-btn btn-teal" onclick="window.print()">🖨️ طباعة البطاقات للقص (A4)</button>
+      </div>
+    </section>
+
+    <div class="stats-bar">
+      <span id="count-label">عدد البطاقات المعروضة: 0</span>
+      <span>💡 نصيحة: اختاري القسم الذي تريدين طباعته ثم اضغطي زر الطباعة A4</span>
+    </div>
+
+    <div class="cards-grid" id="cards-grid"></div>
+  </main>
+
+  <footer>
+    © 2026 متجر <b>رف وملف</b> — موسوعة بطاقات الصور التعليمية الناطقة للأطفال (النطق والرموز الصوتية موثّقة وفق قاموسي Cambridge وOxford)
+  </footer>
+
+  <script>
+    const DB = {"categories": [{"id": "all", "label": "📚 الكل", "color": "#0F766E"}, {"id": "alphabet", "label": "🔤 الحروف A–Z", "color": "#0D9488"}, {"id": "numbers", "label": "🔢 الأرقام 1–20", "color": "#0284C7"}, {"id": "colors", "label": "🎨 الألوان والأشكال", "color": "#DB2777"}, {"id": "verbs", "label": "🏃 الأفعال", "color": "#EA580C"}, {"id": "animals", "label": "🦁 الحيوانات", "color": "#D97706"}, {"id": "food", "label": "🍎 الطعام والفواكه", "color": "#16A34A"}, {"id": "body", "label": "🧍 أجزاء الجسم", "color": "#E11D48"}, {"id": "family", "label": "👨‍👩‍👧‍👦 العائلة والناس", "color": "#7C3AED"}, {"id": "home", "label": "🏠 البيت والمدرسة", "color": "#2563EB"}, {"id": "nature", "label": "🚗 الطبيعة والمواصلات", "color": "#0891B2"}, {"id": "adj", "label": "✨ الصفات والمتضادات", "color": "#9333EA"}], "cards": [{"id": 1, "cat": "alphabet", "tag": "Aa • صوت /æ/", "word": "Aa — apple", "ar": "تفاحة", "ipaUK": "/ˈæp.əl/", "ipaUS": "/ˈæp.əl/", "emoji": "", "bg": "#FEF2F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#DC2626\">Aa</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🍎</text></svg>", "speak": "Letter A. apple", "note": "الصوت الأساسي: /æ/"}, {"id": 2, "cat": "alphabet", "tag": "Bb • صوت /b/", "word": "Bb — ball", "ar": "كرة", "ipaUK": "/bɔːl/", "ipaUS": "/bɔːl/", "emoji": "", "bg": "#EFF6FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#2563EB\">Bb</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">⚽</text></svg>", "speak": "Letter B. ball", "note": "الصوت الأساسي: /b/"}, {"id": 3, "cat": "alphabet", "tag": "Cc • صوت /k/", "word": "Cc — cat", "ar": "قطة", "ipaUK": "/kæt/", "ipaUS": "/kæt/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#EA580C\">Cc</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐱</text></svg>", "speak": "Letter C. cat", "note": "الصوت الأساسي: /k/"}, {"id": 4, "cat": "alphabet", "tag": "Dd • صوت /d/", "word": "Dd — dog", "ar": "كلب", "ipaUK": "/dɒɡ/", "ipaUS": "/dɔːɡ/", "emoji": "", "bg": "#FEF3C7", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#B45309\">Dd</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐶</text></svg>", "speak": "Letter D. dog", "note": "الصوت الأساسي: /d/"}, {"id": 5, "cat": "alphabet", "tag": "Ee • صوت /e/", "word": "Ee — egg", "ar": "بيضة", "ipaUK": "/eɡ/", "ipaUS": "/eɡ/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#D97706\">Ee</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🥚</text></svg>", "speak": "Letter E. egg", "note": "الصوت الأساسي: /e/"}, {"id": 6, "cat": "alphabet", "tag": "Ff • صوت /f/", "word": "Ff — fish", "ar": "سمكة", "ipaUK": "/fɪʃ/", "ipaUS": "/fɪʃ/", "emoji": "", "bg": "#F0F9FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#0284C7\">Ff</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐟</text></svg>", "speak": "Letter F. fish", "note": "الصوت الأساسي: /f/"}, {"id": 7, "cat": "alphabet", "tag": "Gg • صوت /ɡ/", "word": "Gg — goat", "ar": "ماعز", "ipaUK": "/ɡəʊt/", "ipaUS": "/ɡoʊt/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#15803D\">Gg</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐐</text></svg>", "speak": "Letter G. goat", "note": "الصوت الأساسي: /ɡ/"}, {"id": 8, "cat": "alphabet", "tag": "Hh • صوت /h/", "word": "Hh — hat", "ar": "قبّعة", "ipaUK": "/hæt/", "ipaUS": "/hæt/", "emoji": "", "bg": "#FAF5FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#9333EA\">Hh</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">👒</text></svg>", "speak": "Letter H. hat", "note": "الصوت الأساسي: /h/"}, {"id": 9, "cat": "alphabet", "tag": "Ii • صوت /ɪ/", "word": "Ii — insect", "ar": "حشرة", "ipaUK": "/ˈɪn.sekt/", "ipaUS": "/ˈɪn.sekt/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#16A34A\">Ii</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐛</text></svg>", "speak": "Letter I. insect", "note": "الصوت الأساسي: /ɪ/"}, {"id": 10, "cat": "alphabet", "tag": "Jj • صوت /dʒ/", "word": "Jj — jacket", "ar": "سُترة", "ipaUK": "/ˈdʒæk.ɪt/", "ipaUS": "/ˈdʒæk.ɪt/", "emoji": "", "bg": "#EFF6FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#1D4ED8\">Jj</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🧥</text></svg>", "speak": "Letter J. jacket", "note": "الصوت الأساسي: /dʒ/"}, {"id": 11, "cat": "alphabet", "tag": "Kk • صوت /k/", "word": "Kk — kite", "ar": "طائرة ورقية", "ipaUK": "/kaɪt/", "ipaUS": "/kaɪt/", "emoji": "", "bg": "#FFF1F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF1F2\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#E11D48\">Kk</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🪁</text></svg>", "speak": "Letter K. kite", "note": "الصوت الأساسي: /k/"}, {"id": 12, "cat": "alphabet", "tag": "Ll • صوت /l/", "word": "Ll — lion", "ar": "أسد", "ipaUK": "/ˈlaɪ.ən/", "ipaUS": "/ˈlaɪ.ən/", "emoji": "", "bg": "#FEF3C7", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#D97706\">Ll</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🦁</text></svg>", "speak": "Letter L. lion", "note": "الصوت الأساسي: /l/"}, {"id": 13, "cat": "alphabet", "tag": "Mm • صوت /m/", "word": "Mm — monkey", "ar": "قرد", "ipaUK": "/ˈmʌŋ.ki/", "ipaUS": "/ˈmʌŋ.ki/", "emoji": "", "bg": "#FEF3C7", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#92400E\">Mm</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐵</text></svg>", "speak": "Letter M. monkey", "note": "الصوت الأساسي: /m/"}, {"id": 14, "cat": "alphabet", "tag": "Nn • صوت /n/", "word": "Nn — nose", "ar": "أنف", "ipaUK": "/nəʊz/", "ipaUS": "/noʊz/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#EA580C\">Nn</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">👃</text></svg>", "speak": "Letter N. nose", "note": "الصوت الأساسي: /n/"}, {"id": 15, "cat": "alphabet", "tag": "Oo • صوت /ɒ/", "word": "Oo — orange", "ar": "برتقالة", "ipaUK": "/ˈɒr.ɪndʒ/", "ipaUS": "/ˈɔːr.ɪndʒ/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#EA580C\">Oo</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🍊</text></svg>", "speak": "Letter O. orange", "note": "الصوت الأساسي: /ɒ/"}, {"id": 16, "cat": "alphabet", "tag": "Pp • صوت /p/", "word": "Pp — pen", "ar": "قلم حبر", "ipaUK": "/pen/", "ipaUS": "/pen/", "emoji": "", "bg": "#EFF6FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#2563EB\">Pp</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🖊️</text></svg>", "speak": "Letter P. pen", "note": "الصوت الأساسي: /p/"}, {"id": 17, "cat": "alphabet", "tag": "Qq • صوت /kw/", "word": "Qq — queen", "ar": "مَلِكة", "ipaUK": "/kwiːn/", "ipaUS": "/kwiːn/", "emoji": "", "bg": "#FAF5FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#9333EA\">Qq</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">👑</text></svg>", "speak": "Letter Q. queen", "note": "الصوت الأساسي: /kw/"}, {"id": 18, "cat": "alphabet", "tag": "Rr • صوت /r/", "word": "Rr — rabbit", "ar": "أرنب", "ipaUK": "/ˈræb.ɪt/", "ipaUS": "/ˈræb.ɪt/", "emoji": "", "bg": "#FDF2F8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FDF2F8\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#DB2777\">Rr</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐰</text></svg>", "speak": "Letter R. rabbit", "note": "الصوت الأساسي: /r/"}, {"id": 19, "cat": "alphabet", "tag": "Ss • صوت /s/", "word": "Ss — sun", "ar": "شمس", "ipaUK": "/sʌn/", "ipaUS": "/sʌn/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#D97706\">Ss</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">☀️</text></svg>", "speak": "Letter S. sun", "note": "الصوت الأساسي: /s/"}, {"id": 20, "cat": "alphabet", "tag": "Tt • صوت /t/", "word": "Tt — tiger", "ar": "نمر", "ipaUK": "/ˈtaɪ.ɡər/", "ipaUS": "/ˈtaɪ.ɡɚ/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#EA580C\">Tt</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🐯</text></svg>", "speak": "Letter T. tiger", "note": "الصوت الأساسي: /t/"}, {"id": 21, "cat": "alphabet", "tag": "Uu • صوت /ʌ/", "word": "Uu — umbrella", "ar": "مظلّة", "ipaUK": "/ʌmˈbrel.ə/", "ipaUS": "/ʌmˈbrel.ə/", "emoji": "", "bg": "#F0F9FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#0284C7\">Uu</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">☂️</text></svg>", "speak": "Letter U. umbrella", "note": "الصوت الأساسي: /ʌ/"}, {"id": 22, "cat": "alphabet", "tag": "Vv • صوت /v/", "word": "Vv — van", "ar": "شاحنة صغيرة", "ipaUK": "/væn/", "ipaUS": "/væn/", "emoji": "", "bg": "#ECFEFF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#ECFEFF\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#0891B2\">Vv</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🚐</text></svg>", "speak": "Letter V. van", "note": "الصوت الأساسي: /v/"}, {"id": 23, "cat": "alphabet", "tag": "Ww • صوت /w/", "word": "Ww — watch", "ar": "ساعة يد", "ipaUK": "/wɒtʃ/", "ipaUS": "/wɑːtʃ/", "emoji": "", "bg": "#FEF3C7", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#B45309\">Ww</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">⌚</text></svg>", "speak": "Letter W. watch", "note": "الصوت الأساسي: /w/"}, {"id": 24, "cat": "alphabet", "tag": "Xx • صوت /ks/", "word": "Xx — box", "ar": "صندوق (آخرها x)", "ipaUK": "/bɒks/", "ipaUS": "/bɑːks/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#B45309\">Xx</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">📦</text></svg>", "speak": "Letter X. box", "note": "الصوت الأساسي: /ks/"}, {"id": 25, "cat": "alphabet", "tag": "Yy • صوت /j/", "word": "Yy — yo-yo", "ar": "لعبة اليويو", "ipaUK": "/ˈjəʊ.jəʊ/", "ipaUS": "/ˈjoʊ.joʊ/", "emoji": "", "bg": "#FFF1F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF1F2\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#E11D48\">Yy</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🪀</text></svg>", "speak": "Letter Y. yo-yo", "note": "الصوت الأساسي: /j/"}, {"id": 26, "cat": "alphabet", "tag": "Zz • صوت /z/", "word": "Zz — zebra", "ar": "حمار وحشي", "ipaUK": "/ˈzeb.rə/", "ipaUS": "/ˈziː.brə/", "emoji": "", "bg": "#F1F5F9", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F1F5F9\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#334155\">Zz</text><text x=\"60\" y=\"102\" text-anchor=\"middle\" font-size=\"30\">🦓</text></svg>", "speak": "Letter Z. zebra", "note": "الصوت الأساسي: /z/"}, {"id": 27, "cat": "numbers", "tag": "الرقم 1", "word": "one", "ar": "واحد", "ipaUK": "/wʌn/", "ipaUS": "/wʌn/", "emoji": "", "bg": "#FEF2F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#EF4444\">1</text><circle cx=\"60.0\" cy=\"92\" r=\"4.5\" fill=\"#EF4444\"/></svg>", "speak": "one", "note": ""}, {"id": 28, "cat": "numbers", "tag": "الرقم 2", "word": "two", "ar": "اثنان", "ipaUK": "/tuː/", "ipaUS": "/tuː/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#F97316\">2</text><circle cx=\"53.0\" cy=\"92\" r=\"4.5\" fill=\"#F97316\"/><circle cx=\"67.0\" cy=\"92\" r=\"4.5\" fill=\"#F97316\"/></svg>", "speak": "two", "note": ""}, {"id": 29, "cat": "numbers", "tag": "الرقم 3", "word": "three", "ar": "ثلاثة", "ipaUK": "/θriː/", "ipaUS": "/θriː/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#D97706\">3</text><circle cx=\"46.0\" cy=\"92\" r=\"4.5\" fill=\"#D97706\"/><circle cx=\"60.0\" cy=\"92\" r=\"4.5\" fill=\"#D97706\"/><circle cx=\"74.0\" cy=\"92\" r=\"4.5\" fill=\"#D97706\"/></svg>", "speak": "three", "note": ""}, {"id": 30, "cat": "numbers", "tag": "الرقم 4", "word": "four", "ar": "أربعة", "ipaUK": "/fɔːr/", "ipaUS": "/fɔːr/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#16A34A\">4</text><circle cx=\"39.0\" cy=\"92\" r=\"4.5\" fill=\"#16A34A\"/><circle cx=\"53.0\" cy=\"92\" r=\"4.5\" fill=\"#16A34A\"/><circle cx=\"67.0\" cy=\"92\" r=\"4.5\" fill=\"#16A34A\"/><circle cx=\"81.0\" cy=\"92\" r=\"4.5\" fill=\"#16A34A\"/></svg>", "speak": "four", "note": ""}, {"id": 31, "cat": "numbers", "tag": "الرقم 5", "word": "five", "ar": "خمسة", "ipaUK": "/faɪv/", "ipaUS": "/faɪv/", "emoji": "", "bg": "#F0F9FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#0284C7\">5</text><circle cx=\"32.0\" cy=\"92\" r=\"4.5\" fill=\"#0284C7\"/><circle cx=\"46.0\" cy=\"92\" r=\"4.5\" fill=\"#0284C7\"/><circle cx=\"60.0\" cy=\"92\" r=\"4.5\" fill=\"#0284C7\"/><circle cx=\"74.0\" cy=\"92\" r=\"4.5\" fill=\"#0284C7\"/><circle cx=\"88.0\" cy=\"92\" r=\"4.5\" fill=\"#0284C7\"/></svg>", "speak": "five", "note": ""}, {"id": 32, "cat": "numbers", "tag": "الرقم 6", "word": "six", "ar": "ستة", "ipaUK": "/sɪks/", "ipaUS": "/sɪks/", "emoji": "", "bg": "#EEF2FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EEF2FF\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#4F46E5\">6</text><circle cx=\"32.0\" cy=\"86\" r=\"4.5\" fill=\"#4F46E5\"/><circle cx=\"46.0\" cy=\"86\" r=\"4.5\" fill=\"#4F46E5\"/><circle cx=\"60.0\" cy=\"86\" r=\"4.5\" fill=\"#4F46E5\"/><circle cx=\"74.0\" cy=\"86\" r=\"4.5\" fill=\"#4F46E5\"/><circle cx=\"88.0\" cy=\"86\" r=\"4.5\" fill=\"#4F46E5\"/><circle cx=\"60.0\" cy=\"100\" r=\"4.5\" fill=\"#4F46E5\"/></svg>", "speak": "six", "note": ""}, {"id": 33, "cat": "numbers", "tag": "الرقم 7", "word": "seven", "ar": "سبعة", "ipaUK": "/ˈsev.ən/", "ipaUS": "/ˈsev.ən/", "emoji": "", "bg": "#FAF5FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#9333EA\">7</text><circle cx=\"32.0\" cy=\"86\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"46.0\" cy=\"86\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"60.0\" cy=\"86\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"74.0\" cy=\"86\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"88.0\" cy=\"86\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"53.0\" cy=\"100\" r=\"4.5\" fill=\"#9333EA\"/><circle cx=\"67.0\" cy=\"100\" r=\"4.5\" fill=\"#9333EA\"/></svg>", "speak": "seven", "note": ""}, {"id": 34, "cat": "numbers", "tag": "الرقم 8", "word": "eight", "ar": "ثمانية", "ipaUK": "/eɪt/", "ipaUS": "/eɪt/", "emoji": "", "bg": "#FDF2F8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FDF2F8\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#DB2777\">8</text><circle cx=\"32.0\" cy=\"86\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"46.0\" cy=\"86\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"60.0\" cy=\"86\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"74.0\" cy=\"86\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"88.0\" cy=\"86\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"46.0\" cy=\"100\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"60.0\" cy=\"100\" r=\"4.5\" fill=\"#DB2777\"/><circle cx=\"74.0\" cy=\"100\" r=\"4.5\" fill=\"#DB2777\"/></svg>", "speak": "eight", "note": ""}, {"id": 35, "cat": "numbers", "tag": "الرقم 9", "word": "nine", "ar": "تسعة", "ipaUK": "/naɪn/", "ipaUS": "/naɪn/", "emoji": "", "bg": "#F0FDFA", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDFA\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#0D9488\">9</text><circle cx=\"32.0\" cy=\"86\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"46.0\" cy=\"86\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"60.0\" cy=\"86\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"74.0\" cy=\"86\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"88.0\" cy=\"86\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"39.0\" cy=\"100\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"53.0\" cy=\"100\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"67.0\" cy=\"100\" r=\"4.5\" fill=\"#0D9488\"/><circle cx=\"81.0\" cy=\"100\" r=\"4.5\" fill=\"#0D9488\"/></svg>", "speak": "nine", "note": ""}, {"id": 36, "cat": "numbers", "tag": "الرقم 10", "word": "ten", "ar": "عشرة", "ipaUK": "/ten/", "ipaUS": "/ten/", "emoji": "", "bg": "#FFF1F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF1F2\"/><text x=\"60\" y=\"67\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"54\" font-weight=\"900\" fill=\"#E11D48\">10</text><circle cx=\"32.0\" cy=\"86\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"46.0\" cy=\"86\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"60.0\" cy=\"86\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"74.0\" cy=\"86\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"88.0\" cy=\"86\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"32.0\" cy=\"100\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"46.0\" cy=\"100\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"60.0\" cy=\"100\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"74.0\" cy=\"100\" r=\"4.5\" fill=\"#E11D48\"/><circle cx=\"88.0\" cy=\"100\" r=\"4.5\" fill=\"#E11D48\"/></svg>", "speak": "ten", "note": ""}, {"id": 37, "cat": "numbers", "tag": "الرقم 11", "word": "eleven", "ar": "أحد عشر", "ipaUK": "/ɪˈlev.ən/", "ipaUS": "/ɪˈlev.ən/", "emoji": "", "bg": "#EFF6FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#2563EB\">11</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#2563EB\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#2563EB\"/></svg>", "speak": "eleven", "note": ""}, {"id": 38, "cat": "numbers", "tag": "الرقم 12", "word": "twelve", "ar": "اثنا عشر", "ipaUK": "/twelv/", "ipaUS": "/twelv/", "emoji": "", "bg": "#ECFDF5", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#ECFDF5\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#059669\">12</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#059669\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#059669\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#059669\"/></svg>", "speak": "twelve", "note": ""}, {"id": 39, "cat": "numbers", "tag": "الرقم 13", "word": "thirteen", "ar": "ثلاثة عشر", "ipaUK": "/ˌθɜːˈtiːn/", "ipaUS": "/ˌθɝːˈtiːn/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#D97706\">13</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#D97706\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#D97706\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#D97706\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#D97706\"/></svg>", "speak": "thirteen", "note": ""}, {"id": 40, "cat": "numbers", "tag": "الرقم 14", "word": "fourteen", "ar": "أربعة عشر", "ipaUK": "/ˌfɔːˈtiːn/", "ipaUS": "/ˌfɔːrˈtiːn/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#EA580C\">14</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#EA580C\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#EA580C\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#EA580C\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#EA580C\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#EA580C\"/></svg>", "speak": "fourteen", "note": ""}, {"id": 41, "cat": "numbers", "tag": "الرقم 15", "word": "fifteen", "ar": "خمسة عشر", "ipaUK": "/ˌfɪfˈtiːn/", "ipaUS": "/ˌfɪfˈtiːn/", "emoji": "", "bg": "#F5F3FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F5F3FF\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#7C3AED\">15</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#7C3AED\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#7C3AED\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#7C3AED\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#7C3AED\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#7C3AED\"/><circle cx=\"98.0\" cy=\"85.0\" r=\"3.2\" fill=\"#7C3AED\"/></svg>", "speak": "fifteen", "note": ""}, {"id": 42, "cat": "numbers", "tag": "الرقم 16", "word": "sixteen", "ar": "ستة عشر", "ipaUK": "/ˌsɪkˈstiːn/", "ipaUS": "/ˌsɪkˈstiːn/", "emoji": "", "bg": "#ECFEFF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#ECFEFF\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#0891B2\">16</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#0891B2\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#0891B2\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#0891B2\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#0891B2\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#0891B2\"/><circle cx=\"98.0\" cy=\"85.0\" r=\"3.2\" fill=\"#0891B2\"/><circle cx=\"64.0\" cy=\"94.5\" r=\"3.2\" fill=\"#0891B2\"/></svg>", "speak": "sixteen", "note": ""}, {"id": 43, "cat": "numbers", "tag": "الرقم 17", "word": "seventeen", "ar": "سبعة عشر", "ipaUK": "/ˌsev.ənˈtiːn/", "ipaUS": "/ˌsev.ənˈtiːn/", "emoji": "", "bg": "#FDF2F8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FDF2F8\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#DB2777\">17</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#DB2777\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"98.0\" cy=\"85.0\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"64.0\" cy=\"94.5\" r=\"3.2\" fill=\"#DB2777\"/><circle cx=\"72.5\" cy=\"94.5\" r=\"3.2\" fill=\"#DB2777\"/></svg>", "speak": "seventeen", "note": ""}, {"id": 44, "cat": "numbers", "tag": "الرقم 18", "word": "eighteen", "ar": "ثمانية عشر", "ipaUK": "/ˌeɪˈtiːn/", "ipaUS": "/ˌeɪˈtiːn/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#16A34A\">18</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#16A34A\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"98.0\" cy=\"85.0\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"64.0\" cy=\"94.5\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"72.5\" cy=\"94.5\" r=\"3.2\" fill=\"#16A34A\"/><circle cx=\"81.0\" cy=\"94.5\" r=\"3.2\" fill=\"#16A34A\"/></svg>", "speak": "eighteen", "note": ""}, {"id": 45, "cat": "numbers", "tag": "الرقم 19", "word": "nineteen", "ar": "تسعة عشر", "ipaUK": "/ˌnaɪnˈtiːn/", "ipaUS": "/ˌnaɪnˈtiːn/", "emoji": "", "bg": "#EEF2FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EEF2FF\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#4F46E5\">19</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#4F46E5\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><circle cx=\"64.0\" cy=\"85.0\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"72.5\" cy=\"85.0\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"81.0\" cy=\"85.0\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"89.5\" cy=\"85.0\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"98.0\" cy=\"85.0\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"64.0\" cy=\"94.5\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"72.5\" cy=\"94.5\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"81.0\" cy=\"94.5\" r=\"3.2\" fill=\"#4F46E5\"/><circle cx=\"89.5\" cy=\"94.5\" r=\"3.2\" fill=\"#4F46E5\"/></svg>", "speak": "nineteen", "note": ""}, {"id": 46, "cat": "numbers", "tag": "الرقم 20", "word": "twenty", "ar": "عشرون", "ipaUK": "/ˈtwen.ti/", "ipaUS": "/ˈtwen.t̬i/", "emoji": "", "bg": "#F0FDFA", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDFA\"/><text x=\"60\" y=\"66\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Nunito, Arial, sans-serif\" font-size=\"48\" font-weight=\"900\" fill=\"#0F766E\">20</text><rect x=\"22\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#0F766E\" opacity=\"0.85\"/><text x=\"39\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text><rect x=\"64\" y=\"84\" width=\"34\" height=\"10\" rx=\"5\" fill=\"#0F766E\" opacity=\"0.85\"/><text x=\"81\" y=\"92\" text-anchor=\"middle\" font-size=\"8.5\" font-weight=\"900\" fill=\"#fff\">10</text></svg>", "speak": "twenty", "note": ""}, {"id": 47, "cat": "colors", "tag": "لون", "word": "red", "ar": "أحمر", "ipaUK": "/red/", "ipaUS": "/red/", "emoji": "", "bg": "#FEF2F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#EF4444\" stroke=\"#991B1B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#991B1B\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#991B1B\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#991B1B\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "red", "note": ""}, {"id": 48, "cat": "colors", "tag": "لون", "word": "blue", "ar": "أزرق", "ipaUK": "/bluː/", "ipaUS": "/bluː/", "emoji": "", "bg": "#EFF6FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#EFF6FF\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#3B82F6\" stroke=\"#1E40AF\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#1E40AF\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#1E40AF\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#1E40AF\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "blue", "note": ""}, {"id": 49, "cat": "colors", "tag": "لون", "word": "yellow", "ar": "أصفر", "ipaUK": "/ˈjel.əʊ/", "ipaUS": "/ˈjel.oʊ/", "emoji": "", "bg": "#FEFCE8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEFCE8\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#FACC15\" stroke=\"#A16207\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#A16207\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#A16207\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#A16207\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "yellow", "note": ""}, {"id": 50, "cat": "colors", "tag": "لون", "word": "green", "ar": "أخضر", "ipaUK": "/ɡriːn/", "ipaUS": "/ɡriːn/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#15803D\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#15803D\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#15803D\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "green", "note": ""}, {"id": 51, "cat": "colors", "tag": "لون", "word": "orange", "ar": "برتقالي", "ipaUK": "/ˈɒr.ɪndʒ/", "ipaUS": "/ˈɔːr.ɪndʒ/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#F97316\" stroke=\"#9A3412\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#9A3412\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#9A3412\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#9A3412\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "orange", "note": ""}, {"id": 52, "cat": "colors", "tag": "لون", "word": "purple", "ar": "بنفسجي", "ipaUK": "/ˈpɜː.pəl/", "ipaUS": "/ˈpɝː.pəl/", "emoji": "", "bg": "#FAF5FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#A855F7\" stroke=\"#6B21A8\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#6B21A8\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#6B21A8\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#6B21A8\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "purple", "note": ""}, {"id": 53, "cat": "colors", "tag": "لون", "word": "pink", "ar": "وردي", "ipaUK": "/pɪŋk/", "ipaUS": "/pɪŋk/", "emoji": "", "bg": "#FDF2F8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FDF2F8\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#F472B6\" stroke=\"#BE185D\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#BE185D\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#BE185D\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#BE185D\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "pink", "note": ""}, {"id": 54, "cat": "colors", "tag": "لون", "word": "brown", "ar": "بنّي", "ipaUK": "/braʊn/", "ipaUS": "/braʊn/", "emoji": "", "bg": "#FEF3C7", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF3C7\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#A16207\" stroke=\"#713F12\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#713F12\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#713F12\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#713F12\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "brown", "note": ""}, {"id": 55, "cat": "colors", "tag": "لون", "word": "black", "ar": "أسود", "ipaUK": "/blæk/", "ipaUS": "/blæk/", "emoji": "", "bg": "#F1F5F9", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F1F5F9\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#1E293B\" stroke=\"#0F172A\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#0F172A\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#0F172A\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "black", "note": ""}, {"id": 56, "cat": "colors", "tag": "لون", "word": "white", "ar": "أبيض", "ipaUK": "/waɪt/", "ipaUS": "/waɪt/", "emoji": "", "bg": "#F1F5F9", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F1F5F9\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#FFFFFF\" stroke=\"#94A3B8\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#94A3B8\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#94A3B8\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#94A3B8\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "white", "note": ""}, {"id": 57, "cat": "colors", "tag": "لون", "word": "grey", "ar": "رمادي", "ipaUK": "/ɡreɪ/", "ipaUS": "/ɡreɪ/", "emoji": "", "bg": "#F8FAFC", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F8FAFC\"/><path d=\"M60 18 C60 18 28 54 28 76 C28 94 42 104 60 104 C78 104 92 94 92 76 C92 54 60 18 60 18 Z\" fill=\"#94A3B8\" stroke=\"#475569\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><ellipse cx=\"47\" cy=\"68\" rx=\"6\" ry=\"12\" transform=\"rotate(-18 47 68)\" fill=\"#FFFFFF\" opacity=\"0.38\"/><circle cx=\"51\" cy=\"76\" r=\"3\" fill=\"#475569\" opacity=\"0.65\"/><circle cx=\"69\" cy=\"76\" r=\"3\" fill=\"#475569\" opacity=\"0.65\"/><path d=\"M53 85 Q60 91 67 85\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.8\" stroke-linecap=\"round\" opacity=\"0.7\"/></svg>", "speak": "grey", "note": "تُكتب بالأمريكية أيضًا: gray"}, {"id": 58, "cat": "colors", "tag": "شكل هندسي", "word": "circle", "ar": "دائرة", "ipaUK": "/ˈsɜː.kəl/", "ipaUS": "/ˈsɝː.kəl/", "emoji": "", "bg": "#F0F9FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0F9FF\"/><circle cx=\"60\" cy=\"60\" r=\"36\" fill=\"#38BDF8\" stroke=\"#0369A1\" stroke-width=\"3.5\"/><circle cx=\"48\" cy=\"56\" r=\"3.5\" fill=\"#0C4A6E\"/><circle cx=\"72\" cy=\"56\" r=\"3.5\" fill=\"#0C4A6E\"/><path d=\"M51 67 Q60 75 69 67\" fill=\"none\" stroke=\"#0C4A6E\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "speak": "circle", "note": ""}, {"id": 59, "cat": "colors", "tag": "شكل هندسي", "word": "square", "ar": "مربّع", "ipaUK": "/skweər/", "ipaUS": "/skwer/", "emoji": "", "bg": "#F0FDF4", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#F0FDF4\"/><rect x=\"26\" y=\"26\" width=\"68\" height=\"68\" rx=\"10\" fill=\"#4ADE80\" stroke=\"#15803D\" stroke-width=\"3.5\"/><circle cx=\"48\" cy=\"56\" r=\"3.5\" fill=\"#14532D\"/><circle cx=\"72\" cy=\"56\" r=\"3.5\" fill=\"#14532D\"/><path d=\"M51 68 Q60 75 69 68\" fill=\"none\" stroke=\"#14532D\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "speak": "square", "note": ""}, {"id": 60, "cat": "colors", "tag": "شكل هندسي", "word": "triangle", "ar": "مثلّث", "ipaUK": "/ˈtraɪ.æŋ.ɡəl/", "ipaUS": "/ˈtraɪ.æŋ.ɡəl/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><polygon points=\"60,20 98,92 22,92\" fill=\"#FBBF24\" stroke=\"#B45309\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"51\" cy=\"66\" r=\"3.2\" fill=\"#78350F\"/><circle cx=\"69\" cy=\"66\" r=\"3.2\" fill=\"#78350F\"/><path d=\"M53 76 Q60 82 67 76\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "speak": "triangle", "note": ""}, {"id": 61, "cat": "colors", "tag": "شكل هندسي", "word": "rectangle", "ar": "مستطيل", "ipaUK": "/ˈrek.tæŋ.ɡəl/", "ipaUS": "/ˈrek.tæŋ.ɡəl/", "emoji": "", "bg": "#FAF5FF", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FAF5FF\"/><rect x=\"16\" y=\"34\" width=\"88\" height=\"52\" rx=\"9\" fill=\"#A78BFA\" stroke=\"#6D28D9\" stroke-width=\"3.5\"/><circle cx=\"46\" cy=\"57\" r=\"3.5\" fill=\"#4C1D95\"/><circle cx=\"74\" cy=\"57\" r=\"3.5\" fill=\"#4C1D95\"/><path d=\"M52 68 Q60 74 68 68\" fill=\"none\" stroke=\"#4C1D95\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "speak": "rectangle", "note": ""}, {"id": 62, "cat": "colors", "tag": "شكل هندسي", "word": "star", "ar": "نجمة", "ipaUK": "/stɑːr/", "ipaUS": "/stɑːr/", "emoji": "", "bg": "#FEFCE8", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEFCE8\"/><polygon points=\"60,16 72,44 102,47 79,67 86,97 60,81 34,97 41,67 18,47 48,44\" fill=\"#FACC15\" stroke=\"#CA8A04\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"52\" cy=\"56\" r=\"3\" fill=\"#713F12\"/><circle cx=\"68\" cy=\"56\" r=\"3\" fill=\"#713F12\"/><path d=\"M54 65 Q60 70 66 65\" fill=\"none\" stroke=\"#713F12\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>", "speak": "star", "note": ""}, {"id": 63, "cat": "colors", "tag": "شكل هندسي", "word": "heart", "ar": "قلب", "ipaUK": "/hɑːrt/", "ipaUS": "/hɑːrt/", "emoji": "", "bg": "#FFF1F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF1F2\"/><path d=\"M60 96 C60 96 20 71 20 45 C20 31 31 22 44 22 C52 22 57 26 60 32 C63 26 68 22 76 22 C89 22 100 31 100 45 C100 71 60 96 60 96 Z\" fill=\"#FB7185\" stroke=\"#BE123C\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"49\" cy=\"50\" r=\"3.2\" fill=\"#881337\"/><circle cx=\"71\" cy=\"50\" r=\"3.2\" fill=\"#881337\"/><path d=\"M53 60 Q60 66 67 60\" fill=\"none\" stroke=\"#881337\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "speak": "heart", "note": ""}, {"id": 64, "cat": "colors", "tag": "شكل هندسي", "word": "oval", "ar": "بيضاوي", "ipaUK": "/ˈəʊ.vəl/", "ipaUS": "/ˈoʊ.vəl/", "emoji": "", "bg": "#FFF7ED", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFF7ED\"/><ellipse cx=\"60\" cy=\"60\" rx=\"42\" ry=\"27\" fill=\"#FB923C\" stroke=\"#C2410C\" stroke-width=\"3.5\"/><circle cx=\"48\" cy=\"57\" r=\"3.5\" fill=\"#7C2D12\"/><circle cx=\"72\" cy=\"57\" r=\"3.5\" fill=\"#7C2D12\"/><path d=\"M52 67 Q60 73 68 67\" fill=\"none\" stroke=\"#7C2D12\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "speak": "oval", "note": ""}, {"id": 65, "cat": "verbs", "tag": "فعل (Verb)", "word": "eat", "ar": "يأكل", "ipaUK": "/iːt/", "ipaUS": "/iːt/", "emoji": "🍽️", "bg": "#FFF7ED", "svg": "", "speak": "eat", "note": ""}, {"id": 66, "cat": "verbs", "tag": "فعل (Verb)", "word": "drink", "ar": "يشرب", "ipaUK": "/drɪŋk/", "ipaUS": "/drɪŋk/", "emoji": "🥤", "bg": "#F0F9FF", "svg": "", "speak": "drink", "note": ""}, {"id": 67, "cat": "verbs", "tag": "فعل (Verb)", "word": "sleep", "ar": "ينام", "ipaUK": "/sliːp/", "ipaUS": "/sliːp/", "emoji": "😴", "bg": "#EEF2FF", "svg": "", "speak": "sleep", "note": ""}, {"id": 68, "cat": "verbs", "tag": "فعل (Verb)", "word": "wake up", "ar": "يستيقظ", "ipaUK": "/weɪk ʌp/", "ipaUS": "/weɪk ʌp/", "emoji": "🌅", "bg": "#FFFBEB", "svg": "", "speak": "wake up", "note": ""}, {"id": 69, "cat": "verbs", "tag": "فعل (Verb)", "word": "walk", "ar": "يمشي", "ipaUK": "/wɔːk/", "ipaUS": "/wɔːk/", "emoji": "🚶", "bg": "#F0FDF4", "svg": "", "speak": "walk", "note": "حرف L صامت"}, {"id": 70, "cat": "verbs", "tag": "فعل (Verb)", "word": "run", "ar": "يركض", "ipaUK": "/rʌn/", "ipaUS": "/rʌn/", "emoji": "🏃", "bg": "#FEF2F2", "svg": "", "speak": "run", "note": ""}, {"id": 71, "cat": "verbs", "tag": "فعل (Verb)", "word": "jump", "ar": "يقفز", "ipaUK": "/dʒʌmp/", "ipaUS": "/dʒʌmp/", "emoji": "🤸", "bg": "#FFF7ED", "svg": "", "speak": "jump", "note": ""}, {"id": 72, "cat": "verbs", "tag": "فعل (Verb)", "word": "sit", "ar": "يجلس", "ipaUK": "/sɪt/", "ipaUS": "/sɪt/", "emoji": "🪑", "bg": "#F0F9FF", "svg": "", "speak": "sit", "note": ""}, {"id": 73, "cat": "verbs", "tag": "فعل (Verb)", "word": "stand", "ar": "يقف", "ipaUK": "/stænd/", "ipaUS": "/stænd/", "emoji": "🧍", "bg": "#F0FDFA", "svg": "", "speak": "stand", "note": ""}, {"id": 74, "cat": "verbs", "tag": "فعل (Verb)", "word": "play", "ar": "يلعب", "ipaUK": "/pleɪ/", "ipaUS": "/pleɪ/", "emoji": "🎮", "bg": "#FAF5FF", "svg": "", "speak": "play", "note": ""}, {"id": 75, "cat": "verbs", "tag": "فعل (Verb)", "word": "read", "ar": "يقرأ", "ipaUK": "/riːd/", "ipaUS": "/riːd/", "emoji": "📖", "bg": "#ECFDF5", "svg": "", "speak": "read", "note": ""}, {"id": 76, "cat": "verbs", "tag": "فعل (Verb)", "word": "write", "ar": "يكتب", "ipaUK": "/raɪt/", "ipaUS": "/raɪt/", "emoji": "✍️", "bg": "#EFF6FF", "svg": "", "speak": "write", "note": "حرف W صامت"}, {"id": 77, "cat": "verbs", "tag": "فعل (Verb)", "word": "draw", "ar": "يرسم", "ipaUK": "/drɔː/", "ipaUS": "/drɔː/", "emoji": "🎨", "bg": "#FDF2F8", "svg": "", "speak": "draw", "note": ""}, {"id": 78, "cat": "verbs", "tag": "فعل (Verb)", "word": "color", "ar": "يلوّن", "ipaUK": "/ˈkʌl.ər/", "ipaUS": "/ˈkʌl.ɚ/", "emoji": "🖍️", "bg": "#FEFCE8", "svg": "", "speak": "color", "note": "تُكتب بالبريطانية: colour"}, {"id": 79, "cat": "verbs", "tag": "فعل (Verb)", "word": "listen", "ar": "يستمع", "ipaUK": "/ˈlɪs.ən/", "ipaUS": "/ˈlɪs.ən/", "emoji": "👂", "bg": "#F0FDFA", "svg": "", "speak": "listen", "note": "حرف T صامت"}, {"id": 80, "cat": "verbs", "tag": "فعل (Verb)", "word": "speak", "ar": "يتحدّث", "ipaUK": "/spiːk/", "ipaUS": "/spiːk/", "emoji": "🗣️", "bg": "#EFF6FF", "svg": "", "speak": "speak", "note": ""}, {"id": 81, "cat": "verbs", "tag": "فعل (Verb)", "word": "look", "ar": "ينظر", "ipaUK": "/lʊk/", "ipaUS": "/lʊk/", "emoji": "👀", "bg": "#FFFBEB", "svg": "", "speak": "look", "note": ""}, {"id": 82, "cat": "verbs", "tag": "فعل (Verb)", "word": "see", "ar": "يرى", "ipaUK": "/siː/", "ipaUS": "/siː/", "emoji": "👁️", "bg": "#F0F9FF", "svg": "", "speak": "see", "note": ""}, {"id": 83, "cat": "verbs", "tag": "فعل (Verb)", "word": "smile", "ar": "يبتسم", "ipaUK": "/smaɪl/", "ipaUS": "/smaɪl/", "emoji": "😊", "bg": "#FEFCE8", "svg": "", "speak": "smile", "note": ""}, {"id": 84, "cat": "verbs", "tag": "فعل (Verb)", "word": "laugh", "ar": "يضحك", "ipaUK": "/lɑːf/", "ipaUS": "/læf/", "emoji": "😄", "bg": "#FFF7ED", "svg": "", "speak": "laugh", "note": "gh تُنطق /f/"}, {"id": 85, "cat": "verbs", "tag": "فعل (Verb)", "word": "cry", "ar": "يبكي", "ipaUK": "/kraɪ/", "ipaUS": "/kraɪ/", "emoji": "😢", "bg": "#EFF6FF", "svg": "", "speak": "cry", "note": ""}, {"id": 86, "cat": "verbs", "tag": "فعل (Verb)", "word": "sing", "ar": "يغنّي / يُنشد", "ipaUK": "/sɪŋ/", "ipaUS": "/sɪŋ/", "emoji": "🎤", "bg": "#FDF2F8", "svg": "", "speak": "sing", "note": ""}, {"id": 87, "cat": "verbs", "tag": "فعل (Verb)", "word": "clap", "ar": "يصفّق", "ipaUK": "/klæp/", "ipaUS": "/klæp/", "emoji": "👏", "bg": "#FFFBEB", "svg": "", "speak": "clap", "note": ""}, {"id": 88, "cat": "verbs", "tag": "فعل (Verb)", "word": "wave", "ar": "يلوّح بيده", "ipaUK": "/weɪv/", "ipaUS": "/weɪv/", "emoji": "👋", "bg": "#F0FDFA", "svg": "", "speak": "wave", "note": ""}, {"id": 89, "cat": "verbs", "tag": "فعل (Verb)", "word": "swim", "ar": "يسبح", "ipaUK": "/swɪm/", "ipaUS": "/swɪm/", "emoji": "🏊", "bg": "#ECFEFF", "svg": "", "speak": "swim", "note": ""}, {"id": 90, "cat": "verbs", "tag": "فعل (Verb)", "word": "fly", "ar": "يطير", "ipaUK": "/flaɪ/", "ipaUS": "/flaɪ/", "emoji": "🕊️", "bg": "#F0F9FF", "svg": "", "speak": "fly", "note": ""}, {"id": 91, "cat": "verbs", "tag": "فعل (Verb)", "word": "open", "ar": "يفتح", "ipaUK": "/ˈəʊ.pən/", "ipaUS": "/ˈoʊ.pən/", "emoji": "📂", "bg": "#F0FDF4", "svg": "", "speak": "open", "note": ""}, {"id": 92, "cat": "verbs", "tag": "فعل (Verb)", "word": "close", "ar": "يغلق", "ipaUK": "/kləʊz/", "ipaUS": "/kloʊz/", "emoji": "🔒", "bg": "#FEF2F2", "svg": "", "speak": "close", "note": "تُنطق بالـ /z/ عند الفعل"}, {"id": 93, "cat": "verbs", "tag": "فعل (Verb)", "word": "wash", "ar": "يغسل", "ipaUK": "/wɒʃ/", "ipaUS": "/wɑːʃ/", "emoji": "🧼", "bg": "#ECFEFF", "svg": "", "speak": "wash", "note": ""}, {"id": 94, "cat": "verbs", "tag": "فعل (Verb)", "word": "brush", "ar": "يفرّش / ينظّف بالفرشاة", "ipaUK": "/brʌʃ/", "ipaUS": "/brʌʃ/", "emoji": "🪥", "bg": "#EFF6FF", "svg": "", "speak": "brush", "note": ""}, {"id": 95, "cat": "verbs", "tag": "فعل (Verb)", "word": "cook", "ar": "يطبخ", "ipaUK": "/kʊk/", "ipaUS": "/kʊk/", "emoji": "👩‍🍳", "bg": "#FFF7ED", "svg": "", "speak": "cook", "note": ""}, {"id": 96, "cat": "verbs", "tag": "فعل (Verb)", "word": "clean", "ar": "ينظّف", "ipaUK": "/kliːn/", "ipaUS": "/kliːn/", "emoji": "🧹", "bg": "#F0FDF4", "svg": "", "speak": "clean", "note": ""}, {"id": 97, "cat": "verbs", "tag": "فعل (Verb)", "word": "give", "ar": "يُعطي", "ipaUK": "/ɡɪv/", "ipaUS": "/ɡɪv/", "emoji": "🎁", "bg": "#FDF2F8", "svg": "", "speak": "give", "note": ""}, {"id": 98, "cat": "verbs", "tag": "فعل (Verb)", "word": "take", "ar": "يأخذ", "ipaUK": "/teɪk/", "ipaUS": "/teɪk/", "emoji": "🤲", "bg": "#FFFBEB", "svg": "", "speak": "take", "note": ""}, {"id": 99, "cat": "verbs", "tag": "فعل (Verb)", "word": "help", "ar": "يساعد", "ipaUK": "/help/", "ipaUS": "/help/", "emoji": "🤝", "bg": "#F0FDFA", "svg": "", "speak": "help", "note": ""}, {"id": 100, "cat": "verbs", "tag": "فعل (Verb)", "word": "share", "ar": "يُشارك", "ipaUK": "/ʃeər/", "ipaUS": "/ʃer/", "emoji": "🫂", "bg": "#FAF5FF", "svg": "", "speak": "share", "note": ""}, {"id": 101, "cat": "verbs", "tag": "فعل (Verb)", "word": "push", "ar": "يدفع", "ipaUK": "/pʊʃ/", "ipaUS": "/pʊʃ/", "emoji": "➡️", "bg": "#FFF7ED", "svg": "", "speak": "push", "note": ""}, {"id": 102, "cat": "verbs", "tag": "فعل (Verb)", "word": "pull", "ar": "يسحب", "ipaUK": "/pʊl/", "ipaUS": "/pʊl/", "emoji": "⬅️", "bg": "#EFF6FF", "svg": "", "speak": "pull", "note": ""}, {"id": 103, "cat": "verbs", "tag": "فعل (Verb)", "word": "throw", "ar": "يرمي", "ipaUK": "/θrəʊ/", "ipaUS": "/θroʊ/", "emoji": "🤾", "bg": "#FEF2F2", "svg": "", "speak": "throw", "note": "th تُنطق «ث»"}, {"id": 104, "cat": "verbs", "tag": "فعل (Verb)", "word": "catch", "ar": "يمسك / يلتقط", "ipaUK": "/kætʃ/", "ipaUS": "/kætʃ/", "emoji": "🧤", "bg": "#F0FDF4", "svg": "", "speak": "catch", "note": "حرف T صامت"}, {"id": 105, "cat": "verbs", "tag": "فعل (Verb)", "word": "cut", "ar": "يقصّ / يقطع", "ipaUK": "/kʌt/", "ipaUS": "/kʌt/", "emoji": "✂️", "bg": "#FFF1F2", "svg": "", "speak": "cut", "note": ""}, {"id": 106, "cat": "verbs", "tag": "فعل (Verb)", "word": "climb", "ar": "يتسلّق", "ipaUK": "/klaɪm/", "ipaUS": "/klaɪm/", "emoji": "🧗", "bg": "#FFFBEB", "svg": "", "speak": "climb", "note": "حرف B صامت"}, {"id": 107, "cat": "verbs", "tag": "فعل (Verb)", "word": "ride", "ar": "يركب", "ipaUK": "/raɪd/", "ipaUS": "/raɪd/", "emoji": "🚲", "bg": "#F0F9FF", "svg": "", "speak": "ride", "note": ""}, {"id": 108, "cat": "verbs", "tag": "فعل (Verb)", "word": "kick", "ar": "يركل", "ipaUK": "/kɪk/", "ipaUS": "/kɪk/", "emoji": "🦵", "bg": "#F0FDF4", "svg": "", "speak": "kick", "note": ""}, {"id": 109, "cat": "verbs", "tag": "فعل (Verb)", "word": "think", "ar": "يفكّر", "ipaUK": "/θɪŋk/", "ipaUS": "/θɪŋk/", "emoji": "🤔", "bg": "#FAF5FF", "svg": "", "speak": "think", "note": "th تُنطق «ث»"}, {"id": 110, "cat": "animals", "tag": "حيوان", "word": "cat", "ar": "قطة", "ipaUK": "/kæt/", "ipaUS": "/kæt/", "emoji": "🐱", "bg": "#FFF7ED", "svg": "", "speak": "cat", "note": ""}, {"id": 111, "cat": "animals", "tag": "حيوان", "word": "dog", "ar": "كلب", "ipaUK": "/dɒɡ/", "ipaUS": "/dɔːɡ/", "emoji": "🐶", "bg": "#FEF3C7", "svg": "", "speak": "dog", "note": ""}, {"id": 112, "cat": "animals", "tag": "حيوان", "word": "bird", "ar": "طائر / عصفور", "ipaUK": "/bɜːd/", "ipaUS": "/bɝːd/", "emoji": "🐦", "bg": "#F0F9FF", "svg": "", "speak": "bird", "note": ""}, {"id": 113, "cat": "animals", "tag": "حيوان", "word": "fish", "ar": "سمكة", "ipaUK": "/fɪʃ/", "ipaUS": "/fɪʃ/", "emoji": "🐟", "bg": "#ECFEFF", "svg": "", "speak": "fish", "note": ""}, {"id": 114, "cat": "animals", "tag": "حيوان", "word": "rabbit", "ar": "أرنب", "ipaUK": "/ˈræb.ɪt/", "ipaUS": "/ˈræb.ɪt/", "emoji": "🐰", "bg": "#FDF2F8", "svg": "", "speak": "rabbit", "note": ""}, {"id": 115, "cat": "animals", "tag": "حيوان", "word": "lion", "ar": "أسد", "ipaUK": "/ˈlaɪ.ən/", "ipaUS": "/ˈlaɪ.ən/", "emoji": "🦁", "bg": "#FEF3C7", "svg": "", "speak": "lion", "note": ""}, {"id": 116, "cat": "animals", "tag": "حيوان", "word": "tiger", "ar": "نمر", "ipaUK": "/ˈtaɪ.ɡər/", "ipaUS": "/ˈtaɪ.ɡɚ/", "emoji": "🐯", "bg": "#FFF7ED", "svg": "", "speak": "tiger", "note": ""}, {"id": 117, "cat": "animals", "tag": "حيوان", "word": "elephant", "ar": "فيل", "ipaUK": "/ˈel.ɪ.fənt/", "ipaUS": "/ˈel.ə.fənt/", "emoji": "🐘", "bg": "#F1F5F9", "svg": "", "speak": "elephant", "note": ""}, {"id": 118, "cat": "animals", "tag": "حيوان", "word": "giraffe", "ar": "زرافة", "ipaUK": "/dʒɪˈrɑːf/", "ipaUS": "/dʒəˈræf/", "emoji": "🦒", "bg": "#FEFCE8", "svg": "", "speak": "giraffe", "note": ""}, {"id": 119, "cat": "animals", "tag": "حيوان", "word": "monkey", "ar": "قرد", "ipaUK": "/ˈmʌŋ.ki/", "ipaUS": "/ˈmʌŋ.ki/", "emoji": "🐵", "bg": "#FEF3C7", "svg": "", "speak": "monkey", "note": ""}, {"id": 120, "cat": "animals", "tag": "حيوان", "word": "bear", "ar": "دبّ", "ipaUK": "/beər/", "ipaUS": "/ber/", "emoji": "🐻", "bg": "#FFF7ED", "svg": "", "speak": "bear", "note": ""}, {"id": 121, "cat": "animals", "tag": "حيوان", "word": "zebra", "ar": "حمار وحشي", "ipaUK": "/ˈzeb.rə/", "ipaUS": "/ˈziː.brə/", "emoji": "🦓", "bg": "#F1F5F9", "svg": "", "speak": "zebra", "note": ""}, {"id": 122, "cat": "animals", "tag": "حيوان", "word": "cow", "ar": "بقرة", "ipaUK": "/kaʊ/", "ipaUS": "/kaʊ/", "emoji": "🐮", "bg": "#F0FDF4", "svg": "", "speak": "cow", "note": ""}, {"id": 123, "cat": "animals", "tag": "حيوان", "word": "sheep", "ar": "خروف", "ipaUK": "/ʃiːp/", "ipaUS": "/ʃiːp/", "emoji": "🐑", "bg": "#F8FAFC", "svg": "", "speak": "sheep", "note": ""}, {"id": 124, "cat": "animals", "tag": "حيوان", "word": "goat", "ar": "ماعز", "ipaUK": "/ɡəʊt/", "ipaUS": "/ɡoʊt/", "emoji": "🐐", "bg": "#F0FDF4", "svg": "", "speak": "goat", "note": ""}, {"id": 125, "cat": "animals", "tag": "حيوان", "word": "horse", "ar": "حصان", "ipaUK": "/hɔːs/", "ipaUS": "/hɔːrs/", "emoji": "🐴", "bg": "#FEF3C7", "svg": "", "speak": "horse", "note": ""}, {"id": 126, "cat": "animals", "tag": "حيوان", "word": "duck", "ar": "بطة", "ipaUK": "/dʌk/", "ipaUS": "/dʌk/", "emoji": "🦆", "bg": "#FFFBEB", "svg": "", "speak": "duck", "note": ""}, {"id": 127, "cat": "animals", "tag": "حيوان", "word": "chicken", "ar": "دجاجة", "ipaUK": "/ˈtʃɪk.ɪn/", "ipaUS": "/ˈtʃɪk.ɪn/", "emoji": "🐔", "bg": "#FEF2F2", "svg": "", "speak": "chicken", "note": ""}, {"id": 128, "cat": "animals", "tag": "حيوان", "word": "frog", "ar": "ضفدع", "ipaUK": "/frɒɡ/", "ipaUS": "/frɑːɡ/", "emoji": "🐸", "bg": "#F0FDF4", "svg": "", "speak": "frog", "note": ""}, {"id": 129, "cat": "animals", "tag": "حيوان", "word": "turtle", "ar": "سلحفاة", "ipaUK": "/ˈtɜː.təl/", "ipaUS": "/ˈtɝː.t̬əl/", "emoji": "🐢", "bg": "#ECFDF5", "svg": "", "speak": "turtle", "note": ""}, {"id": 130, "cat": "animals", "tag": "حيوان", "word": "butterfly", "ar": "فراشة", "ipaUK": "/ˈbʌt.ə.flaɪ/", "ipaUS": "/ˈbʌt̬.ɚ.flaɪ/", "emoji": "🦋", "bg": "#F0F9FF", "svg": "", "speak": "butterfly", "note": ""}, {"id": 131, "cat": "animals", "tag": "حيوان", "word": "bee", "ar": "نحلة", "ipaUK": "/biː/", "ipaUS": "/biː/", "emoji": "🐝", "bg": "#FEFCE8", "svg": "", "speak": "bee", "note": ""}, {"id": 132, "cat": "food", "tag": "طعام", "word": "apple", "ar": "تفاحة", "ipaUK": "/ˈæp.əl/", "ipaUS": "/ˈæp.əl/", "emoji": "", "bg": "#FEF2F2", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FEF2F2\"/><path d=\"M60 36 C42 28 24 44 26 67 C28 89 44 100 56 97 C59 96 61 96 64 97 C76 100 92 89 94 67 C96 44 78 28 60 36 Z\" fill=\"#EF4444\" stroke=\"#B91C1C\" stroke-width=\"3\"/><path d=\"M58 36 Q57 22 65 17\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M62 27 Q80 17 85 31 Q72 38 62 27 Z\" fill=\"#22C55E\" stroke=\"#15803D\" stroke-width=\"2.5\"/><ellipse cx=\"42\" cy=\"54\" rx=\"6\" ry=\"11\" transform=\"rotate(-18 42 54)\" fill=\"#FFFFFF\" opacity=\"0.35\"/></svg>", "speak": "apple", "note": ""}, {"id": 133, "cat": "food", "tag": "طعام", "word": "banana", "ar": "موزة", "ipaUK": "/bəˈnɑː.nə/", "ipaUS": "/bəˈnæn.ə/", "emoji": "🍌", "bg": "#FEFCE8", "svg": "", "speak": "banana", "note": ""}, {"id": 134, "cat": "food", "tag": "طعام", "word": "orange", "ar": "برتقالة", "ipaUK": "/ˈɒr.ɪndʒ/", "ipaUS": "/ˈɔːr.ɪndʒ/", "emoji": "🍊", "bg": "#FFF7ED", "svg": "", "speak": "orange", "note": ""}, {"id": 135, "cat": "food", "tag": "طعام", "word": "grapes", "ar": "عنب", "ipaUK": "/ɡreɪps/", "ipaUS": "/ɡreɪps/", "emoji": "🍇", "bg": "#FAF5FF", "svg": "", "speak": "grapes", "note": ""}, {"id": 136, "cat": "food", "tag": "طعام", "word": "strawberry", "ar": "فراولة", "ipaUK": "/ˈstrɔː.bər.i/", "ipaUS": "/ˈstrɑː.ber.i/", "emoji": "🍓", "bg": "#FFF1F2", "svg": "", "speak": "strawberry", "note": ""}, {"id": 137, "cat": "food", "tag": "طعام", "word": "watermelon", "ar": "بطيخ", "ipaUK": "/ˈwɔː.tə.mel.ən/", "ipaUS": "/ˈwɑː.t̬ɚ.mel.ən/", "emoji": "🍉", "bg": "#F0FDF4", "svg": "", "speak": "watermelon", "note": ""}, {"id": 138, "cat": "food", "tag": "طعام", "word": "mango", "ar": "مانجو", "ipaUK": "/ˈmæŋ.ɡəʊ/", "ipaUS": "/ˈmæŋ.ɡoʊ/", "emoji": "🥭", "bg": "#FFFBEB", "svg": "", "speak": "mango", "note": ""}, {"id": 139, "cat": "food", "tag": "طعام", "word": "dates", "ar": "تمر", "ipaUK": "/deɪts/", "ipaUS": "/deɪts/", "emoji": "🌴", "bg": "#FEF3C7", "svg": "", "speak": "dates", "note": ""}, {"id": 140, "cat": "food", "tag": "طعام", "word": "carrot", "ar": "جزرة", "ipaUK": "/ˈkær.ət/", "ipaUS": "/ˈker.ət/", "emoji": "🥕", "bg": "#FFF7ED", "svg": "", "speak": "carrot", "note": ""}, {"id": 141, "cat": "food", "tag": "طعام", "word": "tomato", "ar": "طماطم", "ipaUK": "/təˈmɑː.təʊ/", "ipaUS": "/təˈmeɪ.toʊ/", "emoji": "🍅", "bg": "#FEF2F2", "svg": "", "speak": "tomato", "note": ""}, {"id": 142, "cat": "food", "tag": "طعام", "word": "cucumber", "ar": "خيار", "ipaUK": "/ˈkjuː.kʌm.bər/", "ipaUS": "/ˈkjuː.kʌm.bɚ/", "emoji": "🥒", "bg": "#F0FDF4", "svg": "", "speak": "cucumber", "note": ""}, {"id": 143, "cat": "food", "tag": "طعام", "word": "potato", "ar": "بطاطس", "ipaUK": "/pəˈteɪ.təʊ/", "ipaUS": "/pəˈteɪ.toʊ/", "emoji": "🥔", "bg": "#FEF3C7", "svg": "", "speak": "potato", "note": ""}, {"id": 144, "cat": "food", "tag": "طعام", "word": "bread", "ar": "خبز", "ipaUK": "/bred/", "ipaUS": "/bred/", "emoji": "🍞", "bg": "#FFFBEB", "svg": "", "speak": "bread", "note": ""}, {"id": 145, "cat": "food", "tag": "طعام", "word": "milk", "ar": "حليب", "ipaUK": "/mɪlk/", "ipaUS": "/mɪlk/", "emoji": "🥛", "bg": "#F0F9FF", "svg": "", "speak": "milk", "note": ""}, {"id": 146, "cat": "food", "tag": "طعام", "word": "water", "ar": "ماء", "ipaUK": "/ˈwɔː.tər/", "ipaUS": "/ˈwɑː.t̬ɚ/", "emoji": "💧", "bg": "#ECFEFF", "svg": "", "speak": "water", "note": ""}, {"id": 147, "cat": "food", "tag": "طعام", "word": "egg", "ar": "بيضة", "ipaUK": "/eɡ/", "ipaUS": "/eɡ/", "emoji": "🥚", "bg": "#FFFBEB", "svg": "", "speak": "egg", "note": ""}, {"id": 148, "cat": "food", "tag": "طعام", "word": "cheese", "ar": "جبن", "ipaUK": "/tʃiːz/", "ipaUS": "/tʃiːz/", "emoji": "🧀", "bg": "#FEFCE8", "svg": "", "speak": "cheese", "note": ""}, {"id": 149, "cat": "food", "tag": "طعام", "word": "rice", "ar": "أرز", "ipaUK": "/raɪs/", "ipaUS": "/raɪs/", "emoji": "🍚", "bg": "#F8FAFC", "svg": "", "speak": "rice", "note": ""}, {"id": 150, "cat": "food", "tag": "طعام", "word": "honey", "ar": "عسل", "ipaUK": "/ˈhʌn.i/", "ipaUS": "/ˈhʌn.i/", "emoji": "🍯", "bg": "#FFFBEB", "svg": "", "speak": "honey", "note": ""}, {"id": 151, "cat": "food", "tag": "طعام", "word": "juice", "ar": "عصير", "ipaUK": "/dʒuːs/", "ipaUS": "/dʒuːs/", "emoji": "🧃", "bg": "#FFF7ED", "svg": "", "speak": "juice", "note": ""}, {"id": 152, "cat": "food", "tag": "طعام", "word": "soup", "ar": "حساء / شوربة", "ipaUK": "/suːp/", "ipaUS": "/suːp/", "emoji": "🍲", "bg": "#FEF2F2", "svg": "", "speak": "soup", "note": ""}, {"id": 153, "cat": "food", "tag": "طعام", "word": "cake", "ar": "كعكة", "ipaUK": "/keɪk/", "ipaUS": "/keɪk/", "emoji": "🎂", "bg": "#FDF2F8", "svg": "", "speak": "cake", "note": ""}, {"id": 154, "cat": "body", "tag": "عضو جسم", "word": "head", "ar": "رأس", "ipaUK": "/hed/", "ipaUS": "/hed/", "emoji": "🙆", "bg": "#FFF7ED", "svg": "", "speak": "head", "note": ""}, {"id": 155, "cat": "body", "tag": "عضو جسم", "word": "hair", "ar": "شعر", "ipaUK": "/heər/", "ipaUS": "/her/", "emoji": "💇", "bg": "#FEF3C7", "svg": "", "speak": "hair", "note": ""}, {"id": 156, "cat": "body", "tag": "عضو جسم", "word": "face", "ar": "وجه", "ipaUK": "/feɪs/", "ipaUS": "/feɪs/", "emoji": "😊", "bg": "#FFFBEB", "svg": "", "speak": "face", "note": ""}, {"id": 157, "cat": "body", "tag": "عضو جسم", "word": "eye", "ar": "عين", "ipaUK": "/aɪ/", "ipaUS": "/aɪ/", "emoji": "👁️", "bg": "#F0F9FF", "svg": "", "speak": "eye", "note": ""}, {"id": 158, "cat": "body", "tag": "عضو جسم", "word": "ear", "ar": "أذن", "ipaUK": "/ɪər/", "ipaUS": "/ɪr/", "emoji": "👂", "bg": "#FFF7ED", "svg": "", "speak": "ear", "note": ""}, {"id": 159, "cat": "body", "tag": "عضو جسم", "word": "nose", "ar": "أنف", "ipaUK": "/nəʊz/", "ipaUS": "/noʊz/", "emoji": "👃", "bg": "#FEF2F2", "svg": "", "speak": "nose", "note": ""}, {"id": 160, "cat": "body", "tag": "عضو جسم", "word": "mouth", "ar": "فم", "ipaUK": "/maʊθ/", "ipaUS": "/maʊθ/", "emoji": "👄", "bg": "#FDF2F8", "svg": "", "speak": "mouth", "note": "th تُنطق «ث»"}, {"id": 161, "cat": "body", "tag": "عضو جسم", "word": "tooth", "ar": "سنّ", "ipaUK": "/tuːθ/", "ipaUS": "/tuːθ/", "emoji": "🦷", "bg": "#F8FAFC", "svg": "", "speak": "tooth", "note": "الجمع الشاذ: teeth"}, {"id": 162, "cat": "body", "tag": "عضو جسم", "word": "neck", "ar": "رقبة", "ipaUK": "/nek/", "ipaUS": "/nek/", "emoji": "🧣", "bg": "#F0FDFA", "svg": "", "speak": "neck", "note": ""}, {"id": 163, "cat": "body", "tag": "عضو جسم", "word": "shoulder", "ar": "كتف", "ipaUK": "/ˈʃəʊl.dər/", "ipaUS": "/ˈʃoʊl.dɚ/", "emoji": "🤷", "bg": "#EFF6FF", "svg": "", "speak": "shoulder", "note": ""}, {"id": 164, "cat": "body", "tag": "عضو جسم", "word": "arm", "ar": "ذراع", "ipaUK": "/ɑːm/", "ipaUS": "/ɑːrm/", "emoji": "💪", "bg": "#FFF7ED", "svg": "", "speak": "arm", "note": ""}, {"id": 165, "cat": "body", "tag": "عضو جسم", "word": "hand", "ar": "يد", "ipaUK": "/hænd/", "ipaUS": "/hænd/", "emoji": "✋", "bg": "#FEFCE8", "svg": "", "speak": "hand", "note": ""}, {"id": 166, "cat": "body", "tag": "عضو جسم", "word": "finger", "ar": "إصبع اليد", "ipaUK": "/ˈfɪŋ.ɡər/", "ipaUS": "/ˈfɪŋ.ɡɚ/", "emoji": "☝️", "bg": "#FFFBEB", "svg": "", "speak": "finger", "note": ""}, {"id": 167, "cat": "body", "tag": "عضو جسم", "word": "leg", "ar": "ساق", "ipaUK": "/leɡ/", "ipaUS": "/leɡ/", "emoji": "🦵", "bg": "#F0FDF4", "svg": "", "speak": "leg", "note": ""}, {"id": 168, "cat": "body", "tag": "عضو جسم", "word": "knee", "ar": "ركبة", "ipaUK": "/niː/", "ipaUS": "/niː/", "emoji": "🦵", "bg": "#EFF6FF", "svg": "", "speak": "knee", "note": "حرف K صامت"}, {"id": 169, "cat": "body", "tag": "عضو جسم", "word": "foot", "ar": "قدم", "ipaUK": "/fʊt/", "ipaUS": "/fʊt/", "emoji": "🦶", "bg": "#FFF7ED", "svg": "", "speak": "foot", "note": "الجمع الشاذ: feet"}, {"id": 170, "cat": "family", "tag": "العائلة والناس", "word": "mother", "ar": "أمّ", "ipaUK": "/ˈmʌð.ər/", "ipaUS": "/ˈmʌð.ɚ/", "emoji": "👩", "bg": "#FDF2F8", "svg": "", "speak": "mother", "note": ""}, {"id": 171, "cat": "family", "tag": "العائلة والناس", "word": "father", "ar": "أب", "ipaUK": "/ˈfɑː.ðər/", "ipaUS": "/ˈfɑː.ðɚ/", "emoji": "👨", "bg": "#EFF6FF", "svg": "", "speak": "father", "note": ""}, {"id": 172, "cat": "family", "tag": "العائلة والناس", "word": "brother", "ar": "أخ", "ipaUK": "/ˈbrʌð.ər/", "ipaUS": "/ˈbrʌð.ɚ/", "emoji": "👦", "bg": "#F0F9FF", "svg": "", "speak": "brother", "note": ""}, {"id": 173, "cat": "family", "tag": "العائلة والناس", "word": "sister", "ar": "أخت", "ipaUK": "/ˈsɪs.tər/", "ipaUS": "/ˈsɪs.tɚ/", "emoji": "👧", "bg": "#FFF1F2", "svg": "", "speak": "sister", "note": ""}, {"id": 174, "cat": "family", "tag": "العائلة والناس", "word": "baby", "ar": "طفل رضيع", "ipaUK": "/ˈbeɪ.bi/", "ipaUS": "/ˈbeɪ.bi/", "emoji": "👶", "bg": "#FFFBEB", "svg": "", "speak": "baby", "note": ""}, {"id": 175, "cat": "family", "tag": "العائلة والناس", "word": "grandfather", "ar": "جدّ", "ipaUK": "/ˈɡræn.fɑː.ðər/", "ipaUS": "/ˈɡræn.fɑː.ðɚ/", "emoji": "👴", "bg": "#F1F5F9", "svg": "", "speak": "grandfather", "note": ""}, {"id": 176, "cat": "family", "tag": "العائلة والناس", "word": "grandmother", "ar": "جدّة", "ipaUK": "/ˈɡræn.mʌð.ər/", "ipaUS": "/ˈɡræn.mʌð.ɚ/", "emoji": "👵", "bg": "#FAF5FF", "svg": "", "speak": "grandmother", "note": ""}, {"id": 177, "cat": "family", "tag": "العائلة والناس", "word": "boy", "ar": "ولد", "ipaUK": "/bɔɪ/", "ipaUS": "/bɔɪ/", "emoji": "🧒", "bg": "#EFF6FF", "svg": "", "speak": "boy", "note": ""}, {"id": 178, "cat": "family", "tag": "العائلة والناس", "word": "girl", "ar": "بنت", "ipaUK": "/ɡɜːl/", "ipaUS": "/ɡɝːl/", "emoji": "👧", "bg": "#FDF2F8", "svg": "", "speak": "girl", "note": ""}, {"id": 179, "cat": "family", "tag": "العائلة والناس", "word": "friend", "ar": "صديق", "ipaUK": "/frend/", "ipaUS": "/frend/", "emoji": "🧑‍🤝‍🧑", "bg": "#F0FDF4", "svg": "", "speak": "friend", "note": ""}, {"id": 180, "cat": "family", "tag": "العائلة والناس", "word": "teacher", "ar": "معلّم / معلّمة", "ipaUK": "/ˈtiː.tʃər/", "ipaUS": "/ˈtiː.tʃɚ/", "emoji": "👩‍🏫", "bg": "#F0FDFA", "svg": "", "speak": "teacher", "note": ""}, {"id": 181, "cat": "family", "tag": "العائلة والناس", "word": "doctor", "ar": "طبيب / طبيبة", "ipaUK": "/ˈdɒk.tər/", "ipaUS": "/ˈdɑːk.tɚ/", "emoji": "👩‍⚕️", "bg": "#ECFEFF", "svg": "", "speak": "doctor", "note": ""}, {"id": 182, "cat": "home", "tag": "البيت والمدرسة", "word": "house", "ar": "منزل / بيت", "ipaUK": "/haʊs/", "ipaUS": "/haʊs/", "emoji": "🏠", "bg": "#FFF7ED", "svg": "", "speak": "house", "note": ""}, {"id": 183, "cat": "home", "tag": "البيت والمدرسة", "word": "door", "ar": "باب", "ipaUK": "/dɔːr/", "ipaUS": "/dɔːr/", "emoji": "🚪", "bg": "#FEF3C7", "svg": "", "speak": "door", "note": ""}, {"id": 184, "cat": "home", "tag": "البيت والمدرسة", "word": "window", "ar": "نافذة", "ipaUK": "/ˈwɪn.dəʊ/", "ipaUS": "/ˈwɪn.doʊ/", "emoji": "🪟", "bg": "#F0F9FF", "svg": "", "speak": "window", "note": ""}, {"id": 185, "cat": "home", "tag": "البيت والمدرسة", "word": "bed", "ar": "سرير", "ipaUK": "/bed/", "ipaUS": "/bed/", "emoji": "🛏️", "bg": "#EEF2FF", "svg": "", "speak": "bed", "note": ""}, {"id": 186, "cat": "home", "tag": "البيت والمدرسة", "word": "chair", "ar": "كرسي", "ipaUK": "/tʃeər/", "ipaUS": "/tʃer/", "emoji": "🪑", "bg": "#FFFBEB", "svg": "", "speak": "chair", "note": ""}, {"id": 187, "cat": "home", "tag": "البيت والمدرسة", "word": "table", "ar": "طاولة", "ipaUK": "/ˈteɪ.bəl/", "ipaUS": "/ˈteɪ.bəl/", "emoji": "🪵", "bg": "#FEF3C7", "svg": "", "speak": "table", "note": ""}, {"id": 188, "cat": "home", "tag": "البيت والمدرسة", "word": "book", "ar": "كتاب", "ipaUK": "/bʊk/", "ipaUS": "/bʊk/", "emoji": "📘", "bg": "#EFF6FF", "svg": "", "speak": "book", "note": ""}, {"id": 189, "cat": "home", "tag": "البيت والمدرسة", "word": "pen", "ar": "قلم حبر", "ipaUK": "/pen/", "ipaUS": "/pen/", "emoji": "🖊️", "bg": "#EFF6FF", "svg": "", "speak": "pen", "note": ""}, {"id": 190, "cat": "home", "tag": "البيت والمدرسة", "word": "pencil", "ar": "قلم رصاص", "ipaUK": "/ˈpen.səl/", "ipaUS": "/ˈpen.səl/", "emoji": "✏️", "bg": "#FEFCE8", "svg": "", "speak": "pencil", "note": ""}, {"id": 191, "cat": "home", "tag": "البيت والمدرسة", "word": "bag", "ar": "حقيبة", "ipaUK": "/bæɡ/", "ipaUS": "/bæɡ/", "emoji": "🎒", "bg": "#FEF2F2", "svg": "", "speak": "bag", "note": ""}, {"id": 192, "cat": "home", "tag": "البيت والمدرسة", "word": "ruler", "ar": "مسطرة", "ipaUK": "/ˈruː.lər/", "ipaUS": "/ˈruː.lɚ/", "emoji": "📏", "bg": "#F0FDF4", "svg": "", "speak": "ruler", "note": ""}, {"id": 193, "cat": "home", "tag": "البيت والمدرسة", "word": "eraser", "ar": "ممحاة", "ipaUK": "/ɪˈreɪ.zər/", "ipaUS": "/ɪˈreɪ.sɚ/", "emoji": "🧽", "bg": "#FDF2F8", "svg": "", "speak": "eraser", "note": ""}, {"id": 194, "cat": "home", "tag": "البيت والمدرسة", "word": "clock", "ar": "ساعة حائط", "ipaUK": "/klɒk/", "ipaUS": "/klɑːk/", "emoji": "⏰", "bg": "#FFF1F2", "svg": "", "speak": "clock", "note": ""}, {"id": 195, "cat": "home", "tag": "البيت والمدرسة", "word": "cup", "ar": "كوب", "ipaUK": "/kʌp/", "ipaUS": "/kʌp/", "emoji": "☕", "bg": "#FFF7ED", "svg": "", "speak": "cup", "note": ""}, {"id": 196, "cat": "home", "tag": "البيت والمدرسة", "word": "spoon", "ar": "ملعقة", "ipaUK": "/spuːn/", "ipaUS": "/spuːn/", "emoji": "🥄", "bg": "#F1F5F9", "svg": "", "speak": "spoon", "note": ""}, {"id": 197, "cat": "home", "tag": "البيت والمدرسة", "word": "box", "ar": "صندوق", "ipaUK": "/bɒks/", "ipaUS": "/bɑːks/", "emoji": "📦", "bg": "#FEF3C7", "svg": "", "speak": "box", "note": ""}, {"id": 198, "cat": "home", "tag": "البيت والمدرسة", "word": "ball", "ar": "كرة", "ipaUK": "/bɔːl/", "ipaUS": "/bɔːl/", "emoji": "⚽", "bg": "#F0FDF4", "svg": "", "speak": "ball", "note": ""}, {"id": 199, "cat": "home", "tag": "البيت والمدرسة", "word": "doll", "ar": "دمية", "ipaUK": "/dɒl/", "ipaUS": "/dɑːl/", "emoji": "🪆", "bg": "#FDF2F8", "svg": "", "speak": "doll", "note": ""}, {"id": 200, "cat": "home", "tag": "البيت والمدرسة", "word": "kite", "ar": "طائرة ورقية", "ipaUK": "/kaɪt/", "ipaUS": "/kaɪt/", "emoji": "🪁", "bg": "#F0F9FF", "svg": "", "speak": "kite", "note": ""}, {"id": 201, "cat": "home", "tag": "البيت والمدرسة", "word": "hat", "ar": "قبّعة", "ipaUK": "/hæt/", "ipaUS": "/hæt/", "emoji": "👒", "bg": "#FEFCE8", "svg": "", "speak": "hat", "note": ""}, {"id": 202, "cat": "home", "tag": "البيت والمدرسة", "word": "shirt", "ar": "قميص", "ipaUK": "/ʃɜːt/", "ipaUS": "/ʃɝːt/", "emoji": "👕", "bg": "#EFF6FF", "svg": "", "speak": "shirt", "note": ""}, {"id": 203, "cat": "home", "tag": "البيت والمدرسة", "word": "shoes", "ar": "حذاء", "ipaUK": "/ʃuːz/", "ipaUS": "/ʃuːz/", "emoji": "👟", "bg": "#F0FDF4", "svg": "", "speak": "shoes", "note": ""}, {"id": 204, "cat": "home", "tag": "البيت والمدرسة", "word": "jacket", "ar": "سُترة", "ipaUK": "/ˈdʒæk.ɪt/", "ipaUS": "/ˈdʒæk.ɪt/", "emoji": "🧥", "bg": "#EEF2FF", "svg": "", "speak": "jacket", "note": ""}, {"id": 205, "cat": "home", "tag": "البيت والمدرسة", "word": "watch", "ar": "ساعة يد", "ipaUK": "/wɒtʃ/", "ipaUS": "/wɑːtʃ/", "emoji": "⌚", "bg": "#FFFBEB", "svg": "", "speak": "watch", "note": ""}, {"id": 206, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "sun", "ar": "شمس", "ipaUK": "/sʌn/", "ipaUS": "/sʌn/", "emoji": "", "bg": "#FFFBEB", "svg": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"card-svg\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"112\" rx=\"26\" fill=\"#FFFBEB\"/><g stroke=\"#F59E0B\" stroke-width=\"5\" stroke-linecap=\"round\"><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"25\"/><line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"106\"/><line x1=\"14\" y1=\"60\" x2=\"25\" y2=\"60\"/><line x1=\"95\" y1=\"60\" x2=\"106\" y2=\"60\"/><line x1=\"27\" y1=\"27\" x2=\"35\" y2=\"35\"/><line x1=\"85\" y1=\"85\" x2=\"93\" y2=\"93\"/><line x1=\"93\" y1=\"27\" x2=\"85\" y2=\"35\"/><line x1=\"35\" y1=\"85\" x2=\"27\" y2=\"93\"/></g><circle cx=\"60\" cy=\"60\" r=\"27\" fill=\"#FBBF24\" stroke=\"#F59E0B\" stroke-width=\"3\"/><circle cx=\"51\" cy=\"55\" r=\"3.2\" fill=\"#78350F\"/><circle cx=\"69\" cy=\"55\" r=\"3.2\" fill=\"#78350F\"/><path d=\"M51 66 Q60 74 69 66\" fill=\"none\" stroke=\"#78350F\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "speak": "sun", "note": ""}, {"id": 207, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "moon", "ar": "قمر", "ipaUK": "/muːn/", "ipaUS": "/muːn/", "emoji": "🌙", "bg": "#EEF2FF", "svg": "", "speak": "moon", "note": ""}, {"id": 208, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "cloud", "ar": "سحابة", "ipaUK": "/klaʊd/", "ipaUS": "/klaʊd/", "emoji": "☁️", "bg": "#F0F9FF", "svg": "", "speak": "cloud", "note": ""}, {"id": 209, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "rain", "ar": "مطر", "ipaUK": "/reɪn/", "ipaUS": "/reɪn/", "emoji": "🌧️", "bg": "#ECFEFF", "svg": "", "speak": "rain", "note": ""}, {"id": 210, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "rainbow", "ar": "قوس المطر", "ipaUK": "/ˈreɪn.bəʊ/", "ipaUS": "/ˈreɪn.boʊ/", "emoji": "🌈", "bg": "#FDF2F8", "svg": "", "speak": "rainbow", "note": ""}, {"id": 211, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "tree", "ar": "شجرة", "ipaUK": "/triː/", "ipaUS": "/triː/", "emoji": "🌳", "bg": "#F0FDF4", "svg": "", "speak": "tree", "note": ""}, {"id": 212, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "flower", "ar": "زهرة", "ipaUK": "/ˈflaʊ.ər/", "ipaUS": "/ˈflaʊ.ɚ/", "emoji": "🌸", "bg": "#FFF1F2", "svg": "", "speak": "flower", "note": ""}, {"id": 213, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "mountain", "ar": "جبل", "ipaUK": "/ˈmaʊn.tɪn/", "ipaUS": "/ˈmaʊn.tən/", "emoji": "⛰️", "bg": "#F1F5F9", "svg": "", "speak": "mountain", "note": ""}, {"id": 214, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "sea", "ar": "بحر", "ipaUK": "/siː/", "ipaUS": "/siː/", "emoji": "🌊", "bg": "#E0F2FE", "svg": "", "speak": "sea", "note": ""}, {"id": 215, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "sky", "ar": "سماء", "ipaUK": "/skaɪ/", "ipaUS": "/skaɪ/", "emoji": "🌤️", "bg": "#F0F9FF", "svg": "", "speak": "sky", "note": ""}, {"id": 216, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "car", "ar": "سيارة", "ipaUK": "/kɑːr/", "ipaUS": "/kɑːr/", "emoji": "🚗", "bg": "#FEF2F2", "svg": "", "speak": "car", "note": ""}, {"id": 217, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "bus", "ar": "حافلة", "ipaUK": "/bʌs/", "ipaUS": "/bʌs/", "emoji": "🚌", "bg": "#FEFCE8", "svg": "", "speak": "bus", "note": ""}, {"id": 218, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "train", "ar": "قطار", "ipaUK": "/treɪn/", "ipaUS": "/treɪn/", "emoji": "🚆", "bg": "#EFF6FF", "svg": "", "speak": "train", "note": ""}, {"id": 219, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "airplane", "ar": "طائرة", "ipaUK": "/ˈeə.pleɪn/", "ipaUS": "/ˈer.pleɪn/", "emoji": "✈️", "bg": "#F0F9FF", "svg": "", "speak": "airplane", "note": ""}, {"id": 220, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "bicycle", "ar": "دراجة هوائية", "ipaUK": "/ˈbaɪ.sɪ.kəl/", "ipaUS": "/ˈbaɪ.sə.kəl/", "emoji": "🚲", "bg": "#F0FDF4", "svg": "", "speak": "bicycle", "note": ""}, {"id": 221, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "boat", "ar": "قارب", "ipaUK": "/bəʊt/", "ipaUS": "/boʊt/", "emoji": "⛵", "bg": "#ECFEFF", "svg": "", "speak": "boat", "note": ""}, {"id": 222, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "van", "ar": "شاحنة صغيرة", "ipaUK": "/væn/", "ipaUS": "/væn/", "emoji": "🚐", "bg": "#F0F9FF", "svg": "", "speak": "van", "note": ""}, {"id": 223, "cat": "nature", "tag": "الطبيعة والمواصلات", "word": "truck", "ar": "شاحنة كبيرة", "ipaUK": "/trʌk/", "ipaUS": "/trʌk/", "emoji": "🚚", "bg": "#FFF7ED", "svg": "", "speak": "truck", "note": ""}, {"id": 224, "cat": "adj", "tag": "صفة", "word": "big", "ar": "كبير", "ipaUK": "/bɪɡ/", "ipaUS": "/bɪɡ/", "emoji": "🐘", "bg": "#F0F9FF", "svg": "", "speak": "big", "note": "عكسها: small"}, {"id": 225, "cat": "adj", "tag": "صفة", "word": "small", "ar": "صغير", "ipaUK": "/smɔːl/", "ipaUS": "/smɑːl/", "emoji": "🐜", "bg": "#FFF7ED", "svg": "", "speak": "small", "note": "عكسها: big"}, {"id": 226, "cat": "adj", "tag": "صفة", "word": "tall", "ar": "طويل (القامة)", "ipaUK": "/tɔːl/", "ipaUS": "/tɑːl/", "emoji": "🦒", "bg": "#FEFCE8", "svg": "", "speak": "tall", "note": "عكسها: short"}, {"id": 227, "cat": "adj", "tag": "صفة", "word": "short", "ar": "قصير", "ipaUK": "/ʃɔːt/", "ipaUS": "/ʃɔːrt/", "emoji": "🐣", "bg": "#F0FDF4", "svg": "", "speak": "short", "note": "عكسها: tall"}, {"id": 228, "cat": "adj", "tag": "صفة", "word": "hot", "ar": "حارّ / ساخن", "ipaUK": "/hɒt/", "ipaUS": "/hɑːt/", "emoji": "🔥", "bg": "#FEF2F2", "svg": "", "speak": "hot", "note": "عكسها: cold"}, {"id": 229, "cat": "adj", "tag": "صفة", "word": "cold", "ar": "بارد", "ipaUK": "/kəʊld/", "ipaUS": "/koʊld/", "emoji": "❄️", "bg": "#ECFEFF", "svg": "", "speak": "cold", "note": "عكسها: hot"}, {"id": 230, "cat": "adj", "tag": "صفة", "word": "happy", "ar": "سعيد", "ipaUK": "/ˈhæp.i/", "ipaUS": "/ˈhæp.i/", "emoji": "😄", "bg": "#FEFCE8", "svg": "", "speak": "happy", "note": "عكسها: sad"}, {"id": 231, "cat": "adj", "tag": "صفة", "word": "sad", "ar": "حزين", "ipaUK": "/sæd/", "ipaUS": "/sæd/", "emoji": "😢", "bg": "#EFF6FF", "svg": "", "speak": "sad", "note": "عكسها: happy"}, {"id": 232, "cat": "adj", "tag": "صفة", "word": "fast", "ar": "سريع", "ipaUK": "/fɑːst/", "ipaUS": "/fæst/", "emoji": "🐆", "bg": "#FFF7ED", "svg": "", "speak": "fast", "note": "عكسها: slow"}, {"id": 233, "cat": "adj", "tag": "صفة", "word": "slow", "ar": "بطيء", "ipaUK": "/sləʊ/", "ipaUS": "/sloʊ/", "emoji": "🐌", "bg": "#F0FDF4", "svg": "", "speak": "slow", "note": "عكسها: fast"}, {"id": 234, "cat": "adj", "tag": "صفة", "word": "new", "ar": "جديد", "ipaUK": "/njuː/", "ipaUS": "/nuː/", "emoji": "✨", "bg": "#FAF5FF", "svg": "", "speak": "new", "note": "عكسها: old"}, {"id": 235, "cat": "adj", "tag": "صفة", "word": "old", "ar": "قديم / كبير السنّ", "ipaUK": "/əʊld/", "ipaUS": "/oʊld/", "emoji": "🕰️", "bg": "#FEF3C7", "svg": "", "speak": "old", "note": "عكسها: new"}, {"id": 236, "cat": "adj", "tag": "صفة", "word": "full", "ar": "ممتلئ", "ipaUK": "/fʊl/", "ipaUS": "/fʊl/", "emoji": "🥛", "bg": "#F0F9FF", "svg": "", "speak": "full", "note": "عكسها: empty"}, {"id": 237, "cat": "adj", "tag": "صفة", "word": "empty", "ar": "فارغ", "ipaUK": "/ˈemp.ti/", "ipaUS": "/ˈemp.ti/", "emoji": "🫙", "bg": "#F8FAFC", "svg": "", "speak": "empty", "note": "عكسها: full"}, {"id": 238, "cat": "adj", "tag": "صفة", "word": "soft", "ar": "ناعم", "ipaUK": "/sɒft/", "ipaUS": "/sɑːft/", "emoji": "🧸", "bg": "#FDF2F8", "svg": "", "speak": "soft", "note": "عكسها: hard"}, {"id": 239, "cat": "adj", "tag": "صفة", "word": "hard", "ar": "صُلب / قاسٍ", "ipaUK": "/hɑːd/", "ipaUS": "/hɑːrd/", "emoji": "🪨", "bg": "#F1F5F9", "svg": "", "speak": "hard", "note": "عكسها: soft"}]};
+    let currentCat = "all";
+    let accent = "en-GB";
+    let speechRate = 0.68; // Calm, unhurried speed ideal for kids ages 5-7
+    let favOnly = false;
+    let favs = [];
+    let autoPlaying = false;
+    let autoIdx = 0;
+
+    try {
+      favs = JSON.parse(localStorage.getItem("raf_malaf_flashcards_favs") || "[]");
+    } catch (e) { favs = []; }
+
+    const CAT_DESCS = {
+      all: "موسوعة شاملة تضم الحروف، الأرقام، الألوان والأشكال، الأفعال الأساسية، الحيوانات، الطعام، الجسم، العائلة، البيت والمدرسة، الطبيعة والمواصلات، والصفات.",
+      alphabet: "جميع الحروف الإنجليزية الـ 26 الكبيرة والصغيرة مع الصوت الأساسي ومثال مصوّر لكل حرف.",
+      numbers: "الأرقام من 1 إلى 20 مع نقاط العدّ البصرية لتعليم الطفل العدّ والنطق معًا.",
+      colors: "الألوان الـ 11 الأساسية والأشكال الهندسية السبعة برسومات واضحة ومحبّبة.",
+      verbs: "45 فعلًا أساسيًا يوميًا وحركيًا يتعلمها الطفل بالتقليد والتمثيل والحركة.",
+      animals: "22 حيوانًا وطائرًا من البيئة والحديقة والمزرعة.",
+      food: "22 كلمة أساسية للفواكه والخضروات والأطعمة والمشروبات اليومية.",
+      body: "16 عضوًا من أجزاء جسم الإنسان مع تنبيه للجموع الشاذة والحروف الصامتة.",
+      family: "12 كلمة لأفراد العائلة والأشخاص المهمين في حياة الطفل.",
+      home: "24 اسمًا أساسيًا لأغراض المنزل والمدرسة والملابس والألعاب اليومية.",
+      nature: "18 كلمة للطبيعة والطقس ووسائل المواصلات.",
+      adj: "16 صفة أساسية مع متضاداتها لتوسيع قدرة الطفل على الوصف."
+    };
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("acc-uk").classList.toggle("active", lang === "en-GB");
+      document.getElementById("acc-us").classList.toggle("active", lang === "en-US");
+      renderCards();
+    }
+
+    function setSpeed(rate, btnId) {
+      speechRate = rate;
+      ["spd-slow", "spd-kid", "spd-norm"].forEach(id => {
+        document.getElementById(id).classList.toggle("active", id === btnId);
+      });
+    }
+
+    function speakCard(id, onEnd) {
+      const card = DB.cards.find(c => c.id === id);
+      if (!card || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".flash-card").forEach(el => el.classList.remove("speaking"));
+      const el = document.getElementById("fc-" + id);
+      if (el) el.classList.add("speaking");
+
+      const u = new SpeechSynthesisUtterance(card.speak);
+      u.lang = accent;
+      u.rate = speechRate;
+      const voices = window.speechSynthesis.getVoices();
+      const chosen = voices.find(v => v.lang === accent)
+                  || voices.find(v => v.lang && v.lang.startsWith(accent.slice(0, 2)))
+                  || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (chosen) u.voice = chosen;
+      u.onend = () => {
+        document.querySelectorAll(".flash-card").forEach(x => x.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      u.onerror = () => {
+        document.querySelectorAll(".flash-card").forEach(x => x.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(u);
+    }
+    if ("speechSynthesis" in window) { window.speechSynthesis.onvoiceschanged = () => {}; }
+
+    function selectCat(catId) {
+      stopAutoPlay();
+      currentCat = catId;
+      renderCats();
+      renderCards();
+    }
+
+    function toggleFav(e, id) {
+      e.stopPropagation();
+      if (favs.includes(id)) favs = favs.filter(x => x !== id);
+      else favs.push(id);
+      try { localStorage.setItem("raf_malaf_flashcards_favs", JSON.stringify(favs)); } catch (err) {}
+      document.getElementById("fav-count").textContent = favs.length;
+      const star = document.getElementById("star-" + id);
+      if (star) star.classList.toggle("active", favs.includes(id));
+      if (favOnly) renderCards();
+    }
+
+    function toggleFavOnly() {
+      stopAutoPlay();
+      favOnly = !favOnly;
+      document.getElementById("fav-filter-btn").classList.toggle("active", favOnly);
+      renderCards();
+    }
+
+    function getFilteredCards() {
+      const q = document.getElementById("search-box").value.trim().toLowerCase();
+      return DB.cards.filter(c => {
+        const okCat = currentCat === "all" || c.cat === currentCat;
+        const okFav = !favOnly || favs.includes(c.id);
+        const okQ = !q || c.word.toLowerCase().includes(q) || c.ar.includes(q) || c.tag.toLowerCase().includes(q);
+        return okCat && okFav && okQ;
+      });
+    }
+
+    function renderCats() {
+      const bar = document.getElementById("cat-bar");
+      bar.innerHTML = DB.categories.map(cat => {
+        const cnt = cat.id === "all" ? DB.cards.length : DB.cards.filter(c => c.cat === cat.id).length;
+        return `<button class="cat-pill ${cat.id === currentCat ? 'active' : ''}" onclick="selectCat('${cat.id}')">${cat.label} (${cnt})</button>`;
+      }).join("");
+    }
+
+    function renderCards() {
+      const list = getFilteredCards();
+      const catObj = DB.categories.find(x => x.id === currentCat);
+      document.getElementById("section-title").textContent = `🃏 بطاقات الصور التعليمية — ${catObj.label} (${list.length} بطاقة)`;
+      document.getElementById("section-desc").textContent = CAT_DESCS[currentCat] || "";
+      document.getElementById("count-label").textContent = `عدد البطاقات المعروضة: ${list.length}`;
+      document.getElementById("fav-count").textContent = favs.length;
+
+      const grid = document.getElementById("cards-grid");
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:34px; color:var(--muted); font-weight:800;">لا توجد بطاقات مطابقة لبحثك حاليًا.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(c => {
+        const activeIpa = accent === "en-GB" ? c.ipaUK : c.ipaUS;
+        const visualHtml = c.svg
+          ? c.svg
+          : `<span class="emoji-art" role="img" aria-label="${c.word}">${c.emoji}</span>`;
+        const isFav = favs.includes(c.id);
+        return `
+          <div class="flash-card" id="fc-${c.id}" onclick="speakCard(${c.id})">
+            <div class="card-meta">
+              <span>${c.tag}</span>
+              <button class="fav-star ${isFav ? 'active' : ''}" id="star-${c.id}" onclick="toggleFav(event, ${c.id})" title="حفظ في المفضلة">★</button>
+            </div>
+            <div class="visual-box" style="background:${c.bg};">${visualHtml}</div>
+            <div>
+              <div class="word-en en">${c.word}</div>
+              <div class="word-ar">${c.ar}</div>
+              <div class="word-ipa ipa">${activeIpa}</div>
+              ${c.note ? `<div class="word-note">${c.note}</div>` : ''}
+            </div>
+            <div class="listen-chip">🔊 اضغط للاستماع</div>
+          </div>`;
+      }).join("");
+    }
+
+    function stopAutoPlay() {
+      autoPlaying = false;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      document.querySelectorAll(".flash-card").forEach(x => x.classList.remove("speaking"));
+      const btn = document.getElementById("auto-btn");
+      btn.classList.remove("playing");
+      btn.textContent = "▶️ تشغيل القسم تلقائيًا";
+    }
+
+    function toggleAutoPlay() {
+      if (autoPlaying) { stopAutoPlay(); return; }
+      const list = getFilteredCards();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIdx = 0;
+      const btn = document.getElementById("auto-btn");
+      btn.classList.add("playing");
+      btn.textContent = "⏹️ إيقاف التشغيل";
+      playQueue(list);
+    }
+
+    function playQueue(list) {
+      if (!autoPlaying || autoIdx >= list.length) {
+        stopAutoPlay();
+        return;
+      }
+      const card = list[autoIdx];
+      const el = document.getElementById("fc-" + card.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      speakCard(card.id, () => {
+        if (!autoPlaying) return;
+        autoIdx++;
+        setTimeout(() => playQueue(list), 900);
+      });
+    }
+
+    renderCats();
+    renderCards();
+  </script>
+</body>
+</html>
