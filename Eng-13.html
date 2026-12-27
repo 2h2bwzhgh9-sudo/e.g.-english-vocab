@@ -1,0 +1,3194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مفردات الفصول والأيام والأشهر والروتين والطبيعة والمشاعر | Seasons, Calendar, Routine, Nature &amp; Feelings</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --accent: #0d9488;
+      --accent-light: #f0fdfa;
+      --warm: #d97706;
+      --warm-light: #fffbeb;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; }
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      color: #fff;
+      padding: 26px 18px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.48rem; font-weight: 800; margin-bottom: 6px; }
+    header p { color: #cbd5e1; font-size: 0.9rem; max-width: 760px; margin: 0 auto 14px; }
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-light { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-light.active { background: #fff; color: var(--primary); }
+    .container { max-width: 1120px; margin: 18px auto; padding: 0 14px; }
+    .ql-banner {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+      padding: 11px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .lesson-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+    .lesson-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 13px;
+      cursor: pointer;
+      text-align: right;
+      font-family: inherit;
+    }
+    .lesson-card.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .lesson-card h3 { font-size: 0.9rem; color: var(--primary); margin-bottom: 2px; }
+    .lesson-card span { font-size: 0.76rem; color: var(--muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      background: var(--surface);
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .search-box {
+      flex: 1;
+      min-width: 190px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .stats-line {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 17px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.qa-card {
+      border-right: 4px solid var(--accent);
+      background: #fcfffe;
+    }
+    .card.hidden { display: none; }
+    .card.speaking {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(13,148,136,0.28);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .word-num { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+    .word-title { font-size: 1.28rem; font-weight: 800; color: var(--primary); line-height: 1.3; }
+    .ipa {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin: 5px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .pos {
+      font-size: 0.74rem;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .silent-note {
+      font-size: 0.76rem;
+      background: var(--warm-light);
+      color: var(--warm);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: inline-block;
+      line-height: 1.45;
+    }
+    .ar-meaning { font-size: 1.1rem; font-weight: 800; color: var(--text); margin-bottom: 10px; }
+    .example-box {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.89rem;
+    }
+    .example-en { color: #1e293b; font-weight: 600; margin-bottom: 4px; }
+    .example-ar { color: #475569; font-size: 0.84rem; }
+    .audio-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .audio-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 9px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .audio-btn:hover { background: var(--primary-light); border-color: #bfdbfe; color: var(--primary); }
+    .audio-btn.slow:hover { background: var(--accent-light); border-color: #99f6e4; color: #0f766e; }
+    .fav-btn {
+      background: none;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      color: #cbd5e1;
+      line-height: 1;
+    }
+    .fav-btn.active { color: #f59e0b; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 28px;
+      padding: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>الفصول والأيام والأشهر، الروتين اليومي، الطبيعة والفضاء، والمشاعر</h1>
+    <p>95 بطاقة (83 مفردة وعبارة + 12 سؤالاً وإجابة) مع النطق الصوتي المباشر بمستويين (بطيء وعادي) والرموز الصوتية المعتمدة من قاموس Cambridge وOxford</p>
+    <div class="controls-bar">
+      <button class="btn btn-light active" id="accent-us" onclick="setAccent('en-US')">🇺🇸 اللهجة الأمريكية</button>
+      <button class="btn btn-light" id="accent-gb" onclick="setAccent('en-GB')">🇬🇧 اللهجة البريطانية</button>
+      <button class="btn btn-accent" id="auto-play-btn" onclick="toggleAutoPlay()">▶️ تشغيل القائمة تلقائياً</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="ql-banner" id="ql-banner">
+      💡 <b>ملاحظة لمستخدمي الآيفون:</b> جميع الكلمات الـ 95 ظاهرة أدناه. لتفعيل أزرار النطق الصوتي والبحث، ارفعي الملف على <b>GitHub Pages</b> وافتحي الرابط في <b>Safari</b>.
+    </div>
+
+    <div class="lesson-bar">
+      <button class="lesson-card active" id="lesson-all" onclick="setLesson('all')">
+        <h3>📚 الكل (95)</h3>
+        <span>جميع الدروس والأسئلة</span>
+      </button>
+      <button class="lesson-card" id="lesson-seasons" onclick="setLesson('seasons')">
+        <h3>🌤️ فصول السنة (7)</h3>
+        <span>4 فصول + 3 أسئلة</span>
+      </button>
+      <button class="lesson-card" id="lesson-days" onclick="setLesson('days')">
+        <h3>📅 أيام الأسبوع (16)</h3>
+        <span>12 كلمة + 4 أسئلة</span>
+      </button>
+      <button class="lesson-card" id="lesson-months" onclick="setLesson('months')">
+        <h3>🗓️ أشهر السنة (14)</h3>
+        <span>12 شهرًا + سؤالان</span>
+      </button>
+      <button class="lesson-card" id="lesson-routine" onclick="setLesson('routine')">
+        <h3>⏰ الوقت والروتين (16)</h3>
+        <span>أوقات اليوم والروتين</span>
+      </button>
+      <button class="lesson-card" id="lesson-nature" onclick="setLesson('nature')">
+        <h3>🌍 الطبيعة والفضاء (24)</h3>
+        <span>الفضاء، النباتات، التضاريس</span>
+      </button>
+      <button class="lesson-card" id="lesson-feelings" onclick="setLesson('feelings')">
+        <h3>😊 المشاعر (18)</h3>
+        <span>15 صفة + 3 أسئلة</span>
+      </button>
+      <button class="lesson-card" id="lesson-qa" onclick="setLesson('qa')">
+        <h3>💬 الأسئلة فقط (12)</h3>
+        <span>مراجعة المحادثات القصيرة</span>
+      </button>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" class="search-box" id="search" placeholder="ابحثي عن كلمة أو سؤال بالإنجليزية أو العربية..." oninput="applyFilters()" />
+      <button class="tab" id="fav-filter" onclick="toggleFavFilter()">⭐ المفضلة (<span id="fav-count">0</span>)</button>
+    </div>
+
+    <div class="tabs" id="category-tabs"></div>
+    <div class="stats-line" id="stats-line">عدد البطاقات المعروضة: 95</div>
+    <div class="grid" id="cards-grid">
+
+      <div class="card" id="card-1" data-id="1" data-lesson="seasons" data-cat="فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#1 • فصول السنة</div>
+              <div class="word-title en">Spring</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-1">/sprɪŋ/</span>
+                <span class="ar-pron-val" id="pron-1">• سْبْرِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 نطق ng كصوت أنفي واحد /ŋ/ دون إظهار «ج» قوية في النهاية</div>
+            </div>
+            <button class="fav-btn" id="fav-1" onclick="toggleFav(1)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الربيع</div>
+          <div class="example-box">
+            <div class="example-en en"> "Flowers bloom in spring."</div>
+            <div class="example-ar">تتفتح الأزهار في فصل الربيع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(1, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(1, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(1, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-2" data-id="2" data-lesson="seasons" data-cat="فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#2 • فصول السنة</div>
+              <div class="word-title en">Summer</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-2">/ˈsʌm.ɚ/</span>
+                <span class="ar-pron-val" id="pron-2">• سَمَر</span>
+              </div>
+              <div class="silent-note">💡 حرف u يُنطق قصيرًا ومفتوحًا قليلًا /ʌ/ مثل cup</div>
+            </div>
+            <button class="fav-btn" id="fav-2" onclick="toggleFav(2)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الصيف</div>
+          <div class="example-box">
+            <div class="example-en en"> "It is very hot in summer."</div>
+            <div class="example-ar">الجو حار جدًا في فصل الصيف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(2, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(2, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(2, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-3" data-id="3" data-lesson="seasons" data-cat="فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#3 • فصول السنة</div>
+              <div class="word-title en">Autumn / Fall</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-3">/ˈɑː.t̬əm/ • /fɔːl/</span>
+                <span class="ar-pron-val" id="pron-3">• آتَم / فُول</span>
+              </div>
+              <div class="silent-note">💡 Autumn شائعة في البريطانية وحرف n الأخير صامت • Fall شائعة في الأمريكية</div>
+            </div>
+            <button class="fav-btn" id="fav-3" onclick="toggleFav(3)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الخريف</div>
+          <div class="example-box">
+            <div class="example-en en"> "Leaves change color in autumn."</div>
+            <div class="example-ar">تتغيّر ألوان الأوراق في فصل الخريف.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(3, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(3, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(3, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-4" data-id="4" data-lesson="seasons" data-cat="فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#4 • فصول السنة</div>
+              <div class="word-title en">Winter</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-4">/ˈwɪn.t̬ɚ/</span>
+                <span class="ar-pron-val" id="pron-4">• وِنْتَر</span>
+              </div>
+              <div class="silent-note">💡 في البريطانية لا يُنطق حرف r في النهاية</div>
+            </div>
+            <button class="fav-btn" id="fav-4" onclick="toggleFav(4)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الشتاء</div>
+          <div class="example-box">
+            <div class="example-en en"> "I wear a warm coat in winter."</div>
+            <div class="example-ar">أرتدي معطفًا دافئًا في فصل الشتاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(4, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(4, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(4, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-5" data-id="5" data-lesson="seasons" data-cat="أسئلة فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#5 • أسئلة فصول السنة</div>
+              <div class="word-title en">How many seasons are there?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-5">/haʊ ˈmen.i ˈsiː.zənz ɑːr ðer/</span>
+                <span class="ar-pron-val" id="pron-5">• هَاوْ مِنِي سِيزَنْز آر ذِير؟</span>
+              </div>
+              <div class="silent-note">💡 سؤال للعدد متبوع باسم جمع (seasons)</div>
+            </div>
+            <button class="fav-btn" id="fav-5" onclick="toggleFav(5)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كم عدد فصول السنة؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "There are four seasons."</div>
+            <div class="example-ar">هناك أربعة فصول.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(5, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(5, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(5, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-6" data-id="6" data-lesson="seasons" data-cat="أسئلة فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#6 • أسئلة فصول السنة</div>
+              <div class="word-title en">What season is it?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-6">/wɑːt ˈsiː.zən ɪz ɪt/</span>
+                <span class="ar-pron-val" id="pron-6">• وَات سِيزَن إِز إِت؟</span>
+              </div>
+              <div class="silent-note">💡 نستخدم It&#x27;s (اختصار It is) للحديث عن الفصل أو الطقس</div>
+            </div>
+            <button class="fav-btn" id="fav-6" onclick="toggleFav(6)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ما هو الفصل الآن؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "It&#x27;s winter."</div>
+            <div class="example-ar">إنه فصل الشتاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(6, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(6, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(6, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-7" data-id="7" data-lesson="seasons" data-cat="أسئلة فصول السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#7 • أسئلة فصول السنة</div>
+              <div class="word-title en">What do you wear in winter?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-7">/wɑːt duː juː wer ɪn ˈwɪn.t̬ɚ/</span>
+                <span class="ar-pron-val" id="pron-7">• وَات دُو يُو وِير إِن وِنْتَر؟</span>
+              </div>
+              <div class="silent-note">💡 wear (/wer/ US • /weə/ UK) تعني يرتدي</div>
+            </div>
+            <button class="fav-btn" id="fav-7" onclick="toggleFav(7)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ماذا ترتدي في الشتاء؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "I wear a coat."</div>
+            <div class="example-ar">أرتدي معطفًا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(7, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(7, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(7, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-8" data-id="8" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#8 • أيام الأسبوع</div>
+              <div class="word-title en">Sunday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-8">/ˈsʌn.deɪ/</span>
+                <span class="ar-pron-val" id="pron-8">• سَنْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 تبدأ أيام الأسبوع دائمًا بحرف كبير (Capital) وتسبقها أداة الجر on</div>
+            </div>
+            <button class="fav-btn" id="fav-8" onclick="toggleFav(8)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الأحد</div>
+          <div class="example-box">
+            <div class="example-en en"> "The school week starts on Sunday."</div>
+            <div class="example-ar">يبدأ الأسبوع الدراسي يوم الأحد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(8, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(8, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(8, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-9" data-id="9" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#9 • أيام الأسبوع</div>
+              <div class="word-title en">Monday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-9">/ˈmʌn.deɪ/</span>
+                <span class="ar-pron-val" id="pron-9">• مَنْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 حرف o يُنطق /ʌ/ (مثل فتحة قصيرة) وليس /ɒ/</div>
+            </div>
+            <button class="fav-btn" id="fav-9" onclick="toggleFav(9)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الاثنين</div>
+          <div class="example-box">
+            <div class="example-en en"> "I have an English class on Monday."</div>
+            <div class="example-ar">لديّ حصة لغة إنجليزية يوم الاثنين.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(9, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(9, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(9, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-10" data-id="10" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#10 • أيام الأسبوع</div>
+              <div class="word-title en">Tuesday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-10">/ˈtuːz.deɪ/</span>
+                <span class="ar-pron-val" id="pron-10">• تُوزْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 في البريطانية يُنطق /ˈtjuːz.deɪ/ (وأحيانًا /ˈtʃuːz.deɪ/)، وفي الأمريكية /ˈtuːz.deɪ/</div>
+            </div>
+            <button class="fav-btn" id="fav-10" onclick="toggleFav(10)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الثلاثاء</div>
+          <div class="example-box">
+            <div class="example-en en"> "We visit our grandparents on Tuesday."</div>
+            <div class="example-ar">نزور أجدادنا يوم الثلاثاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(10, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(10, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(10, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-11" data-id="11" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#11 • أيام الأسبوع</div>
+              <div class="word-title en">Wednesday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-11">/ˈwenz.deɪ/</span>
+                <span class="ar-pron-val" id="pron-11">• وِنْزْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 حرف d الأول صامت تمامًا؛ تُنطق من مقطعين فقط (وينْزْدَيْ)</div>
+            </div>
+            <button class="fav-btn" id="fav-11" onclick="toggleFav(11)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الأربعاء</div>
+          <div class="example-box">
+            <div class="example-en en"> "Wednesday is in the middle of the week."</div>
+            <div class="example-ar">الأربعاء في منتصف الأسبوع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(11, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(11, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(11, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-12" data-id="12" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#12 • أيام الأسبوع</div>
+              <div class="word-title en">Thursday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-12">/ˈθɝːz.deɪ/</span>
+                <span class="ar-pron-val" id="pron-12">• ثِيرْزْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 الحرفان th يُنطقان «ث» /θ/ بطرف اللسان</div>
+            </div>
+            <button class="fav-btn" id="fav-12" onclick="toggleFav(12)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الخميس</div>
+          <div class="example-box">
+            <div class="example-en en"> "Thursday comes before Friday."</div>
+            <div class="example-ar">يوم الخميس يأتي قبل يوم الجمعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(12, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(12, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(12, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-13" data-id="13" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#13 • أيام الأسبوع</div>
+              <div class="word-title en">Friday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-13">/ˈfraɪ.deɪ/</span>
+                <span class="ar-pron-val" id="pron-13">• فْرَايْدَيْ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-13" onclick="toggleFav(13)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الجمعة</div>
+          <div class="example-box">
+            <div class="example-en en"> "We gather with family on Friday."</div>
+            <div class="example-ar">نجتمع مع العائلة يوم الجمعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(13, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(13, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(13, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-14" data-id="14" data-lesson="days" data-cat="أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#14 • أيام الأسبوع</div>
+              <div class="word-title en">Saturday</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-14">/ˈsæt̬.ɚ.deɪ/</span>
+                <span class="ar-pron-val" id="pron-14">• سَاتَرْدَيْ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-14" onclick="toggleFav(14)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">السبت</div>
+          <div class="example-box">
+            <div class="example-en en"> "We relax at home on Saturday."</div>
+            <div class="example-ar">نسترخي في المنزل يوم السبت.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(14, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(14, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(14, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-15" data-id="15" data-lesson="days" data-cat="كلمات الوقت والأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#15 • كلمات الوقت والأسبوع</div>
+              <div class="word-title en">Today</div>
+              <div class="ipa">
+                <span class="pos en">noun / adv</span>
+                <span class="en ipa-val" id="ipa-15">/təˈdeɪ/</span>
+                <span class="ar-pron-val" id="pron-15">• تَدَيْ</span>
+              </div>
+              <div class="silent-note">💡 لا يُسبق بحرف الجر on (نقول today مباشرة)</div>
+            </div>
+            <button class="fav-btn" id="fav-15" onclick="toggleFav(15)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">اليوم</div>
+          <div class="example-box">
+            <div class="example-en en"> "Today is a sunny day."</div>
+            <div class="example-ar">اليوم يوم مشمس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(15, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(15, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(15, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-16" data-id="16" data-lesson="days" data-cat="كلمات الوقت والأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#16 • كلمات الوقت والأسبوع</div>
+              <div class="word-title en">Yesterday</div>
+              <div class="ipa">
+                <span class="pos en">noun / adv</span>
+                <span class="en ipa-val" id="ipa-16">/ˈjes.tɚ.deɪ/</span>
+                <span class="ar-pron-val" id="pron-16">• يِسْتَرْدَيْ</span>
+              </div>
+              <div class="silent-note">💡 يُستخدم مع الزمن الماضي (Past Simple)</div>
+            </div>
+            <button class="fav-btn" id="fav-16" onclick="toggleFav(16)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أمس</div>
+          <div class="example-box">
+            <div class="example-en en"> "I went to the park yesterday."</div>
+            <div class="example-ar">ذهبتُ إلى الحديقة أمس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(16, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(16, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(16, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-17" data-id="17" data-lesson="days" data-cat="كلمات الوقت والأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#17 • كلمات الوقت والأسبوع</div>
+              <div class="word-title en">Tomorrow</div>
+              <div class="ipa">
+                <span class="pos en">noun / adv</span>
+                <span class="en ipa-val" id="ipa-17">/təˈmɑːr.oʊ/</span>
+                <span class="ar-pron-val" id="pron-17">• تَمَارُو</span>
+              </div>
+              <div class="silent-note">💡 انتبه للإملاء: حرف m واحد وحرفا r (t-o-m-o-r-r-o-w)</div>
+            </div>
+            <button class="fav-btn" id="fav-17" onclick="toggleFav(17)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غدًا</div>
+          <div class="example-box">
+            <div class="example-en en"> "We have a test tomorrow."</div>
+            <div class="example-ar">لدينا اختبار غدًا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(17, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(17, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(17, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-18" data-id="18" data-lesson="days" data-cat="كلمات الوقت والأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#18 • كلمات الوقت والأسبوع</div>
+              <div class="word-title en">Week</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-18">/wiːk/</span>
+                <span class="ar-pron-val" id="pron-18">• وِيك</span>
+              </div>
+              <div class="silent-note">💡 نفس نطق weak (ضعيف) مع اختلاف الكتابة والمعنى</div>
+            </div>
+            <button class="fav-btn" id="fav-18" onclick="toggleFav(18)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أسبوع</div>
+          <div class="example-box">
+            <div class="example-en en"> "There are seven days in a week."</div>
+            <div class="example-ar">يوجد سبعة أيام في الأسبوع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(18, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(18, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(18, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-19" data-id="19" data-lesson="days" data-cat="كلمات الوقت والأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#19 • كلمات الوقت والأسبوع</div>
+              <div class="word-title en">Weekend</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-19">/ˈwiːk.end/</span>
+                <span class="ar-pron-val" id="pron-19">• وِيكْإِنْد</span>
+              </div>
+              <div class="silent-note">💡 في الأمريكية: on the weekend • في البريطانية: at the weekend</div>
+            </div>
+            <button class="fav-btn" id="fav-19" onclick="toggleFav(19)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نهاية الأسبوع</div>
+          <div class="example-box">
+            <div class="example-en en"> "What do you do on the weekend?"</div>
+            <div class="example-ar">ماذا تفعل في عطلة نهاية الأسبوع؟</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(19, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(19, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(19, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-20" data-id="20" data-lesson="days" data-cat="أسئلة أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#20 • أسئلة أيام الأسبوع</div>
+              <div class="word-title en">What day is it today?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-20">/wɑːt deɪ ɪz ɪt təˈdeɪ/</span>
+                <span class="ar-pron-val" id="pron-20">• وَات دَيْ إِز إِت تَدَيْ؟</span>
+              </div>
+              <div class="silent-note">💡 تصح الإجابة بـ Today is Sunday أو It&#x27;s Sunday</div>
+            </div>
+            <button class="fav-btn" id="fav-20" onclick="toggleFav(20)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ما هو اليوم؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Today is Sunday."</div>
+            <div class="example-ar">اليوم هو الأحد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(20, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(20, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(20, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-21" data-id="21" data-lesson="days" data-cat="أسئلة أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#21 • أسئلة أيام الأسبوع</div>
+              <div class="word-title en">What day comes after Monday?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-21">/wɑːt deɪ kʌmz ˈæf.tɚ ˈmʌn.deɪ/</span>
+                <span class="ar-pron-val" id="pron-21">• وَات دَيْ كَمْز آفْتَر مَنْدَيْ؟</span>
+              </div>
+              <div class="silent-note">💡 after تعني «بعد»</div>
+            </div>
+            <button class="fav-btn" id="fav-21" onclick="toggleFav(21)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ما اليوم الذي يأتي بعد الاثنين؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Tuesday comes after Monday."</div>
+            <div class="example-ar">الثلاثاء يأتي بعد الاثنين.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(21, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(21, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(21, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-22" data-id="22" data-lesson="days" data-cat="أسئلة أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#22 • أسئلة أيام الأسبوع</div>
+              <div class="word-title en">What day comes before Friday?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-22">/wɑːt deɪ kʌmz bɪˈfɔːr ˈfraɪ.deɪ/</span>
+                <span class="ar-pron-val" id="pron-22">• وَات دَيْ كَمْز بِفُور فْرَايْدَيْ؟</span>
+              </div>
+              <div class="silent-note">💡 before تعني «قبل»</div>
+            </div>
+            <button class="fav-btn" id="fav-22" onclick="toggleFav(22)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ما اليوم الذي يأتي قبل الجمعة؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Thursday comes before Friday."</div>
+            <div class="example-ar">الخميس يأتي قبل الجمعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(22, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(22, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(22, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-23" data-id="23" data-lesson="days" data-cat="أسئلة أيام الأسبوع">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#23 • أسئلة أيام الأسبوع</div>
+              <div class="word-title en">How many days are there in a week?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-23">/haʊ ˈmen.i deɪz ɑːr ðer ɪn ə wiːk/</span>
+                <span class="ar-pron-val" id="pron-23">• هَاوْ مِنِي دَيْز آر ذِير إِن أَ وِيك؟</span>
+              </div>
+              <div class="silent-note">💡 للإجابة الكاملة: There are seven days in a week</div>
+            </div>
+            <button class="fav-btn" id="fav-23" onclick="toggleFav(23)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كم عدد الأيام في الأسبوع؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Seven days."</div>
+            <div class="example-ar">سبعة أيام.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(23, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(23, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(23, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-24" data-id="24" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#24 • أشهر السنة</div>
+              <div class="word-title en">January</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-24">/ˈdʒæn.ju.er.i/</span>
+                <span class="ar-pron-val" id="pron-24">• جَانْيُويرِي</span>
+              </div>
+              <div class="silent-note">💡 تبدأ الأشهر دائمًا بحرف كبير وتسبقها أداة الجر in (in January)</div>
+            </div>
+            <button class="fav-btn" id="fav-24" onclick="toggleFav(24)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يناير</div>
+          <div class="example-box">
+            <div class="example-en en"> "January is the first month of the year."</div>
+            <div class="example-ar">يناير هو الشهر الأول في السنة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(24, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(24, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(24, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-25" data-id="25" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#25 • أشهر السنة</div>
+              <div class="word-title en">February</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-25">/ˈfeb.ruː.er.i/</span>
+                <span class="ar-pron-val" id="pron-25">• فِبْرُويرِي</span>
+              </div>
+              <div class="silent-note">💡 يُقبل في النطق الأمريكي الشائع أيضًا /ˈfeb.ju.er.i/ (بإبدال r الأولى بـ y)</div>
+            </div>
+            <button class="fav-btn" id="fav-25" onclick="toggleFav(25)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">فبراير</div>
+          <div class="example-box">
+            <div class="example-en en"> "February is the shortest month."</div>
+            <div class="example-ar">فبراير هو أقصر شهر في السنة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(25, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(25, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(25, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-26" data-id="26" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#26 • أشهر السنة</div>
+              <div class="word-title en">March</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-26">/mɑːrtʃ/</span>
+                <span class="ar-pron-val" id="pron-26">• مَارْتْش</span>
+              </div>
+              <div class="silent-note">💡 ch تُنطق /tʃ/ (تش)</div>
+            </div>
+            <button class="fav-btn" id="fav-26" onclick="toggleFav(26)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مارس</div>
+          <div class="example-box">
+            <div class="example-en en"> "Spring begins in March."</div>
+            <div class="example-ar">يبدأ فصل الربيع في شهر مارس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(26, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(26, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(26, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-27" data-id="27" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#27 • أشهر السنة</div>
+              <div class="word-title en">April</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-27">/ˈeɪ.prəl/</span>
+                <span class="ar-pron-val" id="pron-27">• إَيْبْرُل</span>
+              </div>
+              <div class="silent-note">💡 تبدأ بصوت طويل /eɪ/ وليس /æ/</div>
+            </div>
+            <button class="fav-btn" id="fav-27" onclick="toggleFav(27)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أبريل</div>
+          <div class="example-box">
+            <div class="example-en en"> "The weather is mild in April."</div>
+            <div class="example-ar">الطقس معتدل في شهر أبريل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(27, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(27, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(27, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-28" data-id="28" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#28 • أشهر السنة</div>
+              <div class="word-title en">May</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-28">/meɪ/</span>
+                <span class="ar-pron-val" id="pron-28">• مَيْ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-28" onclick="toggleFav(28)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مايو</div>
+          <div class="example-box">
+            <div class="example-en en"> "My birthday is in May."</div>
+            <div class="example-ar">يوم ميلادي في شهر مايو.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(28, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(28, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(28, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-29" data-id="29" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#29 • أشهر السنة</div>
+              <div class="word-title en">June</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-29">/dʒuːn/</span>
+                <span class="ar-pron-val" id="pron-29">• جُون</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-29" onclick="toggleFav(29)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يونيو</div>
+          <div class="example-box">
+            <div class="example-en en"> "Summer vacation starts in June."</div>
+            <div class="example-ar">تبدأ إجازة الصيف في شهر يونيو.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(29, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(29, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(29, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-30" data-id="30" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#30 • أشهر السنة</div>
+              <div class="word-title en">July</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-30">/dʒʊˈlaɪ/</span>
+                <span class="ar-pron-val" id="pron-30">• جُلَاي</span>
+              </div>
+              <div class="silent-note">💡 النبرة الصوتية على المقطع الثاني (ju-LY)</div>
+            </div>
+            <button class="fav-btn" id="fav-30" onclick="toggleFav(30)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يوليو</div>
+          <div class="example-box">
+            <div class="example-en en"> "July is usually very warm."</div>
+            <div class="example-ar">شهر يوليو دافئ جدًا في العادة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(30, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(30, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(30, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-31" data-id="31" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#31 • أشهر السنة</div>
+              <div class="word-title en">August</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-31">/ˈɑː.ɡəst/</span>
+                <span class="ar-pron-val" id="pron-31">• آڠَسْت</span>
+              </div>
+              <div class="silent-note">💡 النبرة على المقطع الأول (AU-gust)</div>
+            </div>
+            <button class="fav-btn" id="fav-31" onclick="toggleFav(31)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أغسطس</div>
+          <div class="example-box">
+            <div class="example-en en"> "We travel in August."</div>
+            <div class="example-ar">نسافر في شهر أغسطس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(31, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(31, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(31, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-32" data-id="32" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#32 • أشهر السنة</div>
+              <div class="word-title en">September</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-32">/sepˈtem.bɚ/</span>
+                <span class="ar-pron-val" id="pron-32">• سِبْتِمْبَر</span>
+              </div>
+              <div class="silent-note">💡 النبرة على المقطع الثاني (sep-TEM-ber)</div>
+            </div>
+            <button class="fav-btn" id="fav-32" onclick="toggleFav(32)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سبتمبر</div>
+          <div class="example-box">
+            <div class="example-en en"> "New classes begin in September."</div>
+            <div class="example-ar">تبدأ الفصول الجديدة في سبتمبر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(32, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(32, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(32, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-33" data-id="33" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#33 • أشهر السنة</div>
+              <div class="word-title en">October</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-33">/ɑːkˈtoʊ.bɚ/</span>
+                <span class="ar-pron-val" id="pron-33">• آكْتُوبَر</span>
+              </div>
+              <div class="silent-note">💡 النبرة على المقطع الثاني (oc-TO-ber)</div>
+            </div>
+            <button class="fav-btn" id="fav-33" onclick="toggleFav(33)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أكتوبر</div>
+          <div class="example-box">
+            <div class="example-en en"> "The evenings get cooler in October."</div>
+            <div class="example-ar">تبرد الأمسيات في شهر أكتوبر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(33, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(33, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(33, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-34" data-id="34" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#34 • أشهر السنة</div>
+              <div class="word-title en">November</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-34">/noʊˈvem.bɚ/</span>
+                <span class="ar-pron-val" id="pron-34">• نُوڤِمْبَر</span>
+              </div>
+              <div class="silent-note">💡 النبرة على المقطع الثاني (no-VEM-ber)</div>
+            </div>
+            <button class="fav-btn" id="fav-34" onclick="toggleFav(34)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نوفمبر</div>
+          <div class="example-box">
+            <div class="example-en en"> "It often rains in November."</div>
+            <div class="example-ar">تمطر غالبًا في شهر نوفمبر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(34, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(34, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(34, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-35" data-id="35" data-lesson="months" data-cat="أشهر السنة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#35 • أشهر السنة</div>
+              <div class="word-title en">December</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-35">/dɪˈsem.bɚ/</span>
+                <span class="ar-pron-val" id="pron-35">• دِسِمْبَر</span>
+              </div>
+              <div class="silent-note">💡 النبرة على المقطع الثاني (de-CEM-ber)</div>
+            </div>
+            <button class="fav-btn" id="fav-35" onclick="toggleFav(35)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ديسمبر</div>
+          <div class="example-box">
+            <div class="example-en en"> "December is the last month of the year."</div>
+            <div class="example-ar">ديسمبر هو آخر شهر في السنة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(35, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(35, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(35, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-36" data-id="36" data-lesson="months" data-cat="أسئلة الأشهر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#36 • أسئلة الأشهر</div>
+              <div class="word-title en">How many months are there in a year?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-36">/haʊ ˈmen.i mʌnθs ɑːr ðer ɪn ə jɪr/</span>
+                <span class="ar-pron-val" id="pron-36">• هَاوْ مِنِي مَنْثْس آر ذِير إِن أَ يِير؟</span>
+              </div>
+              <div class="silent-note">💡 انتبه لنطق months (/mʌnθs/) بصوت «ث» متبوعًا بـ «س»</div>
+            </div>
+            <button class="fav-btn" id="fav-36" onclick="toggleFav(36)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كم عدد الأشهر في السنة؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Twelve months."</div>
+            <div class="example-ar">اثنا عشر شهرًا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(36, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(36, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(36, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-37" data-id="37" data-lesson="months" data-cat="أسئلة الأشهر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#37 • أسئلة الأشهر</div>
+              <div class="word-title en">When is your birthday?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-37">/wen ɪz jʊr ˈbɝːθ.deɪ/</span>
+                <span class="ar-pron-val" id="pron-37">• وِن إِز يُور بِيرْثْدَيْ؟</span>
+              </div>
+              <div class="silent-note">💡 نستخدم in قبل اسم الشهر وحده (in May)، وon قبل التاريخ الكامل (on May 5th)</div>
+            </div>
+            <button class="fav-btn" id="fav-37" onclick="toggleFav(37)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متى يوم ميلادك؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "My birthday is in May."</div>
+            <div class="example-ar">يوم ميلادي في شهر مايو.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(37, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(37, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(37, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-38" data-id="38" data-lesson="routine" data-cat="أوقات اليوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#38 • أوقات اليوم</div>
+              <div class="word-title en">Morning</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-38">/ˈmɔːr.nɪŋ/</span>
+                <span class="ar-pron-val" id="pron-38">• مُورْنِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 يُستخدم مع حرف الجر in: in the morning</div>
+            </div>
+            <button class="fav-btn" id="fav-38" onclick="toggleFav(38)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">صباح</div>
+          <div class="example-box">
+            <div class="example-en en"> "I drink coffee in the morning."</div>
+            <div class="example-ar">أشرب القهوة في الصباح.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(38, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(38, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(38, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-39" data-id="39" data-lesson="routine" data-cat="أوقات اليوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#39 • أوقات اليوم</div>
+              <div class="word-title en">Afternoon</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-39">/ˌæf.tɚˈnuːn/</span>
+                <span class="ar-pron-val" id="pron-39">• آفْتَرْنُون</span>
+              </div>
+              <div class="silent-note">💡 النبرة الرئيسية على المقطع الأخير (noon) • in the afternoon</div>
+            </div>
+            <button class="fav-btn" id="fav-39" onclick="toggleFav(39)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بعد الظهر</div>
+          <div class="example-box">
+            <div class="example-en en"> "We study in the afternoon."</div>
+            <div class="example-ar">نذاكر بعد الظهر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(39, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(39, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(39, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-40" data-id="40" data-lesson="routine" data-cat="أوقات اليوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#40 • أوقات اليوم</div>
+              <div class="word-title en">Evening</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-40">/ˈiːv.nɪŋ/</span>
+                <span class="ar-pron-val" id="pron-40">• إِيڤْنِنْڠ</span>
+              </div>
+              <div class="silent-note">💡 حرف e الأوسط صامت؛ تُنطق من مقطعين فقط (إِيڤْ-نِنْڠ) • in the evening</div>
+            </div>
+            <button class="fav-btn" id="fav-40" onclick="toggleFav(40)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مساء</div>
+          <div class="example-box">
+            <div class="example-en en"> "They watch a movie in the evening."</div>
+            <div class="example-ar">يشاهدون فيلمًا في المساء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(40, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(40, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(40, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-41" data-id="41" data-lesson="routine" data-cat="أوقات اليوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#41 • أوقات اليوم</div>
+              <div class="word-title en">Night</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-41">/naɪt/</span>
+                <span class="ar-pron-val" id="pron-41">• نَايْت</span>
+              </div>
+              <div class="silent-note">💡 الحرفان gh صامتان • يُستخدم مع at: at night (وليس in the night)</div>
+            </div>
+            <button class="fav-btn" id="fav-41" onclick="toggleFav(41)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ليل</div>
+          <div class="example-box">
+            <div class="example-en en"> "The stars shine at night."</div>
+            <div class="example-ar">تتألق النجوم في الليل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(41, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(41, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(41, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-42" data-id="42" data-lesson="routine" data-cat="أوقات اليوم">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#42 • أوقات اليوم</div>
+              <div class="word-title en">Day</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-42">/deɪ/</span>
+                <span class="ar-pron-val" id="pron-42">• دَيْ</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-42" onclick="toggleFav(42)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نهار / يوم</div>
+          <div class="example-box">
+            <div class="example-en en"> "Have a great day!"</div>
+            <div class="example-ar">أتمنى لك يومًا رائعًا!</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(42, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(42, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(42, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-43" data-id="43" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#43 • الروتين اليومي</div>
+              <div class="word-title en">Wake up</div>
+              <div class="ipa">
+                <span class="pos en">phrasal verb</span>
+                <span class="en ipa-val" id="ipa-43">/weɪk ʌp/</span>
+                <span class="ar-pron-val" id="pron-43">• وَيْك أَب</span>
+              </div>
+              <div class="silent-note">💡 Wake up تعني فتح العينين والاستيقاظ من النوم (قبل مغادرة السرير)</div>
+            </div>
+            <button class="fav-btn" id="fav-43" onclick="toggleFav(43)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يستيقظ</div>
+          <div class="example-box">
+            <div class="example-en en"> "I wake up at six o&#x27;clock."</div>
+            <div class="example-ar">أستيقظ الساعة السادسة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(43, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(43, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(43, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-44" data-id="44" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#44 • الروتين اليومي</div>
+              <div class="word-title en">Get up</div>
+              <div class="ipa">
+                <span class="pos en">phrasal verb</span>
+                <span class="en ipa-val" id="ipa-44">/ɡet ʌp/</span>
+                <span class="ar-pron-val" id="pron-44">• ڠِت أَب</span>
+              </div>
+              <div class="silent-note">💡 Get up تعني النهوض فعليًا ومغادرة السرير (بعد wake up)</div>
+            </div>
+            <button class="fav-btn" id="fav-44" onclick="toggleFav(44)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ينهض (من السرير)</div>
+          <div class="example-box">
+            <div class="example-en en"> "I wake up at six and get up at six fifteen."</div>
+            <div class="example-ar">أستيقظ الساعة السادسة وأنهض السادسة والربع.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(44, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(44, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(44, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-45" data-id="45" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#45 • الروتين اليومي</div>
+              <div class="word-title en">Wash my face</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-45">/wɑːʃ maɪ feɪs/</span>
+                <span class="ar-pron-val" id="pron-45">• وَاش مَاي فَيْس</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-45" onclick="toggleFav(45)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أغسل وجهي</div>
+          <div class="example-box">
+            <div class="example-en en"> "I wash my face with cool water."</div>
+            <div class="example-ar">أغسل وجهي بماء بارد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(45, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(45, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(45, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-46" data-id="46" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#46 • الروتين اليومي</div>
+              <div class="word-title en">Brush my teeth</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-46">/brʌʃ maɪ tiːθ/</span>
+                <span class="ar-pron-val" id="pron-46">• بْرَش مَاي تِيث</span>
+              </div>
+              <div class="silent-note">💡 teeth جمع شاذ لكلمة tooth (سنّ) وتنتهي بصوت «ث» /θ/</div>
+            </div>
+            <button class="fav-btn" id="fav-46" onclick="toggleFav(46)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أفرش أسناني</div>
+          <div class="example-box">
+            <div class="example-en en"> "I brush my teeth twice a day."</div>
+            <div class="example-ar">أفرش أسناني مرتين يوميًا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(46, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(46, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(46, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-47" data-id="47" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#47 • الروتين اليومي</div>
+              <div class="word-title en">Get dressed</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-47">/ɡet drest/</span>
+                <span class="ar-pron-val" id="pron-47">• ڠِت دْرِسْت</span>
+              </div>
+              <div class="silent-note">💡 لاحقة -ed في dressed تُنطق /t/ وليست /ɪd/ (دْرِسْت بمقطع واحد)</div>
+            </div>
+            <button class="fav-btn" id="fav-47" onclick="toggleFav(47)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أرتدي ملابسي</div>
+          <div class="example-box">
+            <div class="example-en en"> "I get dressed quickly before school."</div>
+            <div class="example-ar">أرتدي ملابسي بسرعة قبل المدرسة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(47, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(47, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(47, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-48" data-id="48" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#48 • الروتين اليومي</div>
+              <div class="word-title en">Have breakfast</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-48">/hæv ˈbrek.fəst/</span>
+                <span class="ar-pron-val" id="pron-48">• هَاڤ بْرِكْفَسْت</span>
+              </div>
+              <div class="silent-note">💡 انتبه: breakfast تُنطق /ˈbrek.fəst/ بكسرة قصيرة وليس /breɪk/ مثل break</div>
+            </div>
+            <button class="fav-btn" id="fav-48" onclick="toggleFav(48)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أتناول الفطور</div>
+          <div class="example-box">
+            <div class="example-en en"> "We have breakfast together at seven."</div>
+            <div class="example-ar">نتناول الفطور معًا الساعة السابعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(48, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(48, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(48, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-49" data-id="49" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#49 • الروتين اليومي</div>
+              <div class="word-title en">Go to school</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-49">/ɡoʊ tuː skuːl/</span>
+                <span class="ar-pron-val" id="pron-49">• ڠُو تُو سْكُول</span>
+              </div>
+              <div class="silent-note">💡 تُقال بدون the عند الذهاب للدراسة (go to school) • ch تُنطق /k/</div>
+            </div>
+            <button class="fav-btn" id="fav-49" onclick="toggleFav(49)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أذهب للمدرسة</div>
+          <div class="example-box">
+            <div class="example-en en"> "The children go to school by bus."</div>
+            <div class="example-ar">يذهب الأطفال إلى المدرسة بالحافلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(49, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(49, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(49, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-50" data-id="50" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#50 • الروتين اليومي</div>
+              <div class="word-title en">Go home</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-50">/ɡoʊ hoʊm/</span>
+                <span class="ar-pron-val" id="pron-50">• ڠُو هُوم</span>
+              </div>
+              <div class="silent-note">💡 مهم: لا نضع to قبل home (نقول go home وليس go to home)</div>
+            </div>
+            <button class="fav-btn" id="fav-50" onclick="toggleFav(50)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أذهب للمنزل</div>
+          <div class="example-box">
+            <div class="example-en en"> "I go home at two o&#x27;clock."</div>
+            <div class="example-ar">أعود إلى المنزل الساعة الثانية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(50, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(50, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(50, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-51" data-id="51" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#51 • الروتين اليومي</div>
+              <div class="word-title en">Do my homework</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-51">/duː maɪ ˈhoʊm.wɝːk/</span>
+                <span class="ar-pron-val" id="pron-51">• دُو مَاي هُومْوِيرْك</span>
+              </div>
+              <div class="silent-note">💡 homework اسم غير معدود (لا يُجمع ولا يُسبق بـ a) ويأخذ الفعل do</div>
+            </div>
+            <button class="fav-btn" id="fav-51" onclick="toggleFav(51)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أؤدي واجباتي</div>
+          <div class="example-box">
+            <div class="example-en en"> "I do my homework after lunch."</div>
+            <div class="example-ar">أؤدي واجباتي بعد الغداء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(51, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(51, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(51, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-52" data-id="52" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#52 • الروتين اليومي</div>
+              <div class="word-title en">Take a shower</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-52">/teɪk ə ˈʃaʊ.ɚ/</span>
+                <span class="ar-pron-val" id="pron-52">• تَيْك أَ شَاوَر</span>
+              </div>
+              <div class="silent-note">💡 شائعة في الأمريكية (Take a shower) • وفي البريطانية تُستخدم أيضًا Have a shower</div>
+            </div>
+            <button class="fav-btn" id="fav-52" onclick="toggleFav(52)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أستحم</div>
+          <div class="example-box">
+            <div class="example-en en"> "I take a warm shower in the evening."</div>
+            <div class="example-ar">أستحم بماء دافئ في المساء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(52, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(52, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(52, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-53" data-id="53" data-lesson="routine" data-cat="الروتين اليومي">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#53 • الروتين اليومي</div>
+              <div class="word-title en">Go to bed</div>
+              <div class="ipa">
+                <span class="pos en">phrase</span>
+                <span class="en ipa-val" id="ipa-53">/ɡoʊ tuː bed/</span>
+                <span class="ar-pron-val" id="pron-53">• ڠُو تُو بِد</span>
+              </div>
+              <div class="silent-note">💡 تُقال بدون the عند الذهاب للنوم (go to bed)</div>
+            </div>
+            <button class="fav-btn" id="fav-53" onclick="toggleFav(53)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أذهب للنوم</div>
+          <div class="example-box">
+            <div class="example-en en"> "I go to bed early on school nights."</div>
+            <div class="example-ar">أذهب للنوم مبكرًا في ليالي الدراسة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(53, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(53, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(53, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-54" data-id="54" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#54 • الفضاء والسماء</div>
+              <div class="word-title en">Sun</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-54">/sʌn/</span>
+                <span class="ar-pron-val" id="pron-54">• سَن</span>
+              </div>
+              <div class="silent-note">💡 نفس نطق son (ابن) مع اختلاف الكتابة • تُسبق غالبًا بـ the (the sun)</div>
+            </div>
+            <button class="fav-btn" id="fav-54" onclick="toggleFav(54)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">شمس</div>
+          <div class="example-box">
+            <div class="example-en en"> "The sun rises in the east."</div>
+            <div class="example-ar">تشرق الشمس من الشرق.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(54, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(54, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(54, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-55" data-id="55" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#55 • الفضاء والسماء</div>
+              <div class="word-title en">Moon</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-55">/muːn/</span>
+                <span class="ar-pron-val" id="pron-55">• مُون</span>
+              </div>
+              <div class="silent-note">💡 تُسبق بـ the عند الحديث عن قمر الأرض (the moon)</div>
+            </div>
+            <button class="fav-btn" id="fav-55" onclick="toggleFav(55)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قمر</div>
+          <div class="example-box">
+            <div class="example-en en"> "The moon looks bright tonight."</div>
+            <div class="example-ar">يبدو القمر ساطعًا الليلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(55, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(55, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(55, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-56" data-id="56" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#56 • الفضاء والسماء</div>
+              <div class="word-title en">Star</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-56">/stɑːr/</span>
+                <span class="ar-pron-val" id="pron-56">• سْتَار</span>
+              </div>
+              <div class="silent-note">💡 في البريطانية لا يُنطق حرف r في النهاية</div>
+            </div>
+            <button class="fav-btn" id="fav-56" onclick="toggleFav(56)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نجمة</div>
+          <div class="example-box">
+            <div class="example-en en"> "I saw a bright star in the sky."</div>
+            <div class="example-ar">رأيتُ نجمة لامعة في السماء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(56, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(56, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(56, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-57" data-id="57" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#57 • الفضاء والسماء</div>
+              <div class="word-title en">Sky</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-57">/skaɪ/</span>
+                <span class="ar-pron-val" id="pron-57">• سْكَاي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-57" onclick="toggleFav(57)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سماء</div>
+          <div class="example-box">
+            <div class="example-en en"> "The sky is clear and blue."</div>
+            <div class="example-ar">السماء صافية وزرقاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(57, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(57, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(57, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-58" data-id="58" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#58 • الفضاء والسماء</div>
+              <div class="word-title en">Earth</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-58">/ɝːθ/</span>
+                <span class="ar-pron-val" id="pron-58">• إِيرْث</span>
+              </div>
+              <div class="silent-note">💡 تنتهي بصوت «ث» /θ/ • عند إضافتها مع the تصبح /ðiː ɜːθ/</div>
+            </div>
+            <button class="fav-btn" id="fav-58" onclick="toggleFav(58)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">الأرض (كوكب الأرض)</div>
+          <div class="example-box">
+            <div class="example-en en"> "Earth moves around the sun."</div>
+            <div class="example-ar">تدور الأرض حول الشمس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(58, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(58, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(58, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-59" data-id="59" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#59 • الفضاء والسماء</div>
+              <div class="word-title en">Planet</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-59">/ˈplæn.ɪt/</span>
+                <span class="ar-pron-val" id="pron-59">• بْلَانِت</span>
+              </div>
+              <div class="silent-note">💡 لا تخلط بينها وبين plant (نبات)</div>
+            </div>
+            <button class="fav-btn" id="fav-59" onclick="toggleFav(59)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كوكب</div>
+          <div class="example-box">
+            <div class="example-en en"> "Mars is known as the red planet."</div>
+            <div class="example-ar">يُعرف المريخ بالكوكب الأحمر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(59, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(59, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(59, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-60" data-id="60" data-lesson="nature" data-cat="الفضاء والسماء">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#60 • الفضاء والسماء</div>
+              <div class="word-title en">Space</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-60">/speɪs/</span>
+                <span class="ar-pron-val" id="pron-60">• سْبَيْس</span>
+              </div>
+              <div class="silent-note">💡 بمعنى الفضاء الخارجي تُستخدم بدون the (in space)</div>
+            </div>
+            <button class="fav-btn" id="fav-60" onclick="toggleFav(60)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">فضاء</div>
+          <div class="example-box">
+            <div class="example-en en"> "Astronauts travel into space."</div>
+            <div class="example-ar">يسافر روّاد الفضاء إلى الفضاء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(60, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(60, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(60, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-61" data-id="61" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#61 • النباتات</div>
+              <div class="word-title en">Tree</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-61">/triː/</span>
+                <span class="ar-pron-val" id="pron-61">• تْرِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-61" onclick="toggleFav(61)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">شجرة</div>
+          <div class="example-box">
+            <div class="example-en en"> "We sat under a big tree."</div>
+            <div class="example-ar">جلسنا تحت شجرة كبيرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(61, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(61, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(61, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-62" data-id="62" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#62 • النباتات</div>
+              <div class="word-title en">Flower</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-62">/ˈflaʊ.ɚ/</span>
+                <span class="ar-pron-val" id="pron-62">• فْلَاوَر</span>
+              </div>
+              <div class="silent-note">💡 نفس نطق flour (دقيق/طحين) تمامًا</div>
+            </div>
+            <button class="fav-btn" id="fav-62" onclick="toggleFav(62)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">زهرة</div>
+          <div class="example-box">
+            <div class="example-en en"> "This flower smells wonderful."</div>
+            <div class="example-ar">رائحة هذه الزهرة رائعة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(62, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(62, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(62, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-63" data-id="63" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#63 • النباتات</div>
+              <div class="word-title en">Plant</div>
+              <div class="ipa">
+                <span class="pos en">noun / verb</span>
+                <span class="en ipa-val" id="ipa-63">/plænt/</span>
+                <span class="ar-pron-val" id="pron-63">• بْلَانْت</span>
+              </div>
+              <div class="silent-note">💡 كاسم تعني «نبات»، وكفعل تعني «يزرع»</div>
+            </div>
+            <button class="fav-btn" id="fav-63" onclick="toggleFav(63)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نبات / يزرع</div>
+          <div class="example-box">
+            <div class="example-en en"> "Every plant needs water and sunlight."</div>
+            <div class="example-ar">كل نبات يحتاج إلى الماء وضوء الشمس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(63, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(63, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(63, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-64" data-id="64" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#64 • النباتات</div>
+              <div class="word-title en">Leaf</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-64">/liːf/</span>
+                <span class="ar-pron-val" id="pron-64">• لِيف</span>
+              </div>
+              <div class="silent-note">💡 مفرد (ورقة واحدة) • عند الجمع تُقلب f إلى ves فتصبح leaves</div>
+            </div>
+            <button class="fav-btn" id="fav-64" onclick="toggleFav(64)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ورقة شجر</div>
+          <div class="example-box">
+            <div class="example-en en"> "A green leaf fell on the grass."</div>
+            <div class="example-ar">سقطت ورقة شجر خضراء على العشب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(64, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(64, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(64, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-65" data-id="65" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#65 • النباتات</div>
+              <div class="word-title en">Leaves</div>
+              <div class="ipa">
+                <span class="pos en">noun (plural)</span>
+                <span class="en ipa-val" id="ipa-65">/liːvz/</span>
+                <span class="ar-pron-val" id="pron-65">• لِيڤْز</span>
+              </div>
+              <div class="silent-note">💡 جمع شاذ لكلمة leaf • لاحظ صوت /v/ ثم /z/</div>
+            </div>
+            <button class="fav-btn" id="fav-65" onclick="toggleFav(65)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">أوراق الشجر</div>
+          <div class="example-box">
+            <div class="example-en en"> "The tree has many green leaves."</div>
+            <div class="example-ar">للشجرة أوراق خضراء كثيرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(65, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(65, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(65, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-66" data-id="66" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#66 • النباتات</div>
+              <div class="word-title en">Root</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-66">/ruːt/</span>
+                <span class="ar-pron-val" id="pron-66">• رُوت</span>
+              </div>
+              <div class="silent-note">💡 الجمع: roots (جذور)</div>
+            </div>
+            <button class="fav-btn" id="fav-66" onclick="toggleFav(66)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جذر</div>
+          <div class="example-box">
+            <div class="example-en en"> "The roots absorb water from the soil."</div>
+            <div class="example-ar">تمتص الجذور الماء من التربة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(66, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(66, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(66, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-67" data-id="67" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#67 • النباتات</div>
+              <div class="word-title en">Stem</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-67">/stem/</span>
+                <span class="ar-pron-val" id="pron-67">• سْتِم</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-67" onclick="toggleFav(67)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">ساق النبات</div>
+          <div class="example-box">
+            <div class="example-en en"> "The stem holds up the flower."</div>
+            <div class="example-ar">تحمل ساق النبات الزهرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(67, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(67, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(67, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-68" data-id="68" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#68 • النباتات</div>
+              <div class="word-title en">Seed</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-68">/siːd/</span>
+                <span class="ar-pron-val" id="pron-68">• سِيد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-68" onclick="toggleFav(68)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بذرة</div>
+          <div class="example-box">
+            <div class="example-en en"> "A tall tree grows from a tiny seed."</div>
+            <div class="example-ar">تنمو الشجرة العالية من بذرة صغيرة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(68, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(68, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(68, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-69" data-id="69" data-lesson="nature" data-cat="النباتات">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#69 • النباتات</div>
+              <div class="word-title en">Grass</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-69">/ɡræs/</span>
+                <span class="ar-pron-val" id="pron-69">• ڠْرَاس</span>
+              </div>
+              <div class="silent-note">💡 اسم غير معدود (لا يُجمع بـ s)</div>
+            </div>
+            <button class="fav-btn" id="fav-69" onclick="toggleFav(69)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">عشب</div>
+          <div class="example-box">
+            <div class="example-en en"> "The kids played on the green grass."</div>
+            <div class="example-ar">لعب الأطفال على العشب الأخضر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(69, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(69, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(69, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-70" data-id="70" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#70 • التضاريس والبيئة</div>
+              <div class="word-title en">Soil</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-70">/sɔɪl/</span>
+                <span class="ar-pron-val" id="pron-70">• سُويْل</span>
+              </div>
+              <div class="silent-note">💡 اسم غير معدود في الغالب • التربة الصالحة للزراعة</div>
+            </div>
+            <button class="fav-btn" id="fav-70" onclick="toggleFav(70)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">تربة</div>
+          <div class="example-box">
+            <div class="example-en en"> "Put the seed in rich soil."</div>
+            <div class="example-ar">ضع البذرة في تربة خصبة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(70, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(70, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(70, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-71" data-id="71" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#71 • التضاريس والبيئة</div>
+              <div class="word-title en">Sand</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-71">/sænd/</span>
+                <span class="ar-pron-val" id="pron-71">• سَانْد</span>
+              </div>
+              <div class="silent-note">💡 اسم غير معدود (لا يُجمع بـ s)</div>
+            </div>
+            <button class="fav-btn" id="fav-71" onclick="toggleFav(71)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">رمل</div>
+          <div class="example-box">
+            <div class="example-en en"> "The desert is covered with golden sand."</div>
+            <div class="example-ar">الصحراء مغطاة بالرمال الذهبية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(71, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(71, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(71, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-72" data-id="72" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#72 • التضاريس والبيئة</div>
+              <div class="word-title en">Rock</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-72">/rɑːk/</span>
+                <span class="ar-pron-val" id="pron-72">• رَاك</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-72" onclick="toggleFav(72)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">صخرة / حجر كبير</div>
+          <div class="example-box">
+            <div class="example-en en"> "He sat on a large rock near the river."</div>
+            <div class="example-ar">جلس على صخرة كبيرة قرب النهر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(72, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(72, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(72, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-73" data-id="73" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#73 • التضاريس والبيئة</div>
+              <div class="word-title en">Mountain</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-73">/ˈmaʊn.tən/</span>
+                <span class="ar-pron-val" id="pron-73">• مَاوْنْتِن</span>
+              </div>
+              <div class="silent-note">💡 المقطع الثاني مخفّف (tɪn / tən) وليس «تَين»</div>
+            </div>
+            <button class="fav-btn" id="fav-73" onclick="toggleFav(73)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جبل</div>
+          <div class="example-box">
+            <div class="example-en en"> "Snow covered the top of the mountain."</div>
+            <div class="example-ar">غطّى الثلج قمة الجبل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(73, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(73, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(73, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-74" data-id="74" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#74 • التضاريس والبيئة</div>
+              <div class="word-title en">River</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-74">/ˈrɪv.ɚ/</span>
+                <span class="ar-pron-val" id="pron-74">• رِڤَر</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-74" onclick="toggleFav(74)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نهر</div>
+          <div class="example-box">
+            <div class="example-en en"> "The river flows toward the sea."</div>
+            <div class="example-ar">يجري النهر باتجاه البحر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(74, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(74, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(74, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-75" data-id="75" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#75 • التضاريس والبيئة</div>
+              <div class="word-title en">Sea</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-75">/siː/</span>
+                <span class="ar-pron-val" id="pron-75">• سِي</span>
+              </div>
+              <div class="silent-note">💡 نفس نطق الفعل see (يرى)</div>
+            </div>
+            <button class="fav-btn" id="fav-75" onclick="toggleFav(75)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">بحر</div>
+          <div class="example-box">
+            <div class="example-en en"> "We love swimming in the sea."</div>
+            <div class="example-ar">نحب السباحة في البحر.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(75, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(75, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(75, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-76" data-id="76" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#76 • التضاريس والبيئة</div>
+              <div class="word-title en">Forest</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-76">/ˈfɔːr.ɪst/</span>
+                <span class="ar-pron-val" id="pron-76">• فُورِسْت</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-76" onclick="toggleFav(76)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غابة</div>
+          <div class="example-box">
+            <div class="example-en en"> "Many wild animals live in the forest."</div>
+            <div class="example-ar">تعيش حيوانات برية كثيرة في الغابة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(76, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(76, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(76, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-77" data-id="77" data-lesson="nature" data-cat="التضاريس والبيئة">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#77 • التضاريس والبيئة</div>
+              <div class="word-title en">Desert</div>
+              <div class="ipa">
+                <span class="pos en">noun</span>
+                <span class="en ipa-val" id="ipa-77">/ˈdez.ɚt/</span>
+                <span class="ar-pron-val" id="pron-77">• دِزَرْت</span>
+              </div>
+              <div class="silent-note">💡 مهم: desert (صحراء، s واحدة) النبرة أولًا /ˈdez.ɚt/ • أما dessert (حلوى، ss) النبرة ثانيًا /dɪˈzɝːt/</div>
+            </div>
+            <button class="fav-btn" id="fav-77" onclick="toggleFav(77)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">صحراء</div>
+          <div class="example-box">
+            <div class="example-en en"> "Camels can walk for days in the desert."</div>
+            <div class="example-ar">تستطيع الإبل السير لأيام في الصحراء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(77, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(77, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(77, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-78" data-id="78" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#78 • المشاعر</div>
+              <div class="word-title en">Happy</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-78">/ˈhæp.i/</span>
+                <span class="ar-pron-val" id="pron-78">• هَابِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-78" onclick="toggleFav(78)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">سعيد</div>
+          <div class="example-box">
+            <div class="example-en en"> "I feel very happy today."</div>
+            <div class="example-ar">أشعر بسعادة كبيرة اليوم.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(78, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(78, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(78, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-79" data-id="79" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#79 • المشاعر</div>
+              <div class="word-title en">Sad</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-79">/sæd/</span>
+                <span class="ar-pron-val" id="pron-79">• سَاد</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-79" onclick="toggleFav(79)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">حزين</div>
+          <div class="example-box">
+            <div class="example-en en"> "He felt sad when his friend moved away."</div>
+            <div class="example-ar">شعر بالحزن عندما انتقل صديقه.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(79, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(79, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(79, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-80" data-id="80" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#80 • المشاعر</div>
+              <div class="word-title en">Angry</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-80">/ˈæŋ.ɡri/</span>
+                <span class="ar-pron-val" id="pron-80">• أَنْڠْرِي</span>
+              </div>
+              <div class="silent-note">💡 حرف الجر الشائع مع الأشخاص: angry with • مع الأشياء: angry about</div>
+            </div>
+            <button class="fav-btn" id="fav-80" onclick="toggleFav(80)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">غاضب</div>
+          <div class="example-box">
+            <div class="example-en en"> "Take a deep breath when you feel angry."</div>
+            <div class="example-ar">خذ نفسًا عميقًا عندما تشعر بالغضب.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(80, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(80, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(80, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-81" data-id="81" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#81 • المشاعر</div>
+              <div class="word-title en">Scared</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-81">/skerd/</span>
+                <span class="ar-pron-val" id="pron-81">• سْكِيرْد</span>
+              </div>
+              <div class="silent-note">💡 مقطع واحد فقط • تُستخدم مع of (scared of the dark) ويمكن وضعها قبل الاسم</div>
+            </div>
+            <button class="fav-btn" id="fav-81" onclick="toggleFav(81)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خائف</div>
+          <div class="example-box">
+            <div class="example-en en"> "The little boy was scared of the thunder."</div>
+            <div class="example-ar">كان الولد الصغير خائفًا من الرعد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(81, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(81, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(81, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-82" data-id="82" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#82 • المشاعر</div>
+              <div class="word-title en">Afraid</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-82">/əˈfreɪd/</span>
+                <span class="ar-pron-val" id="pron-82">• أَفْرَيْد</span>
+              </div>
+              <div class="silent-note">💡 تأتي بعد الفعل (be/feel afraid of...) ولا توضع عادةً قبل الاسم مباشرة</div>
+            </div>
+            <button class="fav-btn" id="fav-82" onclick="toggleFav(82)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خائف</div>
+          <div class="example-box">
+            <div class="example-en en"> "Don&#x27;t be afraid to ask questions."</div>
+            <div class="example-ar">لا تخف من طرح الأسئلة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(82, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(82, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(82, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-83" data-id="83" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#83 • المشاعر</div>
+              <div class="word-title en">Excited</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-83">/ɪkˈsaɪ.t̬ɪd/</span>
+                <span class="ar-pron-val" id="pron-83">• إِكْسَايْتِد</span>
+              </div>
+              <div class="silent-note">💡 excited لشعور الشخص (متحمّس) • exciting لوصف الشيء (مُثير / مشوّق)</div>
+            </div>
+            <button class="fav-btn" id="fav-83" onclick="toggleFav(83)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متحمّس</div>
+          <div class="example-box">
+            <div class="example-en en"> "She is excited about the school trip."</div>
+            <div class="example-ar">هي متحمّسة بشأن الرحلة المدرسية.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(83, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(83, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(83, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-84" data-id="84" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#84 • المشاعر</div>
+              <div class="word-title en">Tired</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-84">/taɪrd/</span>
+                <span class="ar-pron-val" id="pron-84">• تَايَرْد</span>
+              </div>
+              <div class="silent-note">💡 tired لوصف الشخص (مُتعَب) • tiring لوصف العمل (مُتعِب)</div>
+            </div>
+            <button class="fav-btn" id="fav-84" onclick="toggleFav(84)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مُتعَب</div>
+          <div class="example-box">
+            <div class="example-en en"> "I am tired after a long day."</div>
+            <div class="example-ar">أنا متعب بعد يوم طويل.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(84, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(84, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(84, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-85" data-id="85" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#85 • المشاعر</div>
+              <div class="word-title en">Sleepy</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-85">/ˈsliː.pi/</span>
+                <span class="ar-pron-val" id="pron-85">• سْلِيبِي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-85" onclick="toggleFav(85)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">نعسان</div>
+          <div class="example-box">
+            <div class="example-en en"> "The baby is getting sleepy."</div>
+            <div class="example-ar">بدأ الطفل يشعر بالنعاس.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(85, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(85, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(85, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-86" data-id="86" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#86 • المشاعر</div>
+              <div class="word-title en">Hungry</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-86">/ˈhʌŋ.ɡri/</span>
+                <span class="ar-pron-val" id="pron-86">• هَنْڠْرِي</span>
+              </div>
+              <div class="silent-note">💡 فرّق في النطق بين hungry (جائع /ˈhʌŋ.ɡri/) وangry (غاضب /ˈæŋ.ɡri/)</div>
+            </div>
+            <button class="fav-btn" id="fav-86" onclick="toggleFav(86)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">جائع</div>
+          <div class="example-box">
+            <div class="example-en en"> "I am hungry; let&#x27;s have lunch."</div>
+            <div class="example-ar">أنا جائع؛ لنَتناول الغداء.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(86, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(86, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(86, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-87" data-id="87" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#87 • المشاعر</div>
+              <div class="word-title en">Thirsty</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-87">/ˈθɝː.sti/</span>
+                <span class="ar-pron-val" id="pron-87">• ثِيرْسْتِي</span>
+              </div>
+              <div class="silent-note">💡 تبدأ بصوت «ث» /θ/</div>
+            </div>
+            <button class="fav-btn" id="fav-87" onclick="toggleFav(87)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">عطشان</div>
+          <div class="example-box">
+            <div class="example-en en"> "I am thirsty; may I have some water?"</div>
+            <div class="example-ar">أنا عطشان؛ هل يمكنني الحصول على بعض الماء؟</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(87, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(87, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(87, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-88" data-id="88" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#88 • المشاعر</div>
+              <div class="word-title en">Sick</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-88">/sɪk/</span>
+                <span class="ar-pron-val" id="pron-88">• سِك</span>
+              </div>
+              <div class="silent-note">💡 في الأمريكية تعني مريض عمومًا • وفي البريطانية غالبًا تعني يشعر بالغثيان (وill للمريض)</div>
+            </div>
+            <button class="fav-btn" id="fav-88" onclick="toggleFav(88)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">مريض</div>
+          <div class="example-box">
+            <div class="example-en en"> "He stayed home because he felt sick."</div>
+            <div class="example-ar">بقي في المنزل لأنه شعر بالمرض.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(88, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(88, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(88, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-89" data-id="89" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#89 • المشاعر</div>
+              <div class="word-title en">Surprised</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-89">/sɚˈpraɪzd/</span>
+                <span class="ar-pron-val" id="pron-89">• سَرْبْرَايْزْد</span>
+              </div>
+              <div class="silent-note">💡 حرف r الأول لا يُنطق في البريطانية • و-ed تُنطق /d/</div>
+            </div>
+            <button class="fav-btn" id="fav-89" onclick="toggleFav(89)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">متفاجئ</div>
+          <div class="example-box">
+            <div class="example-en en"> "She was surprised by the birthday gift."</div>
+            <div class="example-ar">تفاجأتْ بهدية يوم الميلاد.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(89, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(89, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(89, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-90" data-id="90" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#90 • المشاعر</div>
+              <div class="word-title en">Bored</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-90">/bɔːrd/</span>
+                <span class="ar-pron-val" id="pron-90">• بُورْد</span>
+              </div>
+              <div class="silent-note">💡 مقطع واحد فقط • bored للشخص (يشعر بالملل) • boring للشيء (مُملّ)</div>
+            </div>
+            <button class="fav-btn" id="fav-90" onclick="toggleFav(90)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">يشعر بالملل</div>
+          <div class="example-box">
+            <div class="example-en en"> "I get bored when I have nothing to do."</div>
+            <div class="example-ar">أشعر بالملل حين لا يكون لديّ ما أفعله.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(90, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(90, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(90, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-91" data-id="91" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#91 • المشاعر</div>
+              <div class="word-title en">Shy</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-91">/ʃaɪ/</span>
+                <span class="ar-pron-val" id="pron-91">• شَاي</span>
+              </div>
+              
+            </div>
+            <button class="fav-btn" id="fav-91" onclick="toggleFav(91)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">خجول</div>
+          <div class="example-box">
+            <div class="example-en en"> "The new student is a little shy."</div>
+            <div class="example-ar">الطالب الجديد خجول قليلًا.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(91, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(91, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(91, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card" id="card-92" data-id="92" data-lesson="feelings" data-cat="المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#92 • المشاعر</div>
+              <div class="word-title en">Worried</div>
+              <div class="ipa">
+                <span class="pos en">adj</span>
+                <span class="en ipa-val" id="ipa-92">/ˈwɝː.id/</span>
+                <span class="ar-pron-val" id="pron-92">• وِيرِيد</span>
+              </div>
+              <div class="silent-note">💡 انتبه: لا تُنطق بواو مضمومة مثل war، بل /ˈwɝː.id/ أمريكي و/ˈwʌr.id/ بريطاني • حرف الجر: worried about</div>
+            </div>
+            <button class="fav-btn" id="fav-92" onclick="toggleFav(92)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">قَلِق</div>
+          <div class="example-box">
+            <div class="example-en en"> "Don&#x27;t be worried about the exam."</div>
+            <div class="example-ar">لا تقلق بشأن الامتحان.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(92, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(92, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(92, 'example')">🔊 المثال</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-93" data-id="93" data-lesson="feelings" data-cat="أسئلة المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#93 • أسئلة المشاعر</div>
+              <div class="word-title en">How do you feel?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-93">/haʊ duː juː fiːl/</span>
+                <span class="ar-pron-val" id="pron-93">• هَاوْ دُو يُو فِيل؟</span>
+              </div>
+              <div class="silent-note">💡 تصح الإجابة بـ I feel happy أو I am happy</div>
+            </div>
+            <button class="fav-btn" id="fav-93" onclick="toggleFav(93)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">كيف تشعر؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "I feel happy."</div>
+            <div class="example-ar">أشعر بالسعادة.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(93, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(93, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(93, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-94" data-id="94" data-lesson="feelings" data-cat="أسئلة المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#94 • أسئلة المشاعر</div>
+              <div class="word-title en">Are you sad?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-94">/ɑːr juː sæd/</span>
+                <span class="ar-pron-val" id="pron-94">• آر يُو سَاد؟</span>
+              </div>
+              <div class="silent-note">💡 إجابة مختصرة صحيحة: Yes, I am / No, I&#x27;m not</div>
+            </div>
+            <button class="fav-btn" id="fav-94" onclick="toggleFav(94)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">هل أنت حزين؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "No, I&#x27;m not."</div>
+            <div class="example-ar">لا، لستُ كذلك.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(94, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(94, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(94, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+
+      <div class="card qa-card" id="card-95" data-id="95" data-lesson="feelings" data-cat="أسئلة المشاعر">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="word-num">#95 • أسئلة المشاعر</div>
+              <div class="word-title en">Is she angry?</div>
+              <div class="ipa">
+                <span class="pos en">Q&amp;A</span>
+                <span class="en ipa-val" id="ipa-95">/ɪz ʃiː ˈæŋ.ɡri/</span>
+                <span class="ar-pron-val" id="pron-95">• إِز شِي أَنْڠْرِي؟</span>
+              </div>
+              <div class="silent-note">💡 في الإثبات المختصر لا نختصر she is إلى she&#x27;s؛ نقول Yes, she is كاملة</div>
+            </div>
+            <button class="fav-btn" id="fav-95" onclick="toggleFav(95)" title="حفظ في المفضلة">★</button>
+          </div>
+          <div class="ar-meaning">هل هي غاضبة؟</div>
+          <div class="example-box">
+            <div class="example-en en">💬 الإجابة: "Yes, she is."</div>
+            <div class="example-ar">نعم، هي كذلك.</div>
+          </div>
+        </div>
+        <div class="audio-actions">
+          <button class="audio-btn slow" onclick="speakById(95, 'slow')">🐢 بطيء</button>
+          <button class="audio-btn" onclick="speakById(95, 'normal')">⚡ عادي</button>
+          <button class="audio-btn" onclick="speakById(95, 'example')">💬 الإجابة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    النطق والرموز الصوتية (IPA) مدقّقة وفق قاموسي <b>Cambridge Dictionary</b> و<b>Oxford Learner's Dictionaries</b> — يدعم التبديل المباشر بين النطق الأمريكي والبريطاني.
+  </footer>
+
+  <script>
+    const vocab = [{"id": 1, "lesson": "seasons", "cat": "فصول السنة", "word": "Spring", "pos": "noun", "ipaUS": "/sprɪŋ/", "ipaUK": "/sprɪŋ/", "arUS": "سْبْرِنْڠ", "arUK": "سْبْرِنْڠ", "note": "نطق ng كصوت أنفي واحد /ŋ/ دون إظهار «ج» قوية في النهاية", "ar": "الربيع", "exEn": "Flowers bloom in spring.", "exAr": "تتفتح الأزهار في فصل الربيع.", "isQA": false}, {"id": 2, "lesson": "seasons", "cat": "فصول السنة", "word": "Summer", "pos": "noun", "ipaUS": "/ˈsʌm.ɚ/", "ipaUK": "/ˈsʌm.ə/", "arUS": "سَمَر", "arUK": "سَمَ", "note": "حرف u يُنطق قصيرًا ومفتوحًا قليلًا /ʌ/ مثل cup", "ar": "الصيف", "exEn": "It is very hot in summer.", "exAr": "الجو حار جدًا في فصل الصيف.", "isQA": false}, {"id": 3, "lesson": "seasons", "cat": "فصول السنة", "word": "Autumn / Fall", "pos": "noun", "ipaUS": "/ˈɑː.t̬əm/ • /fɔːl/", "ipaUK": "/ˈɔː.təm/ • /fɔːl/", "arUS": "آتَم / فُول", "arUK": "أُوتَم / فُول", "note": "Autumn شائعة في البريطانية وحرف n الأخير صامت • Fall شائعة في الأمريكية", "ar": "الخريف", "exEn": "Leaves change color in autumn.", "exAr": "تتغيّر ألوان الأوراق في فصل الخريف.", "isQA": false}, {"id": 4, "lesson": "seasons", "cat": "فصول السنة", "word": "Winter", "pos": "noun", "ipaUS": "/ˈwɪn.t̬ɚ/", "ipaUK": "/ˈwɪn.tə/", "arUS": "وِنْتَر", "arUK": "وِنْتَ", "note": "في البريطانية لا يُنطق حرف r في النهاية", "ar": "الشتاء", "exEn": "I wear a warm coat in winter.", "exAr": "أرتدي معطفًا دافئًا في فصل الشتاء.", "isQA": false}, {"id": 5, "lesson": "seasons", "cat": "أسئلة فصول السنة", "word": "How many seasons are there?", "pos": "Q&A", "ipaUS": "/haʊ ˈmen.i ˈsiː.zənz ɑːr ðer/", "ipaUK": "/haʊ ˈmen.i ˈsiː.zənz ɑː ðeə/", "arUS": "هَاوْ مِنِي سِيزَنْز آر ذِير؟", "arUK": "هَاوْ مِنِي سِيزَنْز آ ذِير؟", "note": "سؤال للعدد متبوع باسم جمع (seasons)", "ar": "كم عدد فصول السنة؟", "exEn": "There are four seasons.", "exAr": "هناك أربعة فصول.", "isQA": true}, {"id": 6, "lesson": "seasons", "cat": "أسئلة فصول السنة", "word": "What season is it?", "pos": "Q&A", "ipaUS": "/wɑːt ˈsiː.zən ɪz ɪt/", "ipaUK": "/wɒt ˈsiː.zən ɪz ɪt/", "arUS": "وَات سِيزَن إِز إِت؟", "arUK": "وُوت سِيزَن إِز إِت؟", "note": "نستخدم It's (اختصار It is) للحديث عن الفصل أو الطقس", "ar": "ما هو الفصل الآن؟", "exEn": "It's winter.", "exAr": "إنه فصل الشتاء.", "isQA": true}, {"id": 7, "lesson": "seasons", "cat": "أسئلة فصول السنة", "word": "What do you wear in winter?", "pos": "Q&A", "ipaUS": "/wɑːt duː juː wer ɪn ˈwɪn.t̬ɚ/", "ipaUK": "/wɒt duː juː weə ɪn ˈwɪn.tə/", "arUS": "وَات دُو يُو وِير إِن وِنْتَر؟", "arUK": "وُوت دُو يُو وِير إِن وِنْتَ؟", "note": "wear (/wer/ US • /weə/ UK) تعني يرتدي", "ar": "ماذا ترتدي في الشتاء؟", "exEn": "I wear a coat.", "exAr": "أرتدي معطفًا.", "isQA": true}, {"id": 8, "lesson": "days", "cat": "أيام الأسبوع", "word": "Sunday", "pos": "noun", "ipaUS": "/ˈsʌn.deɪ/", "ipaUK": "/ˈsʌn.deɪ/", "arUS": "سَنْدَيْ", "arUK": "سَنْدَيْ", "note": "تبدأ أيام الأسبوع دائمًا بحرف كبير (Capital) وتسبقها أداة الجر on", "ar": "الأحد", "exEn": "The school week starts on Sunday.", "exAr": "يبدأ الأسبوع الدراسي يوم الأحد.", "isQA": false}, {"id": 9, "lesson": "days", "cat": "أيام الأسبوع", "word": "Monday", "pos": "noun", "ipaUS": "/ˈmʌn.deɪ/", "ipaUK": "/ˈmʌn.deɪ/", "arUS": "مَنْدَيْ", "arUK": "مَنْدَيْ", "note": "حرف o يُنطق /ʌ/ (مثل فتحة قصيرة) وليس /ɒ/", "ar": "الاثنين", "exEn": "I have an English class on Monday.", "exAr": "لديّ حصة لغة إنجليزية يوم الاثنين.", "isQA": false}, {"id": 10, "lesson": "days", "cat": "أيام الأسبوع", "word": "Tuesday", "pos": "noun", "ipaUS": "/ˈtuːz.deɪ/", "ipaUK": "/ˈtjuːz.deɪ/", "arUS": "تُوزْدَيْ", "arUK": "تْيُوزْدَيْ", "note": "في البريطانية يُنطق /ˈtjuːz.deɪ/ (وأحيانًا /ˈtʃuːz.deɪ/)، وفي الأمريكية /ˈtuːz.deɪ/", "ar": "الثلاثاء", "exEn": "We visit our grandparents on Tuesday.", "exAr": "نزور أجدادنا يوم الثلاثاء.", "isQA": false}, {"id": 11, "lesson": "days", "cat": "أيام الأسبوع", "word": "Wednesday", "pos": "noun", "ipaUS": "/ˈwenz.deɪ/", "ipaUK": "/ˈwenz.deɪ/", "arUS": "وِنْزْدَيْ", "arUK": "وِنْزْدَيْ", "note": "حرف d الأول صامت تمامًا؛ تُنطق من مقطعين فقط (وينْزْدَيْ)", "ar": "الأربعاء", "exEn": "Wednesday is in the middle of the week.", "exAr": "الأربعاء في منتصف الأسبوع.", "isQA": false}, {"id": 12, "lesson": "days", "cat": "أيام الأسبوع", "word": "Thursday", "pos": "noun", "ipaUS": "/ˈθɝːz.deɪ/", "ipaUK": "/ˈθɜːz.deɪ/", "arUS": "ثِيرْزْدَيْ", "arUK": "ثِيرْزْدَيْ", "note": "الحرفان th يُنطقان «ث» /θ/ بطرف اللسان", "ar": "الخميس", "exEn": "Thursday comes before Friday.", "exAr": "يوم الخميس يأتي قبل يوم الجمعة.", "isQA": false}, {"id": 13, "lesson": "days", "cat": "أيام الأسبوع", "word": "Friday", "pos": "noun", "ipaUS": "/ˈfraɪ.deɪ/", "ipaUK": "/ˈfraɪ.deɪ/", "arUS": "فْرَايْدَيْ", "arUK": "فْرَايْدَيْ", "note": "", "ar": "الجمعة", "exEn": "We gather with family on Friday.", "exAr": "نجتمع مع العائلة يوم الجمعة.", "isQA": false}, {"id": 14, "lesson": "days", "cat": "أيام الأسبوع", "word": "Saturday", "pos": "noun", "ipaUS": "/ˈsæt̬.ɚ.deɪ/", "ipaUK": "/ˈsæt.ə.deɪ/", "arUS": "سَاتَرْدَيْ", "arUK": "سَاتَدَيْ", "note": "", "ar": "السبت", "exEn": "We relax at home on Saturday.", "exAr": "نسترخي في المنزل يوم السبت.", "isQA": false}, {"id": 15, "lesson": "days", "cat": "كلمات الوقت والأسبوع", "word": "Today", "pos": "noun / adv", "ipaUS": "/təˈdeɪ/", "ipaUK": "/təˈdeɪ/", "arUS": "تَدَيْ", "arUK": "تَدَيْ", "note": "لا يُسبق بحرف الجر on (نقول today مباشرة)", "ar": "اليوم", "exEn": "Today is a sunny day.", "exAr": "اليوم يوم مشمس.", "isQA": false}, {"id": 16, "lesson": "days", "cat": "كلمات الوقت والأسبوع", "word": "Yesterday", "pos": "noun / adv", "ipaUS": "/ˈjes.tɚ.deɪ/", "ipaUK": "/ˈjes.tə.deɪ/", "arUS": "يِسْتَرْدَيْ", "arUK": "يِسْتَدَيْ", "note": "يُستخدم مع الزمن الماضي (Past Simple)", "ar": "أمس", "exEn": "I went to the park yesterday.", "exAr": "ذهبتُ إلى الحديقة أمس.", "isQA": false}, {"id": 17, "lesson": "days", "cat": "كلمات الوقت والأسبوع", "word": "Tomorrow", "pos": "noun / adv", "ipaUS": "/təˈmɑːr.oʊ/", "ipaUK": "/təˈmɒr.əʊ/", "arUS": "تَمَارُو", "arUK": "تَمُورُو", "note": "انتبه للإملاء: حرف m واحد وحرفا r (t-o-m-o-r-r-o-w)", "ar": "غدًا", "exEn": "We have a test tomorrow.", "exAr": "لدينا اختبار غدًا.", "isQA": false}, {"id": 18, "lesson": "days", "cat": "كلمات الوقت والأسبوع", "word": "Week", "pos": "noun", "ipaUS": "/wiːk/", "ipaUK": "/wiːk/", "arUS": "وِيك", "arUK": "وِيك", "note": "نفس نطق weak (ضعيف) مع اختلاف الكتابة والمعنى", "ar": "أسبوع", "exEn": "There are seven days in a week.", "exAr": "يوجد سبعة أيام في الأسبوع.", "isQA": false}, {"id": 19, "lesson": "days", "cat": "كلمات الوقت والأسبوع", "word": "Weekend", "pos": "noun", "ipaUS": "/ˈwiːk.end/", "ipaUK": "/ˌwiːkˈend/", "arUS": "وِيكْإِنْد", "arUK": "وِيكْإِنْد", "note": "في الأمريكية: on the weekend • في البريطانية: at the weekend", "ar": "نهاية الأسبوع", "exEn": "What do you do on the weekend?", "exAr": "ماذا تفعل في عطلة نهاية الأسبوع؟", "isQA": false}, {"id": 20, "lesson": "days", "cat": "أسئلة أيام الأسبوع", "word": "What day is it today?", "pos": "Q&A", "ipaUS": "/wɑːt deɪ ɪz ɪt təˈdeɪ/", "ipaUK": "/wɒt deɪ ɪz ɪt təˈdeɪ/", "arUS": "وَات دَيْ إِز إِت تَدَيْ؟", "arUK": "وُوت دَيْ إِز إِت تَدَيْ؟", "note": "تصح الإجابة بـ Today is Sunday أو It's Sunday", "ar": "ما هو اليوم؟", "exEn": "Today is Sunday.", "exAr": "اليوم هو الأحد.", "isQA": true}, {"id": 21, "lesson": "days", "cat": "أسئلة أيام الأسبوع", "word": "What day comes after Monday?", "pos": "Q&A", "ipaUS": "/wɑːt deɪ kʌmz ˈæf.tɚ ˈmʌn.deɪ/", "ipaUK": "/wɒt deɪ kʌmz ˈɑːf.tə ˈmʌn.deɪ/", "arUS": "وَات دَيْ كَمْز آفْتَر مَنْدَيْ؟", "arUK": "وُوت دَيْ كَمْز آفْتَ مَنْدَيْ؟", "note": "after تعني «بعد»", "ar": "ما اليوم الذي يأتي بعد الاثنين؟", "exEn": "Tuesday comes after Monday.", "exAr": "الثلاثاء يأتي بعد الاثنين.", "isQA": true}, {"id": 22, "lesson": "days", "cat": "أسئلة أيام الأسبوع", "word": "What day comes before Friday?", "pos": "Q&A", "ipaUS": "/wɑːt deɪ kʌmz bɪˈfɔːr ˈfraɪ.deɪ/", "ipaUK": "/wɒt deɪ kʌmz bɪˈfɔː ˈfraɪ.deɪ/", "arUS": "وَات دَيْ كَمْز بِفُور فْرَايْدَيْ؟", "arUK": "وُوت دَيْ كَمْز بِفُو فْرَايْدَيْ؟", "note": "before تعني «قبل»", "ar": "ما اليوم الذي يأتي قبل الجمعة؟", "exEn": "Thursday comes before Friday.", "exAr": "الخميس يأتي قبل الجمعة.", "isQA": true}, {"id": 23, "lesson": "days", "cat": "أسئلة أيام الأسبوع", "word": "How many days are there in a week?", "pos": "Q&A", "ipaUS": "/haʊ ˈmen.i deɪz ɑːr ðer ɪn ə wiːk/", "ipaUK": "/haʊ ˈmen.i deɪz ɑː ðeə ɪn ə wiːk/", "arUS": "هَاوْ مِنِي دَيْز آر ذِير إِن أَ وِيك؟", "arUK": "هَاوْ مِنِي دَيْز آ ذِير إِن أَ وِيك؟", "note": "للإجابة الكاملة: There are seven days in a week", "ar": "كم عدد الأيام في الأسبوع؟", "exEn": "Seven days.", "exAr": "سبعة أيام.", "isQA": true}, {"id": 24, "lesson": "months", "cat": "أشهر السنة", "word": "January", "pos": "noun", "ipaUS": "/ˈdʒæn.ju.er.i/", "ipaUK": "/ˈdʒæn.ju.ə.ri/", "arUS": "جَانْيُويرِي", "arUK": "جَانْيُورِي", "note": "تبدأ الأشهر دائمًا بحرف كبير وتسبقها أداة الجر in (in January)", "ar": "يناير", "exEn": "January is the first month of the year.", "exAr": "يناير هو الشهر الأول في السنة.", "isQA": false}, {"id": 25, "lesson": "months", "cat": "أشهر السنة", "word": "February", "pos": "noun", "ipaUS": "/ˈfeb.ruː.er.i/", "ipaUK": "/ˈfeb.ru.ər.i/", "arUS": "فِبْرُويرِي", "arUK": "فِبْرُورِي", "note": "يُقبل في النطق الأمريكي الشائع أيضًا /ˈfeb.ju.er.i/ (بإبدال r الأولى بـ y)", "ar": "فبراير", "exEn": "February is the shortest month.", "exAr": "فبراير هو أقصر شهر في السنة.", "isQA": false}, {"id": 26, "lesson": "months", "cat": "أشهر السنة", "word": "March", "pos": "noun", "ipaUS": "/mɑːrtʃ/", "ipaUK": "/mɑːtʃ/", "arUS": "مَارْتْش", "arUK": "مَاتْش", "note": "ch تُنطق /tʃ/ (تش)", "ar": "مارس", "exEn": "Spring begins in March.", "exAr": "يبدأ فصل الربيع في شهر مارس.", "isQA": false}, {"id": 27, "lesson": "months", "cat": "أشهر السنة", "word": "April", "pos": "noun", "ipaUS": "/ˈeɪ.prəl/", "ipaUK": "/ˈeɪ.prəl/", "arUS": "إَيْبْرُل", "arUK": "إَيْبْرُل", "note": "تبدأ بصوت طويل /eɪ/ وليس /æ/", "ar": "أبريل", "exEn": "The weather is mild in April.", "exAr": "الطقس معتدل في شهر أبريل.", "isQA": false}, {"id": 28, "lesson": "months", "cat": "أشهر السنة", "word": "May", "pos": "noun", "ipaUS": "/meɪ/", "ipaUK": "/meɪ/", "arUS": "مَيْ", "arUK": "مَيْ", "note": "", "ar": "مايو", "exEn": "My birthday is in May.", "exAr": "يوم ميلادي في شهر مايو.", "isQA": false}, {"id": 29, "lesson": "months", "cat": "أشهر السنة", "word": "June", "pos": "noun", "ipaUS": "/dʒuːn/", "ipaUK": "/dʒuːn/", "arUS": "جُون", "arUK": "جُون", "note": "", "ar": "يونيو", "exEn": "Summer vacation starts in June.", "exAr": "تبدأ إجازة الصيف في شهر يونيو.", "isQA": false}, {"id": 30, "lesson": "months", "cat": "أشهر السنة", "word": "July", "pos": "noun", "ipaUS": "/dʒʊˈlaɪ/", "ipaUK": "/dʒʊˈlaɪ/", "arUS": "جُلَاي", "arUK": "جُلَاي", "note": "النبرة الصوتية على المقطع الثاني (ju-LY)", "ar": "يوليو", "exEn": "July is usually very warm.", "exAr": "شهر يوليو دافئ جدًا في العادة.", "isQA": false}, {"id": 31, "lesson": "months", "cat": "أشهر السنة", "word": "August", "pos": "noun", "ipaUS": "/ˈɑː.ɡəst/", "ipaUK": "/ˈɔː.ɡəst/", "arUS": "آڠَسْت", "arUK": "أُوڠَسْت", "note": "النبرة على المقطع الأول (AU-gust)", "ar": "أغسطس", "exEn": "We travel in August.", "exAr": "نسافر في شهر أغسطس.", "isQA": false}, {"id": 32, "lesson": "months", "cat": "أشهر السنة", "word": "September", "pos": "noun", "ipaUS": "/sepˈtem.bɚ/", "ipaUK": "/sepˈtem.bə/", "arUS": "سِبْتِمْبَر", "arUK": "سِبْتِمْبَ", "note": "النبرة على المقطع الثاني (sep-TEM-ber)", "ar": "سبتمبر", "exEn": "New classes begin in September.", "exAr": "تبدأ الفصول الجديدة في سبتمبر.", "isQA": false}, {"id": 33, "lesson": "months", "cat": "أشهر السنة", "word": "October", "pos": "noun", "ipaUS": "/ɑːkˈtoʊ.bɚ/", "ipaUK": "/ɒkˈtəʊ.bə/", "arUS": "آكْتُوبَر", "arUK": "أُوكْتُوبَ", "note": "النبرة على المقطع الثاني (oc-TO-ber)", "ar": "أكتوبر", "exEn": "The evenings get cooler in October.", "exAr": "تبرد الأمسيات في شهر أكتوبر.", "isQA": false}, {"id": 34, "lesson": "months", "cat": "أشهر السنة", "word": "November", "pos": "noun", "ipaUS": "/noʊˈvem.bɚ/", "ipaUK": "/nəʊˈvem.bə/", "arUS": "نُوڤِمْبَر", "arUK": "نُوڤِمْبَ", "note": "النبرة على المقطع الثاني (no-VEM-ber)", "ar": "نوفمبر", "exEn": "It often rains in November.", "exAr": "تمطر غالبًا في شهر نوفمبر.", "isQA": false}, {"id": 35, "lesson": "months", "cat": "أشهر السنة", "word": "December", "pos": "noun", "ipaUS": "/dɪˈsem.bɚ/", "ipaUK": "/dɪˈsem.bə/", "arUS": "دِسِمْبَر", "arUK": "دِسِمْبَ", "note": "النبرة على المقطع الثاني (de-CEM-ber)", "ar": "ديسمبر", "exEn": "December is the last month of the year.", "exAr": "ديسمبر هو آخر شهر في السنة.", "isQA": false}, {"id": 36, "lesson": "months", "cat": "أسئلة الأشهر", "word": "How many months are there in a year?", "pos": "Q&A", "ipaUS": "/haʊ ˈmen.i mʌnθs ɑːr ðer ɪn ə jɪr/", "ipaUK": "/haʊ ˈmen.i mʌnθs ɑː ðeə ɪn ə jɪə/", "arUS": "هَاوْ مِنِي مَنْثْس آر ذِير إِن أَ يِير؟", "arUK": "هَاوْ مِنِي مَنْثْس آ ذِير إِن أَ يِير؟", "note": "انتبه لنطق months (/mʌnθs/) بصوت «ث» متبوعًا بـ «س»", "ar": "كم عدد الأشهر في السنة؟", "exEn": "Twelve months.", "exAr": "اثنا عشر شهرًا.", "isQA": true}, {"id": 37, "lesson": "months", "cat": "أسئلة الأشهر", "word": "When is your birthday?", "pos": "Q&A", "ipaUS": "/wen ɪz jʊr ˈbɝːθ.deɪ/", "ipaUK": "/wen ɪz jɔː ˈbɜːθ.deɪ/", "arUS": "وِن إِز يُور بِيرْثْدَيْ؟", "arUK": "وِن إِز يُو بِيرْثْدَيْ؟", "note": "نستخدم in قبل اسم الشهر وحده (in May)، وon قبل التاريخ الكامل (on May 5th)", "ar": "متى يوم ميلادك؟", "exEn": "My birthday is in May.", "exAr": "يوم ميلادي في شهر مايو.", "isQA": true}, {"id": 38, "lesson": "routine", "cat": "أوقات اليوم", "word": "Morning", "pos": "noun", "ipaUS": "/ˈmɔːr.nɪŋ/", "ipaUK": "/ˈmɔː.nɪŋ/", "arUS": "مُورْنِنْڠ", "arUK": "مُونِنْڠ", "note": "يُستخدم مع حرف الجر in: in the morning", "ar": "صباح", "exEn": "I drink coffee in the morning.", "exAr": "أشرب القهوة في الصباح.", "isQA": false}, {"id": 39, "lesson": "routine", "cat": "أوقات اليوم", "word": "Afternoon", "pos": "noun", "ipaUS": "/ˌæf.tɚˈnuːn/", "ipaUK": "/ˌɑːf.təˈnuːn/", "arUS": "آفْتَرْنُون", "arUK": "آفْتَنُون", "note": "النبرة الرئيسية على المقطع الأخير (noon) • in the afternoon", "ar": "بعد الظهر", "exEn": "We study in the afternoon.", "exAr": "نذاكر بعد الظهر.", "isQA": false}, {"id": 40, "lesson": "routine", "cat": "أوقات اليوم", "word": "Evening", "pos": "noun", "ipaUS": "/ˈiːv.nɪŋ/", "ipaUK": "/ˈiːv.nɪŋ/", "arUS": "إِيڤْنِنْڠ", "arUK": "إِيڤْنِنْڠ", "note": "حرف e الأوسط صامت؛ تُنطق من مقطعين فقط (إِيڤْ-نِنْڠ) • in the evening", "ar": "مساء", "exEn": "They watch a movie in the evening.", "exAr": "يشاهدون فيلمًا في المساء.", "isQA": false}, {"id": 41, "lesson": "routine", "cat": "أوقات اليوم", "word": "Night", "pos": "noun", "ipaUS": "/naɪt/", "ipaUK": "/naɪt/", "arUS": "نَايْت", "arUK": "نَايْت", "note": "الحرفان gh صامتان • يُستخدم مع at: at night (وليس in the night)", "ar": "ليل", "exEn": "The stars shine at night.", "exAr": "تتألق النجوم في الليل.", "isQA": false}, {"id": 42, "lesson": "routine", "cat": "أوقات اليوم", "word": "Day", "pos": "noun", "ipaUS": "/deɪ/", "ipaUK": "/deɪ/", "arUS": "دَيْ", "arUK": "دَيْ", "note": "", "ar": "نهار / يوم", "exEn": "Have a great day!", "exAr": "أتمنى لك يومًا رائعًا!", "isQA": false}, {"id": 43, "lesson": "routine", "cat": "الروتين اليومي", "word": "Wake up", "pos": "phrasal verb", "ipaUS": "/weɪk ʌp/", "ipaUK": "/weɪk ʌp/", "arUS": "وَيْك أَب", "arUK": "وَيْك أَب", "note": "Wake up تعني فتح العينين والاستيقاظ من النوم (قبل مغادرة السرير)", "ar": "يستيقظ", "exEn": "I wake up at six o'clock.", "exAr": "أستيقظ الساعة السادسة.", "isQA": false}, {"id": 44, "lesson": "routine", "cat": "الروتين اليومي", "word": "Get up", "pos": "phrasal verb", "ipaUS": "/ɡet ʌp/", "ipaUK": "/ɡet ʌp/", "arUS": "ڠِت أَب", "arUK": "ڠِت أَب", "note": "Get up تعني النهوض فعليًا ومغادرة السرير (بعد wake up)", "ar": "ينهض (من السرير)", "exEn": "I wake up at six and get up at six fifteen.", "exAr": "أستيقظ الساعة السادسة وأنهض السادسة والربع.", "isQA": false}, {"id": 45, "lesson": "routine", "cat": "الروتين اليومي", "word": "Wash my face", "pos": "phrase", "ipaUS": "/wɑːʃ maɪ feɪs/", "ipaUK": "/wɒʃ maɪ feɪs/", "arUS": "وَاش مَاي فَيْس", "arUK": "وُوش مَاي فَيْس", "note": "", "ar": "أغسل وجهي", "exEn": "I wash my face with cool water.", "exAr": "أغسل وجهي بماء بارد.", "isQA": false}, {"id": 46, "lesson": "routine", "cat": "الروتين اليومي", "word": "Brush my teeth", "pos": "phrase", "ipaUS": "/brʌʃ maɪ tiːθ/", "ipaUK": "/brʌʃ maɪ tiːθ/", "arUS": "بْرَش مَاي تِيث", "arUK": "بْرَش مَاي تِيث", "note": "teeth جمع شاذ لكلمة tooth (سنّ) وتنتهي بصوت «ث» /θ/", "ar": "أفرش أسناني", "exEn": "I brush my teeth twice a day.", "exAr": "أفرش أسناني مرتين يوميًا.", "isQA": false}, {"id": 47, "lesson": "routine", "cat": "الروتين اليومي", "word": "Get dressed", "pos": "phrase", "ipaUS": "/ɡet drest/", "ipaUK": "/ɡet drest/", "arUS": "ڠِت دْرِسْت", "arUK": "ڠِت دْرِسْت", "note": "لاحقة -ed في dressed تُنطق /t/ وليست /ɪd/ (دْرِسْت بمقطع واحد)", "ar": "أرتدي ملابسي", "exEn": "I get dressed quickly before school.", "exAr": "أرتدي ملابسي بسرعة قبل المدرسة.", "isQA": false}, {"id": 48, "lesson": "routine", "cat": "الروتين اليومي", "word": "Have breakfast", "pos": "phrase", "ipaUS": "/hæv ˈbrek.fəst/", "ipaUK": "/hæv ˈbrek.fəst/", "arUS": "هَاڤ بْرِكْفَسْت", "arUK": "هَاڤ بْرِكْفَسْت", "note": "انتبه: breakfast تُنطق /ˈbrek.fəst/ بكسرة قصيرة وليس /breɪk/ مثل break", "ar": "أتناول الفطور", "exEn": "We have breakfast together at seven.", "exAr": "نتناول الفطور معًا الساعة السابعة.", "isQA": false}, {"id": 49, "lesson": "routine", "cat": "الروتين اليومي", "word": "Go to school", "pos": "phrase", "ipaUS": "/ɡoʊ tuː skuːl/", "ipaUK": "/ɡəʊ tuː skuːl/", "arUS": "ڠُو تُو سْكُول", "arUK": "ڠُو تُو سْكُول", "note": "تُقال بدون the عند الذهاب للدراسة (go to school) • ch تُنطق /k/", "ar": "أذهب للمدرسة", "exEn": "The children go to school by bus.", "exAr": "يذهب الأطفال إلى المدرسة بالحافلة.", "isQA": false}, {"id": 50, "lesson": "routine", "cat": "الروتين اليومي", "word": "Go home", "pos": "phrase", "ipaUS": "/ɡoʊ hoʊm/", "ipaUK": "/ɡəʊ həʊm/", "arUS": "ڠُو هُوم", "arUK": "ڠُو هُوم", "note": "مهم: لا نضع to قبل home (نقول go home وليس go to home)", "ar": "أذهب للمنزل", "exEn": "I go home at two o'clock.", "exAr": "أعود إلى المنزل الساعة الثانية.", "isQA": false}, {"id": 51, "lesson": "routine", "cat": "الروتين اليومي", "word": "Do my homework", "pos": "phrase", "ipaUS": "/duː maɪ ˈhoʊm.wɝːk/", "ipaUK": "/duː maɪ ˈhəʊm.wɜːk/", "arUS": "دُو مَاي هُومْوِيرْك", "arUK": "دُو مَاي هُومْوِيرْك", "note": "homework اسم غير معدود (لا يُجمع ولا يُسبق بـ a) ويأخذ الفعل do", "ar": "أؤدي واجباتي", "exEn": "I do my homework after lunch.", "exAr": "أؤدي واجباتي بعد الغداء.", "isQA": false}, {"id": 52, "lesson": "routine", "cat": "الروتين اليومي", "word": "Take a shower", "pos": "phrase", "ipaUS": "/teɪk ə ˈʃaʊ.ɚ/", "ipaUK": "/teɪk ə ˈʃaʊ.ə/", "arUS": "تَيْك أَ شَاوَر", "arUK": "تَيْك أَ شَاوَ", "note": "شائعة في الأمريكية (Take a shower) • وفي البريطانية تُستخدم أيضًا Have a shower", "ar": "أستحم", "exEn": "I take a warm shower in the evening.", "exAr": "أستحم بماء دافئ في المساء.", "isQA": false}, {"id": 53, "lesson": "routine", "cat": "الروتين اليومي", "word": "Go to bed", "pos": "phrase", "ipaUS": "/ɡoʊ tuː bed/", "ipaUK": "/ɡəʊ tuː bed/", "arUS": "ڠُو تُو بِد", "arUK": "ڠُو تُو بِد", "note": "تُقال بدون the عند الذهاب للنوم (go to bed)", "ar": "أذهب للنوم", "exEn": "I go to bed early on school nights.", "exAr": "أذهب للنوم مبكرًا في ليالي الدراسة.", "isQA": false}, {"id": 54, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Sun", "pos": "noun", "ipaUS": "/sʌn/", "ipaUK": "/sʌn/", "arUS": "سَن", "arUK": "سَن", "note": "نفس نطق son (ابن) مع اختلاف الكتابة • تُسبق غالبًا بـ the (the sun)", "ar": "شمس", "exEn": "The sun rises in the east.", "exAr": "تشرق الشمس من الشرق.", "isQA": false}, {"id": 55, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Moon", "pos": "noun", "ipaUS": "/muːn/", "ipaUK": "/muːn/", "arUS": "مُون", "arUK": "مُون", "note": "تُسبق بـ the عند الحديث عن قمر الأرض (the moon)", "ar": "قمر", "exEn": "The moon looks bright tonight.", "exAr": "يبدو القمر ساطعًا الليلة.", "isQA": false}, {"id": 56, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Star", "pos": "noun", "ipaUS": "/stɑːr/", "ipaUK": "/stɑː/", "arUS": "سْتَار", "arUK": "سْتَا", "note": "في البريطانية لا يُنطق حرف r في النهاية", "ar": "نجمة", "exEn": "I saw a bright star in the sky.", "exAr": "رأيتُ نجمة لامعة في السماء.", "isQA": false}, {"id": 57, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Sky", "pos": "noun", "ipaUS": "/skaɪ/", "ipaUK": "/skaɪ/", "arUS": "سْكَاي", "arUK": "سْكَاي", "note": "", "ar": "سماء", "exEn": "The sky is clear and blue.", "exAr": "السماء صافية وزرقاء.", "isQA": false}, {"id": 58, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Earth", "pos": "noun", "ipaUS": "/ɝːθ/", "ipaUK": "/ɜːθ/", "arUS": "إِيرْث", "arUK": "إِيرْث", "note": "تنتهي بصوت «ث» /θ/ • عند إضافتها مع the تصبح /ðiː ɜːθ/", "ar": "الأرض (كوكب الأرض)", "exEn": "Earth moves around the sun.", "exAr": "تدور الأرض حول الشمس.", "isQA": false}, {"id": 59, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Planet", "pos": "noun", "ipaUS": "/ˈplæn.ɪt/", "ipaUK": "/ˈplæn.ɪt/", "arUS": "بْلَانِت", "arUK": "بْلَانِت", "note": "لا تخلط بينها وبين plant (نبات)", "ar": "كوكب", "exEn": "Mars is known as the red planet.", "exAr": "يُعرف المريخ بالكوكب الأحمر.", "isQA": false}, {"id": 60, "lesson": "nature", "cat": "الفضاء والسماء", "word": "Space", "pos": "noun", "ipaUS": "/speɪs/", "ipaUK": "/speɪs/", "arUS": "سْبَيْس", "arUK": "سْبَيْس", "note": "بمعنى الفضاء الخارجي تُستخدم بدون the (in space)", "ar": "فضاء", "exEn": "Astronauts travel into space.", "exAr": "يسافر روّاد الفضاء إلى الفضاء.", "isQA": false}, {"id": 61, "lesson": "nature", "cat": "النباتات", "word": "Tree", "pos": "noun", "ipaUS": "/triː/", "ipaUK": "/triː/", "arUS": "تْرِي", "arUK": "تْرِي", "note": "", "ar": "شجرة", "exEn": "We sat under a big tree.", "exAr": "جلسنا تحت شجرة كبيرة.", "isQA": false}, {"id": 62, "lesson": "nature", "cat": "النباتات", "word": "Flower", "pos": "noun", "ipaUS": "/ˈflaʊ.ɚ/", "ipaUK": "/ˈflaʊ.ə/", "arUS": "فْلَاوَر", "arUK": "فْلَاوَ", "note": "نفس نطق flour (دقيق/طحين) تمامًا", "ar": "زهرة", "exEn": "This flower smells wonderful.", "exAr": "رائحة هذه الزهرة رائعة.", "isQA": false}, {"id": 63, "lesson": "nature", "cat": "النباتات", "word": "Plant", "pos": "noun / verb", "ipaUS": "/plænt/", "ipaUK": "/plɑːnt/", "arUS": "بْلَانْت", "arUK": "بْلَانْت", "note": "كاسم تعني «نبات»، وكفعل تعني «يزرع»", "ar": "نبات / يزرع", "exEn": "Every plant needs water and sunlight.", "exAr": "كل نبات يحتاج إلى الماء وضوء الشمس.", "isQA": false}, {"id": 64, "lesson": "nature", "cat": "النباتات", "word": "Leaf", "pos": "noun", "ipaUS": "/liːf/", "ipaUK": "/liːf/", "arUS": "لِيف", "arUK": "لِيف", "note": "مفرد (ورقة واحدة) • عند الجمع تُقلب f إلى ves فتصبح leaves", "ar": "ورقة شجر", "exEn": "A green leaf fell on the grass.", "exAr": "سقطت ورقة شجر خضراء على العشب.", "isQA": false}, {"id": 65, "lesson": "nature", "cat": "النباتات", "word": "Leaves", "pos": "noun (plural)", "ipaUS": "/liːvz/", "ipaUK": "/liːvz/", "arUS": "لِيڤْز", "arUK": "لِيڤْز", "note": "جمع شاذ لكلمة leaf • لاحظ صوت /v/ ثم /z/", "ar": "أوراق الشجر", "exEn": "The tree has many green leaves.", "exAr": "للشجرة أوراق خضراء كثيرة.", "isQA": false}, {"id": 66, "lesson": "nature", "cat": "النباتات", "word": "Root", "pos": "noun", "ipaUS": "/ruːt/", "ipaUK": "/ruːt/", "arUS": "رُوت", "arUK": "رُوت", "note": "الجمع: roots (جذور)", "ar": "جذر", "exEn": "The roots absorb water from the soil.", "exAr": "تمتص الجذور الماء من التربة.", "isQA": false}, {"id": 67, "lesson": "nature", "cat": "النباتات", "word": "Stem", "pos": "noun", "ipaUS": "/stem/", "ipaUK": "/stem/", "arUS": "سْتِم", "arUK": "سْتِم", "note": "", "ar": "ساق النبات", "exEn": "The stem holds up the flower.", "exAr": "تحمل ساق النبات الزهرة.", "isQA": false}, {"id": 68, "lesson": "nature", "cat": "النباتات", "word": "Seed", "pos": "noun", "ipaUS": "/siːd/", "ipaUK": "/siːd/", "arUS": "سِيد", "arUK": "سِيد", "note": "", "ar": "بذرة", "exEn": "A tall tree grows from a tiny seed.", "exAr": "تنمو الشجرة العالية من بذرة صغيرة.", "isQA": false}, {"id": 69, "lesson": "nature", "cat": "النباتات", "word": "Grass", "pos": "noun", "ipaUS": "/ɡræs/", "ipaUK": "/ɡrɑːs/", "arUS": "ڠْرَاس", "arUK": "ڠْرَاس", "note": "اسم غير معدود (لا يُجمع بـ s)", "ar": "عشب", "exEn": "The kids played on the green grass.", "exAr": "لعب الأطفال على العشب الأخضر.", "isQA": false}, {"id": 70, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Soil", "pos": "noun", "ipaUS": "/sɔɪl/", "ipaUK": "/sɔɪl/", "arUS": "سُويْل", "arUK": "سُويْل", "note": "اسم غير معدود في الغالب • التربة الصالحة للزراعة", "ar": "تربة", "exEn": "Put the seed in rich soil.", "exAr": "ضع البذرة في تربة خصبة.", "isQA": false}, {"id": 71, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Sand", "pos": "noun", "ipaUS": "/sænd/", "ipaUK": "/sænd/", "arUS": "سَانْد", "arUK": "سَانْد", "note": "اسم غير معدود (لا يُجمع بـ s)", "ar": "رمل", "exEn": "The desert is covered with golden sand.", "exAr": "الصحراء مغطاة بالرمال الذهبية.", "isQA": false}, {"id": 72, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Rock", "pos": "noun", "ipaUS": "/rɑːk/", "ipaUK": "/rɒk/", "arUS": "رَاك", "arUK": "رُوك", "note": "", "ar": "صخرة / حجر كبير", "exEn": "He sat on a large rock near the river.", "exAr": "جلس على صخرة كبيرة قرب النهر.", "isQA": false}, {"id": 73, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Mountain", "pos": "noun", "ipaUS": "/ˈmaʊn.tən/", "ipaUK": "/ˈmaʊn.tɪn/", "arUS": "مَاوْنْتِن", "arUK": "مَاوْنْتِن", "note": "المقطع الثاني مخفّف (tɪn / tən) وليس «تَين»", "ar": "جبل", "exEn": "Snow covered the top of the mountain.", "exAr": "غطّى الثلج قمة الجبل.", "isQA": false}, {"id": 74, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "River", "pos": "noun", "ipaUS": "/ˈrɪv.ɚ/", "ipaUK": "/ˈrɪv.ə/", "arUS": "رِڤَر", "arUK": "رِڤَ", "note": "", "ar": "نهر", "exEn": "The river flows toward the sea.", "exAr": "يجري النهر باتجاه البحر.", "isQA": false}, {"id": 75, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Sea", "pos": "noun", "ipaUS": "/siː/", "ipaUK": "/siː/", "arUS": "سِي", "arUK": "سِي", "note": "نفس نطق الفعل see (يرى)", "ar": "بحر", "exEn": "We love swimming in the sea.", "exAr": "نحب السباحة في البحر.", "isQA": false}, {"id": 76, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Forest", "pos": "noun", "ipaUS": "/ˈfɔːr.ɪst/", "ipaUK": "/ˈfɒr.ɪst/", "arUS": "فُورِسْت", "arUK": "فُورِسْت", "note": "", "ar": "غابة", "exEn": "Many wild animals live in the forest.", "exAr": "تعيش حيوانات برية كثيرة في الغابة.", "isQA": false}, {"id": 77, "lesson": "nature", "cat": "التضاريس والبيئة", "word": "Desert", "pos": "noun", "ipaUS": "/ˈdez.ɚt/", "ipaUK": "/ˈdez.ət/", "arUS": "دِزَرْت", "arUK": "دِزَت", "note": "مهم: desert (صحراء، s واحدة) النبرة أولًا /ˈdez.ɚt/ • أما dessert (حلوى، ss) النبرة ثانيًا /dɪˈzɝːt/", "ar": "صحراء", "exEn": "Camels can walk for days in the desert.", "exAr": "تستطيع الإبل السير لأيام في الصحراء.", "isQA": false}, {"id": 78, "lesson": "feelings", "cat": "المشاعر", "word": "Happy", "pos": "adj", "ipaUS": "/ˈhæp.i/", "ipaUK": "/ˈhæp.i/", "arUS": "هَابِي", "arUK": "هَابِي", "note": "", "ar": "سعيد", "exEn": "I feel very happy today.", "exAr": "أشعر بسعادة كبيرة اليوم.", "isQA": false}, {"id": 79, "lesson": "feelings", "cat": "المشاعر", "word": "Sad", "pos": "adj", "ipaUS": "/sæd/", "ipaUK": "/sæd/", "arUS": "سَاد", "arUK": "سَاد", "note": "", "ar": "حزين", "exEn": "He felt sad when his friend moved away.", "exAr": "شعر بالحزن عندما انتقل صديقه.", "isQA": false}, {"id": 80, "lesson": "feelings", "cat": "المشاعر", "word": "Angry", "pos": "adj", "ipaUS": "/ˈæŋ.ɡri/", "ipaUK": "/ˈæŋ.ɡri/", "arUS": "أَنْڠْرِي", "arUK": "أَنْڠْرِي", "note": "حرف الجر الشائع مع الأشخاص: angry with • مع الأشياء: angry about", "ar": "غاضب", "exEn": "Take a deep breath when you feel angry.", "exAr": "خذ نفسًا عميقًا عندما تشعر بالغضب.", "isQA": false}, {"id": 81, "lesson": "feelings", "cat": "المشاعر", "word": "Scared", "pos": "adj", "ipaUS": "/skerd/", "ipaUK": "/skeəd/", "arUS": "سْكِيرْد", "arUK": "سْكِيرْد", "note": "مقطع واحد فقط • تُستخدم مع of (scared of the dark) ويمكن وضعها قبل الاسم", "ar": "خائف", "exEn": "The little boy was scared of the thunder.", "exAr": "كان الولد الصغير خائفًا من الرعد.", "isQA": false}, {"id": 82, "lesson": "feelings", "cat": "المشاعر", "word": "Afraid", "pos": "adj", "ipaUS": "/əˈfreɪd/", "ipaUK": "/əˈfreɪd/", "arUS": "أَفْرَيْد", "arUK": "أَفْرَيْد", "note": "تأتي بعد الفعل (be/feel afraid of...) ولا توضع عادةً قبل الاسم مباشرة", "ar": "خائف", "exEn": "Don't be afraid to ask questions.", "exAr": "لا تخف من طرح الأسئلة.", "isQA": false}, {"id": 83, "lesson": "feelings", "cat": "المشاعر", "word": "Excited", "pos": "adj", "ipaUS": "/ɪkˈsaɪ.t̬ɪd/", "ipaUK": "/ɪkˈsaɪ.tɪd/", "arUS": "إِكْسَايْتِد", "arUK": "إِكْسَايْتِد", "note": "excited لشعور الشخص (متحمّس) • exciting لوصف الشيء (مُثير / مشوّق)", "ar": "متحمّس", "exEn": "She is excited about the school trip.", "exAr": "هي متحمّسة بشأن الرحلة المدرسية.", "isQA": false}, {"id": 84, "lesson": "feelings", "cat": "المشاعر", "word": "Tired", "pos": "adj", "ipaUS": "/taɪrd/", "ipaUK": "/taɪəd/", "arUS": "تَايَرْد", "arUK": "تَايَد", "note": "tired لوصف الشخص (مُتعَب) • tiring لوصف العمل (مُتعِب)", "ar": "مُتعَب", "exEn": "I am tired after a long day.", "exAr": "أنا متعب بعد يوم طويل.", "isQA": false}, {"id": 85, "lesson": "feelings", "cat": "المشاعر", "word": "Sleepy", "pos": "adj", "ipaUS": "/ˈsliː.pi/", "ipaUK": "/ˈsliː.pi/", "arUS": "سْلِيبِي", "arUK": "سْلِيبِي", "note": "", "ar": "نعسان", "exEn": "The baby is getting sleepy.", "exAr": "بدأ الطفل يشعر بالنعاس.", "isQA": false}, {"id": 86, "lesson": "feelings", "cat": "المشاعر", "word": "Hungry", "pos": "adj", "ipaUS": "/ˈhʌŋ.ɡri/", "ipaUK": "/ˈhʌŋ.ɡri/", "arUS": "هَنْڠْرِي", "arUK": "هَنْڠْرِي", "note": "فرّق في النطق بين hungry (جائع /ˈhʌŋ.ɡri/) وangry (غاضب /ˈæŋ.ɡri/)", "ar": "جائع", "exEn": "I am hungry; let's have lunch.", "exAr": "أنا جائع؛ لنَتناول الغداء.", "isQA": false}, {"id": 87, "lesson": "feelings", "cat": "المشاعر", "word": "Thirsty", "pos": "adj", "ipaUS": "/ˈθɝː.sti/", "ipaUK": "/ˈθɜː.sti/", "arUS": "ثِيرْسْتِي", "arUK": "ثِيرْسْتِي", "note": "تبدأ بصوت «ث» /θ/", "ar": "عطشان", "exEn": "I am thirsty; may I have some water?", "exAr": "أنا عطشان؛ هل يمكنني الحصول على بعض الماء؟", "isQA": false}, {"id": 88, "lesson": "feelings", "cat": "المشاعر", "word": "Sick", "pos": "adj", "ipaUS": "/sɪk/", "ipaUK": "/sɪk/", "arUS": "سِك", "arUK": "سِك", "note": "في الأمريكية تعني مريض عمومًا • وفي البريطانية غالبًا تعني يشعر بالغثيان (وill للمريض)", "ar": "مريض", "exEn": "He stayed home because he felt sick.", "exAr": "بقي في المنزل لأنه شعر بالمرض.", "isQA": false}, {"id": 89, "lesson": "feelings", "cat": "المشاعر", "word": "Surprised", "pos": "adj", "ipaUS": "/sɚˈpraɪzd/", "ipaUK": "/səˈpraɪzd/", "arUS": "سَرْبْرَايْزْد", "arUK": "سَبْرَايْزْد", "note": "حرف r الأول لا يُنطق في البريطانية • و-ed تُنطق /d/", "ar": "متفاجئ", "exEn": "She was surprised by the birthday gift.", "exAr": "تفاجأتْ بهدية يوم الميلاد.", "isQA": false}, {"id": 90, "lesson": "feelings", "cat": "المشاعر", "word": "Bored", "pos": "adj", "ipaUS": "/bɔːrd/", "ipaUK": "/bɔːd/", "arUS": "بُورْد", "arUK": "بُود", "note": "مقطع واحد فقط • bored للشخص (يشعر بالملل) • boring للشيء (مُملّ)", "ar": "يشعر بالملل", "exEn": "I get bored when I have nothing to do.", "exAr": "أشعر بالملل حين لا يكون لديّ ما أفعله.", "isQA": false}, {"id": 91, "lesson": "feelings", "cat": "المشاعر", "word": "Shy", "pos": "adj", "ipaUS": "/ʃaɪ/", "ipaUK": "/ʃaɪ/", "arUS": "شَاي", "arUK": "شَاي", "note": "", "ar": "خجول", "exEn": "The new student is a little shy.", "exAr": "الطالب الجديد خجول قليلًا.", "isQA": false}, {"id": 92, "lesson": "feelings", "cat": "المشاعر", "word": "Worried", "pos": "adj", "ipaUS": "/ˈwɝː.id/", "ipaUK": "/ˈwʌr.id/", "arUS": "وِيرِيد", "arUK": "وَرِيد", "note": "انتبه: لا تُنطق بواو مضمومة مثل war، بل /ˈwɝː.id/ أمريكي و/ˈwʌr.id/ بريطاني • حرف الجر: worried about", "ar": "قَلِق", "exEn": "Don't be worried about the exam.", "exAr": "لا تقلق بشأن الامتحان.", "isQA": false}, {"id": 93, "lesson": "feelings", "cat": "أسئلة المشاعر", "word": "How do you feel?", "pos": "Q&A", "ipaUS": "/haʊ duː juː fiːl/", "ipaUK": "/haʊ duː juː fiːl/", "arUS": "هَاوْ دُو يُو فِيل؟", "arUK": "هَاوْ دُو يُو فِيل؟", "note": "تصح الإجابة بـ I feel happy أو I am happy", "ar": "كيف تشعر؟", "exEn": "I feel happy.", "exAr": "أشعر بالسعادة.", "isQA": true}, {"id": 94, "lesson": "feelings", "cat": "أسئلة المشاعر", "word": "Are you sad?", "pos": "Q&A", "ipaUS": "/ɑːr juː sæd/", "ipaUK": "/ɑː juː sæd/", "arUS": "آر يُو سَاد؟", "arUK": "آ يُو سَاد؟", "note": "إجابة مختصرة صحيحة: Yes, I am / No, I'm not", "ar": "هل أنت حزين؟", "exEn": "No, I'm not.", "exAr": "لا، لستُ كذلك.", "isQA": true}, {"id": 95, "lesson": "feelings", "cat": "أسئلة المشاعر", "word": "Is she angry?", "pos": "Q&A", "ipaUS": "/ɪz ʃiː ˈæŋ.ɡri/", "ipaUK": "/ɪz ʃiː ˈæŋ.ɡri/", "arUS": "إِز شِي أَنْڠْرِي؟", "arUK": "إِز شِي أَنْڠْرِي؟", "note": "في الإثبات المختصر لا نختصر she is إلى she's؛ نقول Yes, she is كاملة", "ar": "هل هي غاضبة؟", "exEn": "Yes, she is.", "exAr": "نعم، هي كذلك.", "isQA": true}];
+    let currentLesson = "all";
+    let currentCat = "الكل";
+    let accent = "en-US";
+    let favs = [];
+    let showFavOnly = false;
+    let autoPlaying = false;
+    let autoIndex = 0;
+
+    const banner = document.getElementById("ql-banner");
+    if (banner) banner.style.display = "none";
+
+    try {
+      favs = JSON.parse(localStorage.getItem("eng13_seasons_feelings_favs") || "[]");
+    } catch (e) {
+      favs = [];
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("accent-us").classList.toggle("active", lang === "en-US");
+      document.getElementById("accent-gb").classList.toggle("active", lang === "en-GB");
+      // Dynamically sync IPA and Arabic pronunciation on every card!
+      vocab.forEach(item => {
+        const ipaEl = document.getElementById("ipa-" + item.id);
+        const pronEl = document.getElementById("pron-" + item.id);
+        if (ipaEl) ipaEl.textContent = lang === "en-GB" ? item.ipaUK : item.ipaUS;
+        if (pronEl) pronEl.textContent = "• " + (lang === "en-GB" ? item.arUK : item.arUS);
+      });
+    }
+
+    function setLesson(lesson) {
+      stopAutoPlay();
+      currentLesson = lesson;
+      currentCat = "الكل";
+      ["all", "seasons", "days", "months", "routine", "nature", "feelings", "qa"].forEach(k => {
+        const el = document.getElementById("lesson-" + k);
+        if (el) el.classList.toggle("active", lesson === k);
+      });
+      renderTabs();
+      applyFilters();
+    }
+
+    function getWordForSpeech(word) {
+      if (word.includes(" / ")) {
+        return word.split(" / ").map(w => w.trim()).join(", ");
+      }
+      return word;
+    }
+
+    function speakById(id, mode) {
+      const item = vocab.find(v => v.id === id);
+      if (!item) return;
+      const wordToRead = getWordForSpeech(item.word);
+      if (mode === "slow") speak(wordToRead, 0.56, id);
+      else if (mode === "normal") speak(wordToRead, 0.92, id);
+      else speak(item.exEn, 0.88, id);
+    }
+
+    function speak(text, rate, cardId, onEnd) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+      if (cardId) {
+        const el = document.getElementById("card-" + cardId);
+        if (el) el.classList.add("speaking");
+      }
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = accent;
+      utter.rate = rate || 0.92;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang === accent)
+                 || voices.find(v => v.lang && v.lang.startsWith(accent.slice(0, 2)))
+                 || voices.find(v => v.lang && v.lang.startsWith("en"));
+      if (match) utter.voice = match;
+      utter.onend = () => {
+        document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      utter.onerror = () => {
+        document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function toggleFav(id) {
+      if (favs.includes(id)) favs = favs.filter(x => x !== id);
+      else favs.push(id);
+      try { localStorage.setItem("eng13_seasons_feelings_favs", JSON.stringify(favs)); } catch (e) {}
+      syncFavUI();
+      applyFilters();
+    }
+
+    function syncFavUI() {
+      document.getElementById("fav-count").textContent = favs.length;
+      vocab.forEach(item => {
+        const btn = document.getElementById("fav-" + item.id);
+        if (btn) btn.classList.toggle("active", favs.includes(item.id));
+      });
+    }
+
+    function toggleFavFilter() {
+      stopAutoPlay();
+      showFavOnly = !showFavOnly;
+      document.getElementById("fav-filter").classList.toggle("active", showFavOnly);
+      applyFilters();
+    }
+
+    function matchLessonItem(item) {
+      if (currentLesson === "all") return true;
+      if (currentLesson === "qa") return item.isQA;
+      return item.lesson === currentLesson;
+    }
+
+    function getLessonItems() {
+      return vocab.filter(matchLessonItem);
+    }
+
+    function selectCategory(idx) {
+      stopAutoPlay();
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      currentCat = cats[idx] || "الكل";
+      renderTabs();
+      applyFilters();
+    }
+
+    function getVisibleItems() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      return vocab.filter(item => {
+        const matchL = matchLessonItem(item);
+        const matchC = currentCat === "الكل" || item.cat === currentCat;
+        const matchF = !showFavOnly || favs.includes(item.id);
+        const matchQ = !q || item.word.toLowerCase().includes(q) || item.ar.includes(q) || item.exEn.toLowerCase().includes(q) || item.exAr.includes(q);
+        return matchL && matchC && matchF && matchQ;
+      });
+    }
+
+    function applyFilters() {
+      const visibleIds = new Set(getVisibleItems().map(v => v.id));
+      let count = 0;
+      vocab.forEach(item => {
+        const el = document.getElementById("card-" + item.id);
+        if (!el) return;
+        const show = visibleIds.has(item.id);
+        el.classList.toggle("hidden", !show);
+        if (show) count++;
+      });
+      document.getElementById("stats-line").textContent = "عدد البطاقات المعروضة: " + count;
+    }
+
+    function stopAutoPlay() {
+      autoPlaying = false;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("speaking"));
+      document.getElementById("auto-play-btn").textContent = "▶️ تشغيل القائمة تلقائياً";
+    }
+
+    function toggleAutoPlay() {
+      if (autoPlaying) { stopAutoPlay(); return; }
+      const list = getVisibleItems();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIndex = 0;
+      document.getElementById("auto-play-btn").textContent = "⏹️ إيقاف التشغيل";
+      playNextInQueue(list);
+    }
+
+    function playNextInQueue(list) {
+      if (!autoPlaying || autoIndex >= list.length) {
+        stopAutoPlay();
+        return;
+      }
+      const item = list[autoIndex];
+      const el = document.getElementById("card-" + item.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      const wordToRead = getWordForSpeech(item.word);
+      speak(wordToRead, 0.56, item.id, () => {
+        if (!autoPlaying) return;
+        setTimeout(() => {
+          speak(wordToRead, 0.92, item.id, () => {
+            if (!autoPlaying) return;
+            if (item.isQA) {
+              setTimeout(() => {
+                speak(item.exEn, 0.88, item.id, () => {
+                  autoIndex++;
+                  setTimeout(() => playNextInQueue(list), 550);
+                });
+              }, 350);
+            } else {
+              autoIndex++;
+              setTimeout(() => playNextInQueue(list), 550);
+            }
+          });
+        }, 350);
+      });
+    }
+
+    function renderTabs() {
+      const cats = ["الكل", ...new Set(getLessonItems().map(v => v.cat))];
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = cats.map((c, idx) =>
+        `<button class="tab ${c === currentCat ? 'active' : ''}" onclick="selectCategory(${idx})">${c}</button>`
+      ).join("");
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => {};
+    }
+    syncFavUI();
+    renderTabs();
+    applyFilters();
+  </script>
+</body>
+</html>
