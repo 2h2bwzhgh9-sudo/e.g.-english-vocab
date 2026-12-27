@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كلماتي الإنجليزية • رف وملف</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#233954;font:16px/1.5 Tahoma,Arial,sans-serif}button,input{font:inherit;color:inherit}button{cursor:pointer;background:white;border:0;border-radius:14px;font-weight:bold;touch-action:manipulation}button:focus-visible,input:focus-visible{outline:3px solid #2874da;outline-offset:3px}button:active{transform:scale(.98)}.wrap{width:min(1030px,92%);margin:auto}header,nav,.tools,.row,.top,.brand,.dial,.listen,footer{display:flex;align-items:center;gap:10px}header,.row,.top,footer{justify-content:space-between}header{padding:16px 0}.brand{font-weight:bold;font-size:21px}.brand svg{width:40px}.print,.dial button,#star{padding:10px 14px}.print,#star{border:1px solid #dedfd9}.print svg,.listen svg,.icon{width:21px;vertical-align:middle;margin-left:4px}
+.banner{background:#164d4a;border-radius:26px;color:white;display:flex;align-items:center;justify-content:space-between;padding:24px 5%;overflow:hidden}.banner svg{width:35%;max-width:265px}.banner small{color:#ffe18c;font-weight:bold;font-size:15px}h1{margin:4px 0;font-size:clamp(25px,4vw,42px);line-height:1.45}p,h2{margin:0}.banner p{color:#e2f8ef}
+nav{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0}nav button{display:flex;align-items:center;justify-content:center;gap:9px;padding:9px 3px;background:var(--t);border:2px solid transparent}nav svg{width:42px}nav button[aria-pressed=true]{border-color:#234862;box-shadow:0 3px #234862}
+.tools{flex-wrap:wrap}.dial{background:#e9ebe6;border-radius:15px;padding:4px;gap:3px}.dial button{background:none}.dial [aria-pressed=true],#star[aria-pressed=true]{background:#164d4a;color:white}
+input{flex:1;width:100%;min-width:160px;border:1px solid #d7dcd7;padding:11px 15px;border-radius:14px;background:white}.row{margin:22px 0 13px}.row span{color:#516479}.row bdi{font-size:18px;color:#48657a;margin-right:6px}.grid{display:grid;gap:15px;grid-template-columns:repeat(4,1fr)}article{border:1px solid #dedfd9;background:white;border-radius:22px;position:relative;box-shadow:0 3px 0 #2339540c;min-width:0}.word{text-align:center}.pic{width:100%;padding:15px 0 4px;background:transparent}.pic:before{content:"";position:absolute;inset:0;border-radius:22px}.pic svg{width:105px;background:var(--t);padding:7px;border-radius:38% 62% 52% 48% / 56% 39% 61% 44%}.eng{font: bold 24px/1.32 'Trebuchet MS',Arial,sans-serif;display:block;direction:ltr}.ar{display:block;font-size:18px;margin:3px 5px 12px;color:#42576a}.save{position:absolute;left:4px;top:3px;background:transparent;font-size:25px;width:44px;height:44px;z-index:1;color:#607284}.save[aria-pressed=true]{color:#bb6700}.listen{justify-content:center;gap:4px;margin:0 auto 14px;padding:7px 16px;background:#e4f5ef;color:#145750;min-height:43px;position:relative}article.play{outline:3px solid #149581}.play .listen{background:#164d4a;color:white}.alt{font-size:14px;display:block;color:#576474}.talk{grid-template-columns:repeat(2,1fr)}.sentence{padding:22px 16px 12px;text-align:center}.sentence .eng{font-size:21px;padding:14px 0 2px}.sentence .listen{margin-bottom:2px}.kind{font-size:14px;font-weight:bold;color:#17544c;padding:4px 16px;border-radius:20px;background:var(--t)}footer{margin:28px 0 42px;color:#4f6070;font-size:14px}footer button{padding:10px;flex:none}#msg:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;background:#233954;color:white;padding:12px 20px;z-index:5;border-radius:16px}#paper{display:none}
+@media(max-width:820px){.grid{grid-template-columns:repeat(3,1fr)}.talk{grid-template-columns:repeat(2,1fr)}nav button{gap:2px}nav svg{width:33px}}
+@media(max-width:620px){.wrap{width:93%}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.talk{grid-template-columns:1fr}.eng{font-size:20px}.ar{font-size:16px}.banner{padding:17px 14px;border-radius:19px}.banner svg{width:32%}.banner p,.banner small{font-size:13px}nav{gap:5px;margin:15px 0}nav button{flex-direction:column;padding:7px 0;font-size:13px;white-space:nowrap}nav svg{width:36px}.tools{gap:7px}.tools input{order:3;flex-basis:100%}.dial{flex:1}.dial button{flex:1;padding:8px 4px;font-size:15px}#star{padding:9px;font-size:14px}.row{margin:14px 0 10px}.row h2{font-size:19px}.row bdi,.row span{font-size:14px}.pic svg{width:89px}.save{top:0;left:0;font-size:22px}.listen{margin-bottom:10px}.print{font-size:14px}.brand{font-size:19px}header{padding:11px 0}}
+@media(max-width:370px){nav button{font-size:12px}.banner svg{width:24%}.eng{font-size:17px}.pic svg{width:74px}.pic{padding-top:26px}}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap,#msg,.save,.listen{display:none!important}#paper{display:block}.sheet{break-after:page;page-break-after:always}.sheet:last-child{break-after:auto;page-break-after:auto}.top{height:16mm;font-size:13pt;font-weight:bold}.grid{grid-template-columns:repeat(3,1fr);gap:2mm}.talk{grid-template-columns:repeat(2,1fr)}article{height:48mm;break-inside:avoid;page-break-inside:avoid;border:1px dashed #779098;box-shadow:none;border-radius:3mm;display:flex;align-items:center;justify-content:center;flex-direction:column}.pic{padding:0}.pic svg{width:19mm;padding:1mm}.eng{font-size:15pt}.ar{font-size:12pt;margin:1mm 0}.sentence{padding:3mm}.sentence .eng{padding:1mm;font-size:13pt}.alt,.kind{font-size:10pt}.sheet small{display:block;text-align:center;margin-top:3mm}}
+</style>
+<div class="wrap">
+<header><div class="brand" id="brand"></div><button class="print" id="print">طباعة الكل · A4</button></header>
+<section class="banner"><div><small>٨٨ بطاقة مصوّرة • ٤ مواضيع</small><h1>كلماتي الإنجليزية</h1><p>اضغط على الصورة، استمع وردّد!</p></div></section>
+<nav aria-label="المواضيع"></nav>
+<div class="tools"><div class="dial" role="group" aria-label="اللهجة"><button data-lang="en-GB" aria-pressed="true">بريطانية</button><button data-lang="en-US" aria-pressed="false">أمريكية</button></div>
+<input type="search" placeholder="ابحث بالعربية أو الإنجليزية في كل المواضيع" aria-label="البحث في كل المواضيع">
+<button id="star" aria-pressed="false">☆ المفضلة</button></div>
+<main></main>
+<footer><p>سرعة النطق ٠٫٦٨ • توافر اللهجات يعتمد على جهازك.</p><button id="up">للأعلى ↑</button></footer></div>
+<div id="msg" role="status"></div><div id="paper"></div>
+<script>
+// Small vector illustrations, in a shared 100-unit drawing space
+const navy='#233954',white='#fff',red='#ff7763',pink='#ff95b0',blue='#5c9def',sky='#b6e9ff',gold='#ffc84a',mint='#4ed1af',purple='#b89bf6',tan='#da9660',cream='#ffebbd';
+const P=(d,c='none')=>`<path d="${d}" fill="${c}"/>`,R=(x,y,w,h,c,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`,C=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`,G=(s,t)=>`<g transform="${t}">${s}</g>`,small=(s,x,y,k)=>G(s,`translate(${x} ${y}) scale(${k})`),pair=s=>small(s,0,17,.66)+small(s,35,17,.66),row=(n,x,f)=>Array.from({length:n},(_,i)=>G(f(i),'translate('+i*x+' 0)')).join(''),svg=(s,v='0 0 100 100')=>`<svg aria-hidden="true" viewBox="${v}" fill="none" stroke="${navy}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">${s}</svg>`;
+const tee=(c,short=false)=>P('M37 14Q50 29 63 14L80 21'+(short?'L93 40 77 49 71 40':'L92 70 77 75 71 42')+'V86H29V42L'+(short?'23 49 7 40':'23 75 8 70')+' 20 21Z',c),
+collar=P('M37 14L50 26 41 36 32 17ZM63 14L50 26 59 36 68 17Z',white),
+seam=P('M50 26V85M37 51h-7M63 51h7'),
+pants=(c,h)=>P(`M27 12H73L82 ${h}H56L50 41 44 ${h}H18ZM26 23H74M50 23v10M25 36Q37 36 37 24M75 36Q63 36 63 24`,c),
+shoe=(c,y)=>P('M19 '+y+'H53V54L77 63Q90 66 86 82H17Z',c)+P('M18 74H86M57 56l-5 7M66 60l-4 6'),
+sock=P('M31 9H66V67C66 93 49 90 24 90C3 90 6 67 20 63L31 59Z',red)+P('M31 22H66M31 32H66M31 88Q33 73 18 65M66 63Q48 63 49 88'),
+heart=P('M50 82C-21 31 36 0 50 35C64 0 121 31 50 82Z',red),
+shirt=tee(sky)+collar+seam,skirt=P('M30 29H70L89 78Q50 88 11 78ZM27 39H73M39 40L30 80M61 40L70 80',purple),
+clothes=[shirt,tee(gold,true)+small(heart,32,34,.36),P('M38 10Q50 32 62 10L78 21L70 37 62 31 65 44 87 84Q50 95 13 84L35 44 38 31 30 37 22 21ZM35 44H65',pink)+R(43,39,14,10,gold),skirt,pants(mint,88),pants(red,63),pants(blue,88)+P('M20 78H44M56 78H80'),tee(red)+seam+P('M36 15Q50 -2 64 15L50 28Z',gold),P('M34 12H66L82 20 94 68 80 72 67 36 77 91H23L33 36 20 72 6 68 18 20Z',tan)+collar+seam+P('M50 76V90M29 65h12M59 65h12'),tee(purple)+P('M30 74H70M30 48L50 59 70 48 70 58 50 69 30 58Z',cream),pair(shoe(blue,39)),pair(sock),pair(shoe(tan,10)+P('M19 20H53')),P('M22 60L31 27Q50 20 69 27L78 60Z',gold)+R(8,57,84,15,gold,7)+R(25,47,50,12,red),P('M13 61Q11 22 50 22Q78 23 79 61ZM42 60Q37 32 55 23',blue)+P('M43 60H81L94 73H62Z',sky),P('M30 33H51L40 84H15ZM48 33H69L82 77H59Z',gold)+R(15,15,70,27,red,13)+P('M24 84v6M34 84v6M66 78v6M75 78v6M46 17L39 40M56 17L49 40'),pair(P('M21 76V35Q21 8 44 8Q65 8 65 33V45L75 36Q89 30 85 48L65 77Z',mint)+R(19,73,49,17,gold)),small(pants(purple,88),39,23,.78)+small(tee(sky)+seam,0,4,.64),tee(white,true)+collar+P('M46 27H54L58 61 50 72 42 61Z',red)+R(29,73,42,13,blue),P('M9 40L15 22M91 40L85 22M40 46Q50 38 60 46')+R(7,38,36,29,navy,11)+R(57,38,36,29,navy,11)+P('M16 53l7-7M66 53l7-7',white).replace('path','path stroke="white"')];
+const house=R(19,40,62,47,cream)+P('M8 44L50 10 92 44Z',red),bed=R(8,32,9,53,tan)+R(17,49,72,26,sky)+R(18,39,26,13,white)+R(43,43,46,31,pink)+P('M83 75v10M17 74H90'),sofa=R(16,22,68,50,mint,12)+R(19,48,62,23,sky)+R(7,42,17,34,mint)+R(76,42,17,34,mint)+P('M20 76v6M80 76v6M50 23V48'),
+table=R(8,34,84,12,tan)+R(15,46,9,37,tan)+R(76,46,9,37,tan),bath=P('M12 53H88L79 79H21Z',sky)+R(6,44,88,10,white)+P('M20 44V25Q20 9 36 17L42 23M26 80V87M74 80V87'),
+oven=R(17,17,66,68,sky)+R(26,40,48,33,navy)+P('M17 33H83M23 12H41M59 12H77')+C(29,25,3,red)+C(42,25,3,white)+R(32,46,29,4,white),
+room=s=>R(7,9,86,79,cream)+R(16,17,26,24,sky)+P('M29 18V41M16 29H42M7 72H93')+small(s,20,15,.81),
+tree=R(43,53,14,38,tan)+C(50,36,29,mint),
+home=[house+R(30,53,17,16,sky)+R(55,53,17,34,tan),house+small(heart,26,43,.48),room(bed),room(bath),room(oven),room(sofa),room(table)+R(20,57,11,26,red)+R(77,57,11,26,red),small(tree,0,0,.86)+P('M8 84Q41 64 92 84M71 78V48')+C(70,42,14,pink)+C(70,42,5,gold),house+R(28,51,44,36,sky)+P('M29 60H70M29 69H70M29 78H70'),house+P('M8 44L50 10 92 44Z',red)+P('M50 63V48M45 54L50 48 55 54'),R(11,20,78,60,red)+P('M11 40H89M11 60H89M37 20V40M66 20V40M23 40V60M52 40V60M78 40V60M37 60V80M66 60V80'),P('M8 80L27 34H73L92 80ZM50 35V80M19 55H81M38 35L30 80M62 35L70 80',cream),P('M8 83V66H28V48H48V30H68V13H89V83ZM28 67H89M48 49H89M68 31H89',tan),bed,P('M13 26Q48 32 87 26Q80 50 87 74Q48 68 13 74Q20 50 13 26Z',sky)+P('M24 36L28 41M76 63L72 58'),R(12,25,76,55,purple,8)+P('M12 42H88M12 61H88M31 25V80M68 25V80M50 25V80')+R(12,19,76,15,cream),sofa,table,R(46,43,8,39,tan)+R(30,80,40,8,gold)+P('M19 54L32 15H68L81 54ZM68 55V67',gold),R(19,9,62,82,gold,28)+R(26,16,48,68,sky,22)+P('M35 44L50 29M36 57L55 38'),R(6,18,88,58,navy)+R(12,24,76,46,sky)+P('M32 76L24 84M68 76L76 84M26 45L40 31'),R(24,8,52,83,mint,8)+P('M24 40H76M33 23V33M33 47V63'),oven,R(41,55,18,34,white)+P('M10 41Q16 87 90 41ZM49 41V21Q49 8 64 21V27',sky)+R(8,37,84,9,sky),R(16,13,22,39,white)+P('M19 49H84Q84 70 58 73L62 87H27Z',sky)+R(21,44,65,8,white),bath,P('M20 88V30Q20 4 54 18L62 25')+P('M44 42Q62 5 80 42Z',blue)+row(3,14,()=>P('M48 50v9M48 68v9')),R(13,24,74,52,pink)+P('M24 50L50 31 76 50 50 69Z',cream)+row(5,10,()=>P('M6 30H13M87 30H94')).replaceAll(/translate\((\d+) 0\)/g,'translate(0 $1)'),C(74,50,15,white)+R(16,28,54,52,red,12)+small(heart,26,39,.34),C(50,50,40,sky)+C(50,50,30,white),R(45,42,10,49,blue)+P('M50 9C72 9 77 52 50 52C23 52 28 9 50 9Z',sky),R(45,42,10,49,red)+P('M34 10V38Q50 55 66 38V10M50 10V40')];
+const wheels=(x=26,y=72,d=48)=>row(2,d,()=>C(x,y,10,navy)+C(x,y,4,white)),car=P('M9 69V48L25 43 35 26H64L78 44 91 49V69Z',red)+P('M33 43L41 32H60L69 43ZM51 32V43',sky)+wheels(),
+bus=c=>R(6,22,88,49,c,9)+row(4,19,()=>R(12,30,17,20,sky,2))+P('M8 58H92')+wheels(),
+plus=P('M45 30H55V39H64V49H55V58H45V49H36V39H45Z',red),
+lorry=c=>R(6,21,57,49,c)+P('M63 37H80L94 52V70H63Z',gold)+P('M70 42H78L88 54H70Z',sky)+wheels(),
+train=P('M11 68V49H22V30H35V49H52V21H82V68Z',mint)+R(14,26,27,9,red)+R(46,15,42,9,gold)+R(59,31,16,15,sky)+wheels(),
+bike=wheels(22,65,56).replaceAll('r="10"','r="17"').replaceAll(navy,white)+P('M22 65L37 39H68L45 65H22M45 65L33 28M25 28H41M78 65L63 20H75'),
+boat=P('M6 57H94L77 80H24Z',blue)+P('M9 84q10 -7 20 0t20 0t20 0t20 0'),
+eyes=C(42,39,2,navy)+C(58,39,2,navy)+P('M46 46q4 5 8 0'),
+bear=R(24,53,52,32,tan,16)+C(29,81,10,cream)+C(71,81,10,cream)+C(29,22,12,tan)+C(71,22,12,tan)+C(50,37,25,tan)+eyes,
+block=(x,y,c)=>R(x,y,32,32,c)+C(x+16,y+16,7,white),
+toys=[C(50,50,39,gold)+P('M14 35Q50 67 86 35M24 79Q50 59 76 79M50 11V89'),P('M41 49L32 89M59 49L68 89M16 67L39 51H61L84 67')+P('M42 45H58L73 78H27Z',pink)+C(22,29,12,tan)+C(78,29,12,tan)+C(50,33,24,cream)+eyes+P('M26 33Q48 28 53 16Q64 30 74 32Q69 6 50 9Q26 9 26 33Z',tan),bear,small(car,4,12,.91)+P('M50 35L61 16')+C(61,16,6,gold),P('M50 23V12M20 68H80M41 75V90M59 75V90')+R(32,51,36,29,mint)+R(22,21,56,36,sky,9)+eyes+C(50,10,5,red),P('M48 72Q91 87 48 92')+P('M49 7L82 31 49 73 16 31Z',pink)+P('M49 7L16 31H49L82 31 49 73Z',gold),P('M14 26H39C23 3 72 3 56 26H76V48C97 30 97 78 76 61V85H14V63C39 79 39 31 14 47Z',mint),block(15,55,red)+block(51,55,blue)+block(33,20,gold),P('M50 66Q34 80 54 91M50 59L44 69H56Z',tan)+P('M50 65C17 54 11 8 50 8S83 54 50 65Z',red)+P('M35 30Q35 24 43 20'),train,bike,P('M7 88L32 12H68L93 88M20 13H80M40 13V66M60 13V66')+R(30,65,40,9,red),P('M12 82V21H39V82M12 36H39M12 54H39M12 72H39')+P('M33 21Q54 17 64 52Q70 72 91 71V83Q61 85 54 60Q47 30 33 33Z',gold),wheels(20,76,60)+P('M20 72H70L80 76 65 19M54 19H76')+R(25,66,44,8,mint),P('M51 55L76 10Q87 2 84 15L76 10')+C(55,61,27,blue)+C(43,61,27,red)+C(43,61,10,gold)],
+transport=[car,bus(mint),bus(gold),train,P('M8 41L36 38 58 10H70L60 38 84 40Q101 50 84 56L60 58 72 87H59L36 58 8 56 16 49Z',sky),P('M50 34V19M24 19H76M42 62V77M70 62V77M31 77H81')+P('M9 28H19L29 46H39Q57 16 84 43Q99 66 78 66H45L29 54H9Z',gold)+R(57,39,19,14,sky),boat+P('M47 56V11L80 51H47M39 21V50H16Z',red),R(41,12,16,24,red)+R(21,30,57,29,white)+row(3,17,()=>C(32,44,4,sky))+boat,bike,small(bike,0,1,1)+R(28,32,42,22,red,9)+C(74,29,8,gold),lorry(blue),car.replace(red,gold)+R(39,16,20,10,gold)+row(4,9,()=>R(33,49,5,5,navy,0)),lorry(white)+plus+R(23,12,18,9,red),lorry(red)+R(10,11,71,10,white)+row(5,12,()=>P('M20 11V21'))+C(34,45,16,cream)+C(34,45,7,blue),car.replace(red,blue)+R(38,16,24,10,red)+R(50,16,12,10,sky)+C(50,57,8,gold),P('M39 66L19 79 23 54 38 44M61 66L81 79 77 54 62 44M41 67L50 94 59 67Z',red)+P('M37 68Q24 29 50 6Q76 29 63 68Z',white)+C(50,37,9,sky),P('M7 89L38 12H62L93 89Z',navy)+P('M50 23V32M50 45V56M50 68V82').replace('path','path stroke="white"'),R(31,5,38,90,navy,11)+C(50,23,10,red)+C(50,50,10,gold)+C(50,77,10,mint),small(tree,14,2,.82)+P('M5 84Q50 61 95 84Z',mint),P('M7 41H67C91 41 82 12 65 23M17 56H81Q97 56 88 43M30 70H59Q80 70 66 85'),P('M50 8C36 31 21 45 21 60A29 29 0 0 0 79 60Q79 45 50 8Z',blue)+P('M31 60Q32 73 43 76')];
+const art=[clothes,home,toys,transport];
+const raw=`
+الملابس|Clothes
+Shirt|قميص
+T-shirt|تيشيرت قصير الأكمام
+Dress|فستان
+Skirt|تنورة
+Trousers/Pants|بنطلون
+Shorts|بنطلون قصير
+Jeans|بنطلون جينز
+Jacket|سترة
+Coat|معطف
+Jumper/Sweater|كنزة
+Shoes|أحذية
+Socks|جوارب
+Boots|أحذية برقبة عالية
+Hat|قبعة
+Cap|قبعة بحاجب
+Scarf|وشاح
+Gloves|قفازات
+Pyjamas/Pajamas|ملابس النوم
+Uniform|زيّ موحّد
+Sunglasses|نظارة شمسية
+What are you wearing?|ماذا ترتدي؟
+I’m wearing a pink dress.|أرتدي فستانًا ورديًا.
+What do you wear in winter?|ماذا ترتدي في الشتاء؟
+What do you wear on your feet?|ماذا ترتدي في قدميك؟
+
+المنزل|Home
+House|منزل
+Home|البيت
+Bedroom|غرفة النوم
+Bathroom|دورة المياه
+Kitchen|المطبخ
+Living room|غرفة المعيشة
+Dining room|غرفة الطعام
+Garden|حديقة
+Garage|مرآب
+Roof|سقف المنزل الخارجي
+Wall|جدار
+Floor|أرضية
+Stairs|دَرَج
+Bed|سرير
+Pillow|وسادة
+Blanket|بطانية
+Sofa|أريكة
+Table|طاولة
+Lamp|مصباح
+Mirror|مرآة
+TV|تلفاز
+Fridge|ثلاجة
+Oven|فرن
+Sink|مغسلة
+Toilet|مرحاض
+Bath/Bathtub|حوض استحمام
+Shower|دُشّ
+Carpet|سجّادة
+Cup|كوب
+Plate|طبق
+Spoon|ملعقة
+Fork|شوكة
+Where do you sleep?|أين تنام؟
+I sleep in my bedroom.|أنام في غرفة نومي.
+Where do you cook?|أين تطبخ؟
+In the kitchen.|في المطبخ.
+Where do you brush your teeth?|أين تنظّف أسنانك بالفرشاة؟
+
+الألعاب|Toys
+Ball|كرة
+Doll|دمية
+Teddy bear|دبدوب
+Toy car|سيارة لعبة
+Robot|روبوت
+Kite|طائرة ورقية
+Puzzle|أحجية
+Blocks|مكعبات
+Balloon|بالون
+Train|قطار
+Bike|دراجة
+Swing|أرجوحة
+Slide|زحليقة
+Scooter|سكوتر
+Yo-yo|لعبة اليويو
+
+وسائل النقل|Transportation
+Car|سيارة
+Bus|حافلة
+School bus|حافلة مدرسية
+Train|قطار
+Plane|طائرة
+Helicopter|مروحية
+Boat|قارب
+Ship|سفينة
+Bicycle|دراجة هوائية
+Motorbike|دراجة نارية
+Truck|شاحنة
+Taxi|سيارة أجرة
+Ambulance|سيارة إسعاف
+Fire engine/Fire truck|سيارة إطفاء
+Police car|سيارة شرطة
+Rocket|صاروخ
+Road|طريق
+Traffic lights|إشارات المرور
+Land|البرّ
+Air|الجوّ
+Water|الماء
+How do you go to school?|كيف تذهب إلى المدرسة؟
+I go to school by car.|أذهب إلى المدرسة بالسيارة.
+Which one can fly?|أيّها يستطيع الطيران؟
+Which one travels on water?|أيّها يسير على الماء؟
+What does a red traffic light mean?|ماذا تعني إشارة المرور الحمراء؟
+Red means stop.|الأحمر يعني توقّف.
+Green means go.|الأخضر يعني انطلق.
+`;
+const $=s=>document.querySelector(s), colors=['#ffe6dc','#dfefe3','#fff0c7','#e1ebff'],nums=n=>n.toLocaleString('ar-EG'),storage='raff.words13-16.v1';
+let topic=0,favs=false,lang='en-GB',saved=new Set(),timer,speech,active;
+try{saved=new Set(JSON.parse(localStorage.getItem(storage)||'[]'))}catch{}
+const audioIcon=svg(P('M12 39H30L52 19V81L30 61H12ZM66 34Q80 50 66 66M76 20Q103 50 76 80').replace('path','path stroke="currentColor" stroke-width="8"'));
+$('#brand').innerHTML=svg(R(10,12,21,65,mint)+R(32,24,21,53,gold)+P('M54 23L74 17 91 71 71 77Z',red)+R(5,77,90,9,navy))+'رف وملف';
+$('#print').insertAdjacentHTML('afterbegin',svg(R(24,7,52,44,white)+R(7,31,86,43,sky)+R(23,58,54,34,white)+P('M33 69H67M33 79H57')+C(76,44,4,navy)));
+$('.banner').insertAdjacentHTML('beforeend',svg(G(R(9,28,86,95,cream,12)+small(tee(red,true),10,32,.84),'rotate(-13 52 75)')+G(R(158,23,86,95,sky,12)+small(car,159,26,.86),'rotate(13 200 72)')+R(76,8,103,119,white,13)+small(bear,77,16,1)+P('M8 8h14M15 1v14M217 9h14M224 2v14').replace('path','path stroke="#ffe18c"'),' -6 -3 269 143'));
+const groups=raw.trim().split(/\n\n/).map((part,t)=>{
+ const [head,...lines]=part.split('\n');const [ar,en]=head.split('|');
+ return {ar,en,items:lines.map((line,i)=>{let [w,a]=line.split('|'),[gb,us=gb]=w.split('/');return {a,gb,us,t,i,id:t+'-'+i,pic:art[t][i],type:i>=art[t].length?2:(t===3&&i>=18?1:0)}})}
+});
+const all=groups.flatMap(g=>g.items),nameOf=x=>lang==='en-GB'?x.gb:x.us;
+$('nav').innerHTML=groups.map((g,t)=>`<button style="--t:${colors[t]}" data-t="${t}">${svg(art[t][[1,1,2,0][t]])}${g.ar}</button>`).join('');
+function card(x,paper=false){
+ const w=nameOf(x),on=saved.has(x.id),diff=x.gb!==x.us;
+ const title=`<b class="eng" lang="${lang}">${w}</b>`+(diff?`<span class="alt">${lang==='en-GB'?'أمريكي':'بريطاني'} · <bdi lang="en">${lang==='en-GB'?x.us:x.gb}</bdi></span>`:'')+`<span class="ar">${x.a}</span>`;
+ const play=`<button class="listen" data-play="${x.id}" aria-label="استمع إلى ${w}">${audioIcon} استمع</button>`;
+ return `<article class="${x.pic?'word':'sentence'}" style="--t:${colors[x.t]}">`+(paper?'':`<button class="save" data-save="${x.id}" aria-label="المفضلة ${w}" aria-pressed="${on}">${on?'★':'☆'}</button>`)+(x.pic?(paper?`<div class="pic">${svg(x.pic)}</div>`:`<button class="pic" data-play="${x.id}" aria-label="نطق ${w}">${svg(x.pic)}</button>`):`<span class="kind">${w.endsWith('?')?'سؤال':x.t===3&&x.i===27?'جملة':'إجابة'}</span>`)+title+(paper?'':play)+'</article>'
+}
+const titles=['','التصنيف','أسئلة وجمل'],norm=s=>s.toLowerCase().replace(/[\u064b-\u065f\s’‘'ـ-]/g,'').replace(/[أإآ]/g,'ا');
+function draw(){
+ const q=norm($('input').value);
+ document.querySelectorAll('nav button').forEach((b,t)=>b.setAttribute('aria-pressed',!q&&!favs&&t===topic));
+ $('#star').setAttribute('aria-pressed',favs);
+ $('#star').textContent=(favs?'★':'☆')+' المفضلة'+(saved.size?' '+nums(saved.size):'');
+ $('main').innerHTML=groups.map((g,t)=>[0,1,2].map(type=>{
+ const items=g.items.filter(x=>x.type===type&&(favs?saved.has(x.id):q||t===topic)&&(!q||[x.gb,x.us,x.a].some(s=>norm(s).includes(q))));
+ return items.length?`<section><div class="row"><h2>${g.ar} ${type?'· '+titles[type]:'<bdi lang="en">'+g.en+'</bdi>'}</h2><span>${nums(items.length)} بطاقة</span></div><div class="grid ${type===2?'talk':''}">${items.map(x=>card(x)).join('')}</div></section>`:''
+ }).join('')).join('')||'<p style="padding:50px 5px;text-align:center">'+(q?'لم نجد هذه الكلمة. جرّب كتابة جزء منها.':'اضغط على النجمة بجانب أي كلمة لإضافتها هنا.')+'</p>';
+}
+function printPages(){
+ let pages=[];
+ groups.forEach((g,t)=>[false,true].forEach(talk=>{
+ const list=g.items.filter(x=>!!x.pic!==talk),n=Math.ceil(list.length/(talk?10:15)),size=n===1?list.length:3*Math.ceil(list.length/(3*n));
+ for(let i=0;i<n;i++)pages.push(`<section class="sheet"><div class="top"><span>رف وملف</span><span>${g.ar} · <bdi>${g.en}</bdi> ${talk?' | أسئلة وجمل':''}</span><span>${nums(pages.length+1)}</span></div><div class="grid ${talk?'talk':''}">${list.slice(i*size,(i+1)*size).map(x=>card(x,true)).join('')}</div><small>كلماتي الإنجليزية • ${lang==='en-GB'?'بريطانية':'أمريكية'} • قصّ البطاقات على الخطوط المتقطعة</small></section>`)
+ }));
+ $('#paper').innerHTML=pages.join('')
+}
+function note(s){clearTimeout(timer);$('#msg').textContent=s;timer=setTimeout(()=>$('#msg').textContent='',4600)}
+const synth=window.speechSynthesis;
+let voices=[];
+function refresh(){voices=synth?.getVoices()||[]}
+refresh();synth?.addEventListener?.('voiceschanged',refresh);
+function stop(){speech=null;active?.classList.remove('play');active=null;synth?.cancel()}
+function say(x,el){
+ stop();note('');
+ if(!synth||!window.SpeechSynthesisUtterance)return note('جرّب فتح الصفحة في متصفح يدعم النطق مثل Safari أو Chrome.');
+ refresh();
+ const u=new SpeechSynthesisUtterance(nameOf(x));
+ u.lang=lang;u.rate=0.68;
+ const exact=voices.filter(v=>v.lang.replace('_','-').toLowerCase()===lang.toLowerCase());
+ if(exact.length)u.voice=exact.find(v=>v.localService)||exact[0];
+ else if(voices.length)note('اللهجة المطلوبة غير مدرجة على جهازك. قد يختلف الصوت.');
+ active=el.closest('article');active.classList.add('play');speech=u;
+ u.onend=u.onerror=e=>{if(speech!==u)return;active.classList.remove('play');speech=active=null;if(e.error)note('تعذّر النطق. تحقّق من أصوات الإنجليزية على جهازك أو جرّب متصفحًا آخر.')};
+ try{synth.speak(u)}catch{stop();note('تعذّر النطق على هذا المتصفح.')}
+}
+$('input').oninput=()=>{stop();draw()};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.play)return say(all.find(x=>x.id===d.play),b);
+ if(d.save){
+ if(saved.has(d.save))saved.delete(d.save);else saved.add(d.save);
+ try{localStorage.setItem(storage,JSON.stringify([...saved]))}catch{note('المفضلة متاحة لهذه الجلسة فقط.')}
+ if(favs){stop();draw()}else{b.textContent=saved.has(d.save)?'★':'☆';b.setAttribute('aria-pressed',saved.has(d.save));$('#star').textContent='☆ المفضلة'+(saved.size?' '+nums(saved.size):'')}
+ return}
+ stop();
+ if(b.id==='print')return window.print();
+ if(b.id==='up')return scrollTo(0,0);
+ if(d.lang){lang=d.lang;document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',x===b));printPages()}
+ if(d.t!==undefined){topic=+d.t;favs=false;$('input').value=''}
+ if(b.id==='star'){favs=!favs;$('input').value=''}
+ draw()
+});
+window.addEventListener('pagehide',stop);
+draw();printPages();
+</script></html>
