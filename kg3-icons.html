@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أيقونات مراجعة الصوتيات KG3 الناطقة | رف وملف</title>
+  <style>
+    :root {
+      --bg: #FFFBF2;
+      --surface: #FFFFFF;
+      --navy: #1E3A8A;
+      --teal: #0F766E;
+      --teal-soft: #F0FDFA;
+      --amber: #F59E0B;
+      --amber-soft: #FFFBEB;
+      --rose: #E11D48;
+      --green: #16A34A;
+      --green-soft: #F0FDF4;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --shadow: 0 6px 18px rgba(30, 58, 138, 0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 64px;
+    }
+    .en { direction: ltr; unicode-bidi: isolate; font-family: "Trebuchet MS", "Nunito", -apple-system, sans-serif; }
+    .ipa { direction: ltr; unicode-bidi: isolate; font-family: "Lucida Sans Unicode", "Segoe UI", Arial, sans-serif; }
+
+    /* BLACK-AND-WHITE WORKSHEET ICON STYLE (DEFAULT — EXACT MATCH TO WORKBOOK ICONS!) */
+    body.bw-mode .icon-svg .f { fill: #FFFFFF !important; }
+    body.bw-mode .icon-svg .fa { fill: #F8FAFC !important; }
+    body.bw-mode .icon-svg .fd { fill: #1E293B !important; }
+
+    /* COMPACT MOBILE HEADER */
+    .topbar {
+      background: linear-gradient(135deg, #1E3A8A 0%, #0F766E 100%);
+      color: #fff;
+      padding: 13px 14px;
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand-box { display: flex; align-items: center; gap: 8px; }
+    .brand-pill {
+      background: rgba(255,255,255,0.2);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .brand-box h1 { font-size: 1.1rem; font-weight: 900; line-height: 1.2; }
+    .mode-switch {
+      display: flex;
+      gap: 5px;
+      background: rgba(0,0,0,0.18);
+      padding: 4px;
+      border-radius: 13px;
+    }
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: #E0F2FE;
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .mode-btn.active { background: #fff; color: var(--navy); }
+    @media (max-width: 600px) {
+      .topbar-inner { justify-content: center; gap: 8px; }
+      .mode-switch { width: 100%; }
+      .mode-btn { flex: 1; padding: 8px 6px; }
+    }
+
+    /* STICKY SWIPEABLE CATEGORY TABS */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 251, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1.5px solid #E8DFCE;
+      padding: 8px 10px;
+    }
+    .cat-strip {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .cat-strip::-webkit-scrollbar { display: none; }
+    @media (min-width: 900px) { .cat-strip { justify-content: center; flex-wrap: wrap; } }
+    .cat-pill {
+      flex: 0 0 auto;
+      border: 1.5px solid #E2D9C8;
+      background: #fff;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cat-pill.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    .container { max-width: 1100px; margin: 12px auto; padding: 0 12px; }
+    .view { display: none; }
+    .view.active { display: block; }
+
+    .ql-banner {
+      background: #FEF3C7;
+      border: 1px solid #FCD34D;
+      color: #92400E;
+      padding: 9px 12px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    /* QUICK CONTROLS BAR */
+    .mini-toolbar { display: flex; gap: 6px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+    .search-in {
+      flex: 1;
+      min-width: 145px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      border: 1.5px solid #E2D9C8;
+      font-family: inherit;
+      font-size: 0.89rem;
+      background: #fff;
+    }
+    .icon-btn {
+      border: 1.5px solid #E2D9C8;
+      background: #fff;
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+    .icon-btn.active { background: var(--amber-soft); border-color: var(--amber); color: #92400E; }
+    .icon-btn.navy { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .icon-btn.playing { background: var(--red); border-color: var(--red); color: #fff; }
+
+    .settings-drawer {
+      display: none;
+      background: #fff;
+      border: 1.5px solid #E2D9C8;
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .settings-drawer.open { display: block; }
+    .settings-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 9px; }
+    .settings-row:last-child { margin-bottom: 0; }
+    .set-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .set-label { font-size: 0.79rem; font-weight: 800; color: var(--muted); }
+    .chip-btn {
+      border: 1.5px solid #E2D9C8;
+      background: #FFFDF9;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .chip-btn.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+
+    .stats-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin: 0 2px 10px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* FLASHCARDS GRID */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+      gap: 13px;
+    }
+    @media (max-width: 540px) { .cards-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+
+    .flash-card {
+      background: var(--surface);
+      border: 2px solid #DBEAFE;
+      border-radius: 22px;
+      padding: 11px 10px 12px;
+      text-align: center;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .flash-card:hover { transform: translateY(-2px); border-color: var(--navy); box-shadow: var(--shadow); }
+    .flash-card.speaking {
+      border-color: var(--amber);
+      background: #FFFDF7;
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.28);
+      transform: scale(1.02);
+    }
+    .card-meta {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .letter-pill {
+      background: #FEF2F2;
+      color: var(--rose);
+      border: 1.5px solid #FDA4AF;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 900;
+    }
+
+    .icon-wrap { width: 108px; height: 108px; margin: 2px auto 8px; }
+    @media (max-width: 540px) { .icon-wrap { width: 92px; height: 92px; } }
+    .icon-svg { width: 100%; height: 100%; display: block; }
+
+    .word-en { font-size: 1.32rem; font-weight: 900; color: var(--navy); line-height: 1.15; }
+    .word-ar { font-size: 0.96rem; font-weight: 800; color: var(--text); margin: 2px 0; }
+    .word-pron { font-size: 0.83rem; font-weight: 800; color: var(--teal); }
+    .word-ipa { font-size: 0.76rem; color: var(--muted); font-weight: 600; }
+    .word-note {
+      margin: 5px auto 0;
+      font-size: 0.69rem;
+      font-weight: 800;
+      color: #B45309;
+      background: var(--amber-soft);
+      padding: 2px 7px;
+      border-radius: 9px;
+      line-height: 1.35;
+    }
+    .btn-row { display: flex; gap: 5px; margin-top: 9px; }
+    .mini-aud {
+      flex: 1;
+      border: 1.5px solid var(--border);
+      background: #F8FAFC;
+      color: var(--text);
+      padding: 6px 4px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .mini-aud:hover { background: var(--teal-soft); border-color: var(--teal); color: var(--teal); }
+    .mini-aud.slow:hover { background: var(--amber-soft); border-color: var(--amber); color: #92400E; }
+
+    /* ==================== GAME VIEW ==================== */
+    .game-panel {
+      background: var(--surface);
+      border: 2px solid #E2D9C8;
+      border-radius: 22px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .game-setup-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 14px; }
+    .select-in { padding: 8px 12px; border: 1.5px solid #E2D9C8; border-radius: 12px; font-family: inherit; font-size: 0.86rem; font-weight: 700; background: #fff; }
+    .big-btn {
+      border: none;
+      border-radius: 14px;
+      padding: 10px 20px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .big-btn.navy { background: var(--navy); color: #fff; }
+    .big-btn.amber { background: var(--amber); color: #fff; }
+    .quiz-hud {
+      display: flex;
+      justify-content: space-between;
+      background: #EFF6FF;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      font-weight: 900;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .quiz-prompt-box {
+      text-align: center;
+      background: #F0F9FF;
+      border: 1.5px solid #BAE6FD;
+      border-radius: 18px;
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .opts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
+    .opt-card {
+      background: #fff;
+      border: 2.2px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: inherit;
+      font-weight: 800;
+    }
+    .opt-card.correct { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+    .opt-card.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+    .opt-svg { width: 96px; height: 96px; }
+    .quiz-fb { text-align: center; font-size: 0.98rem; font-weight: 900; min-height: 26px; margin-top: 10px; }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.77rem; margin-top: 24px; padding: 10px; }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .topbar, .sticky-bar, .mini-toolbar, .settings-drawer, .stats-line, .btn-row, .ql-banner, footer, #view-games { display: none !important; }
+      #view-cards { display: block !important; }
+      .container { max-width: 100%; margin: 0; padding: 0; }
+      .cards-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .flash-card { border: 1.6px dashed #64748B; border-radius: 16px; padding: 9px 7px; break-inside: avoid; page-break-inside: avoid; }
+      .icon-wrap { width: 84px; height: 84px; }
+    }
+  </style>
+</head>
+<body class="bw-mode">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-box">
+        <span class="brand-pill">📚 رف وملف</span>
+        <h1>أيقونات الصوتيات KG3 الناطقة</h1>
+      </div>
+      <div class="mode-switch">
+        <button class="mode-btn active" id="mode-cards" onclick="switchMode('cards')">⭕ الأيقونات (50)</button>
+        <button class="mode-btn" id="mode-games" onclick="switchMode('games')">🎮 استمع واختر</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sticky-bar" id="sticky-cat-bar">
+    <div class="cat-strip" id="cat-strip"></div>
+  </div>
+
+  <main class="container">
+    <div class="ql-banner" id="ql-banner">
+      💡 لتفعيل النطق الصوتي ولعبة الاختبار على الآيفون، ارفعي الملف على <b>GitHub Pages</b> وافتحي الرابط في <b>Safari</b>.
+    </div>
+
+    <section id="view-cards" class="view active">
+      <div class="mini-toolbar">
+        <input type="text" id="search-box" class="search-in" placeholder="🔍 ابحثي عن كلمة..." oninput="renderCards()" />
+        <button class="icon-btn active" id="voice-kid-btn" onclick="toggleVoiceStyle()" title="تبديل نبرة الصوت">👧 صوت طفل</button>
+        <button class="icon-btn" id="style-btn" onclick="toggleIconColor()" title="أبيض وأسود أو ملون">🎨 تلوين</button>
+        <button class="icon-btn" id="auto-btn" onclick="toggleAutoPlay()">▶️ تلقائي</button>
+        <button class="icon-btn navy" onclick="toggleSettings()">⚙️ خيارات</button>
+      </div>
+
+      <div class="settings-drawer" id="settings-drawer">
+        <div class="settings-row">
+          <div class="set-group">
+            <span class="set-label">نبرة الصوت:</span>
+            <button class="chip-btn active" id="vt-kid" onclick="setVoiceType('kid')">👧 صوت طفل (نبرة عالية لطيفة)</button>
+            <button class="chip-btn" id="vt-teacher" onclick="setVoiceType('teacher')">👩‍🏫 صوت معلّمة (طبيعي)</button>
+          </div>
+        </div>
+        <div class="settings-row">
+          <div class="set-group">
+            <span class="set-label">اللهجة:</span>
+            <button class="chip-btn active" id="acc-us" onclick="setAccent('en-US')">🇺🇸 أمريكي US</button>
+            <button class="chip-btn" id="acc-uk" onclick="setAccent('en-GB')">🇬🇧 بريطاني UK</button>
+          </div>
+          <div class="set-group">
+            <span class="set-label">السرعة:</span>
+            <button class="chip-btn" id="spd-slow" onclick="setSpeed(0.55,'spd-slow')">🐢 بطيء</button>
+            <button class="chip-btn active" id="spd-kid" onclick="setSpeed(0.72,'spd-kid')">🐣 هادئ</button>
+            <button class="chip-btn" id="spd-norm" onclick="setSpeed(0.88,'spd-norm')">⚡ عادي</button>
+          </div>
+        </div>
+        <div class="settings-row">
+          <span class="set-label">🖨️ طباعة الأيقونات بمقاس A4 (جاهزة للقص أو التلوين):</span>
+          <button class="icon-btn navy" onclick="window.print()">🖨️ طباعة A4</button>
+        </div>
+      </div>
+
+      <div class="stats-line">
+        <span id="count-label">المعروض: 50 أيقونة • اضغطي على أي أيقونة للاستماع</span>
+        <span id="voice-badge">👧 صوت طفل • 🇺🇸 أمريكي</span>
+      </div>
+
+      <div class="cards-grid" id="cards-grid">
+
+      <div class="flash-card" id="fc-1" onclick="speakCard(1,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف d</span><span class="letter-pill en">d</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M22 72 Q36 68 42 52 Q44 30 62 28 Q78 28 80 42 Q80 54 66 56 L66 74 L74 74 L74 90 L64 90 L64 78 L50 78 L50 90 L40 90 L40 76 Q28 78 22 72 Z" fill="#86EFAC" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path class="fa" d="M40 44 L34 38 M44 36 L38 29 M52 30 L48 22 M34 54 L27 50" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/><circle class="fd" cx="68" cy="38" r="3" fill="#1E293B"/><path d="M66 47 Q73 49 77 45" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/><circle class="fa" cx="50" cy="64" r="4" fill="#4ADE80" stroke="#1E293B" stroke-width="2"/></svg></div>
+        <div class="word-en en">dinosaur</div>
+        <div class="word-ar">ديناصور</div>
+        <div class="word-pron">دَايْنَسُور</div>
+        <div class="word-ipa ipa">/ˈdaɪ.nə.sɔːr/</div>
+        <div class="word-note">ملاحظة: يبدأ بـ d (غير موجود في خيارات الورقة، يُكتب بجانب الصورة)</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(1,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(1,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-2" onclick="speakCard(2,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف t</span><span class="letter-pill en">t</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="f" cx="38" cy="34" r="9" fill="#FDBA74" stroke="#1E293B" stroke-width="3"/><circle class="f" cx="82" cy="34" r="9" fill="#FDBA74" stroke="#1E293B" stroke-width="3"/><path class="f" d="M38 72 Q38 94 60 94 Q82 94 82 72 L78 60 L42 60 Z" fill="#FDBA74" stroke="#1E293B" stroke-width="3"/><ellipse class="f" cx="60" cy="50" rx="25" ry="21" fill="#FDBA74" stroke="#1E293B" stroke-width="3.2"/><path d="M54 30 L56 38 M60 29 L60 38 M66 30 L64 38 M36 48 L43 49 M37 55 L43 55 M84 48 L77 49 M83 55 L77 55" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/><circle class="fd" cx="51" cy="48" r="3.2" fill="#1E293B"/><circle class="fd" cx="69" cy="48" r="3.2" fill="#1E293B"/><polygon class="fd" points="56,55 64,55 60,59" fill="#1E293B"/><path d="M54 62 Q60 66 66 62" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/><path d="M80 86 Q95 84 94 70" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">tiger</div>
+        <div class="word-ar">نمر مخطط</div>
+        <div class="word-pron">تَايْڠَر</div>
+        <div class="word-ipa ipa">/ˈtaɪ.ɡɚ/</div>
+        <div class="word-note">يبدأ بصوت /t/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(2,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(2,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-3" onclick="speakCard(3,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف s</span><span class="letter-pill en">s</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="f" points="60,20 71,44 97,47 77,65 83,92 60,78 37,92 43,65 23,47 49,44" fill="#FDE047" stroke="#1E293B" stroke-width="3.4" stroke-linejoin="round"/><circle class="fd" cx="52" cy="56" r="3.2" fill="#1E293B"/><circle class="fd" cx="68" cy="56" r="3.2" fill="#1E293B"/><path d="M54 65 Q60 70 66 65" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">star</div>
+        <div class="word-ar">نجمة</div>
+        <div class="word-pron">سْتَار</div>
+        <div class="word-ipa ipa">/stɑːr/</div>
+        <div class="word-note">يبدأ بصوت /s/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(3,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(3,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-4" onclick="speakCard(4,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف p</span><span class="letter-pill en">p</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M72 56 L96 42 Q101 39 103 44 Q105 48 100 51 L75 65 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><ellipse class="f" cx="50" cy="68" rx="31" ry="15" fill="#CBD5E1" stroke="#1E293B" stroke-width="3.2"/><path class="fa" d="M19 68 V75 C19 84 33 90 50 90 C67 90 81 84 81 75 V68" fill="#94A3B8" stroke="#1E293B" stroke-width="3.2"/><ellipse cx="50" cy="68" rx="22" ry="9" fill="none" stroke="#1E293B" stroke-width="2.2"/></svg></div>
+        <div class="word-en en">pan</div>
+        <div class="word-ar">مقلاة</div>
+        <div class="word-pron">بَان</div>
+        <div class="word-ipa ipa">/pæn/</div>
+        <div class="word-note">كلمة ثلاثية CVC • صوت /p/ بهواء خفيف</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(4,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(4,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-5" onclick="speakCard(5,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف t</span><span class="letter-pill en">t</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><g class="fa" fill="#FDBA74" stroke="#1E293B" stroke-width="2.8"><ellipse cx="34" cy="50" rx="14" ry="8" transform="rotate(-35 34 50)"/><ellipse cx="44" cy="36" rx="14" ry="8" transform="rotate(-65 44 36)"/><ellipse cx="58" cy="32" rx="8" ry="14"/><ellipse cx="72" cy="38" rx="14" ry="8" transform="rotate(65 72 38)"/><ellipse cx="28" cy="64" rx="14" ry="8" transform="rotate(-10 28 64)"/></g><ellipse class="f" cx="56" cy="70" rx="22" ry="18" fill="#D97706" stroke="#1E293B" stroke-width="3.2"/><circle class="f" cx="76" cy="52" r="11" fill="#D97706" stroke="#1E293B" stroke-width="3"/><polygon class="fa" points="86,50 96,54 86,58" fill="#FACC15" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/><path class="fa" d="M84 58 Q87 65 82 65 Q79 65 81 59" fill="#EF4444" stroke="#1E293B" stroke-width="2"/><circle class="fd" cx="79" cy="49" r="2.5" fill="#1E293B"/><path d="M50 88 V98 M64 88 V98" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">turkey</div>
+        <div class="word-ar">ديك رومي</div>
+        <div class="word-pron">تِيرْكِي</div>
+        <div class="word-ipa ipa">/ˈtɝː.ki/</div>
+        <div class="word-note">يبدأ بصوت /t/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(5,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(5,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-6" onclick="speakCard(6,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف m</span><span class="letter-pill en">m</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><ellipse class="f" cx="60" cy="60" rx="30" ry="40" fill="#FDE68A" stroke="#1E293B" stroke-width="3.5" stroke-dasharray="9 3"/><ellipse class="fa" cx="60" cy="60" rx="21" ry="30" fill="#BAE6FD" stroke="#1E293B" stroke-width="3"/><line x1="48" y1="54" x2="60" y2="40" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/><line x1="54" y1="68" x2="70" y2="49" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">mirror</div>
+        <div class="word-ar">مرآة</div>
+        <div class="word-pron">مِرَر</div>
+        <div class="word-ipa ipa">/ˈmɪr.ɚ/</div>
+        <div class="word-note">يبدأ بصوت /m/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(6,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(6,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-7" onclick="speakCard(7,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف r</span><span class="letter-pill en">r</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="fa" points="48,32 72,32 79,42 60,54 41,42" fill="#7DD3FC" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><line x1="41" y1="42" x2="79" y2="42" stroke="#1E293B" stroke-width="2.2"/><line x1="54" y1="32" x2="50" y2="42" stroke="#1E293B" stroke-width="2"/><line x1="66" y1="32" x2="70" y2="42" stroke="#1E293B" stroke-width="2"/><circle class="f" cx="60" cy="74" r="23" fill="none" stroke="#FACC15" stroke-width="8"/><circle cx="60" cy="74" r="27" fill="none" stroke="#1E293B" stroke-width="3"/><circle cx="60" cy="74" r="19" fill="none" stroke="#1E293B" stroke-width="3"/></svg></div>
+        <div class="word-en en">ring</div>
+        <div class="word-ar">خاتم</div>
+        <div class="word-pron">رِنْڠ</div>
+        <div class="word-ipa ipa">/rɪŋ/</div>
+        <div class="word-note">يبدأ بصوت /r/ • وتنتهي بـ ng /ŋ/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(7,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(7,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-8" onclick="speakCard(8,'normal')">
+        <div class="card-meta"><span>ص 6 • حرف c</span><span class="letter-pill en">c</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M26 70 C26 42 44 34 62 34 C80 34 92 48 92 70 Z" fill="#60A5FA" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path class="fa" d="M26 70 Q46 62 66 70 Q44 82 20 76 Q22 71 26 70 Z" fill="#2563EB" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><path d="M62 34 Q72 52 72 70" fill="none" stroke="#1E293B" stroke-width="2.4"/><circle class="fd" cx="62" cy="32" r="3.5" fill="#1E293B"/></svg></div>
+        <div class="word-en en">cap</div>
+        <div class="word-ar">قبّعة (كاب)</div>
+        <div class="word-pron">كَاب</div>
+        <div class="word-ipa ipa">/kæp/</div>
+        <div class="word-note">كلمة ثلاثية CVC • حرف c يُنطق /k/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(8,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(8,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-9" onclick="speakCard(9,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف h</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M36 62 Q38 42 56 42 Q66 28 74 26 L78 36 Q88 38 92 46 Q92 52 82 52 L74 52 L74 88 L66 88 L66 72 L46 72 L46 88 L38 88 L38 72 Q26 72 24 82" fill="#D97706" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path class="fa" d="M64 32 Q54 36 52 46 M26 62 Q18 70 22 82" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/><circle class="fd" cx="76" cy="40" r="2.6" fill="#1E293B"/></svg></div>
+        <div class="word-en en">horse</div>
+        <div class="word-ar">حصان</div>
+        <div class="word-pron">هُورْس</div>
+        <div class="word-ipa ipa">/hɔːrs/</div>
+        <div class="word-note">يبدأ بصوت /h/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(9,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(9,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-10" onclick="speakCard(10,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف c</span><span class="letter-pill en">c</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="f" x="22" y="34" width="52" height="36" rx="5" fill="#CBD5E1" stroke="#1E293B" stroke-width="3.2"/><rect class="fa" x="28" y="40" width="40" height="24" rx="2" fill="#BAE6FD" stroke="#1E293B" stroke-width="2.4"/><rect class="f" x="42" y="70" width="12" height="8" fill="#94A3B8" stroke="#1E293B" stroke-width="2.6"/><rect class="f" x="26" y="78" width="44" height="10" rx="3" fill="#E2E8F0" stroke="#1E293B" stroke-width="2.8"/><rect class="f" x="80" y="34" width="18" height="54" rx="4" fill="#CBD5E1" stroke="#1E293B" stroke-width="3"/><circle class="fd" cx="89" cy="76" r="3" fill="#1E293B"/><line x1="84" y1="44" x2="94" y2="44" stroke="#1E293B" stroke-width="2.5"/></svg></div>
+        <div class="word-en en">computer</div>
+        <div class="word-ar">حاسوب</div>
+        <div class="word-pron">كَمْبْيُوتَر</div>
+        <div class="word-ipa ipa">/kəmˈpjuː.t̬ɚ/</div>
+        <div class="word-note">يبدأ بصوت /k/ (حرف c)</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(10,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(10,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-11" onclick="speakCard(11,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف o</span><span class="letter-pill en">o</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><ellipse class="f" cx="60" cy="72" rx="22" ry="22" fill="#D97706" stroke="#1E293B" stroke-width="3.2"/><ellipse class="fa" cx="60" cy="75" rx="13" ry="15" fill="#FEF3C7" stroke="#1E293B" stroke-width="2.2"/><circle class="f" cx="44" cy="34" r="6" fill="#D97706" stroke="#1E293B" stroke-width="2.8"/><circle class="f" cx="76" cy="34" r="6" fill="#D97706" stroke="#1E293B" stroke-width="2.8"/><ellipse class="f" cx="60" cy="44" rx="20" ry="16" fill="#D97706" stroke="#1E293B" stroke-width="3.2"/><circle class="fd" cx="52" cy="42" r="2.8" fill="#1E293B"/><circle class="fd" cx="68" cy="42" r="2.8" fill="#1E293B"/><ellipse class="fd" cx="60" cy="48" rx="4.5" ry="3" fill="#1E293B"/><path d="M54 53 Q60 56 66 53 M36 47 L46 48 M36 52 L46 51 M84 47 L74 48 M84 52 L74 51" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/><path class="f" d="M80 82 Q96 80 94 64" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">otter</div>
+        <div class="word-ar">قضّاعة (ثعلب الماء)</div>
+        <div class="word-pron">آتَر</div>
+        <div class="word-ipa ipa">/ˈɑː.t̬ɚ/</div>
+        <div class="word-note">يبدأ بصوت o القصير</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(11,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(11,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-12" onclick="speakCard(12,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف f</span><span class="letter-pill en">f</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="f" cx="60" cy="50" r="27" fill="#E0F2FE" stroke="#1E293B" stroke-width="3.2"/><ellipse class="fa" cx="60" cy="35" rx="7" ry="11" fill="#38BDF8" stroke="#1E293B" stroke-width="2.4"/><ellipse class="fa" cx="73" cy="57" rx="11" ry="7" transform="rotate(30 73 57)" fill="#38BDF8" stroke="#1E293B" stroke-width="2.4"/><ellipse class="fa" cx="47" cy="57" rx="11" ry="7" transform="rotate(-30 47 57)" fill="#38BDF8" stroke="#1E293B" stroke-width="2.4"/><circle class="f" cx="60" cy="50" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6"/><rect class="f" x="56" y="77" width="8" height="14" fill="#94A3B8" stroke="#1E293B" stroke-width="2.6"/><rect class="f" x="42" y="90" width="36" height="8" rx="4" fill="#64748B" stroke="#1E293B" stroke-width="2.8"/></svg></div>
+        <div class="word-en en">fan</div>
+        <div class="word-ar">مروحة</div>
+        <div class="word-pron">فَان</div>
+        <div class="word-ipa ipa">/fæn/</div>
+        <div class="word-note">كلمة ثلاثية CVC • يبدأ بصوت /f/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(12,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(12,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-13" onclick="speakCard(13,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف g</span><span class="letter-pill en">g</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="fa" cx="35" cy="42" r="9" fill="#92400E" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="85" cy="42" r="9" fill="#92400E" stroke="#1E293B" stroke-width="2.8"/><polygon class="f" points="48,66 72,66 80,92 40,92" fill="#F472B6" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><circle class="fa" cx="60" cy="46" r="19" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><path class="f" d="M41 44 Q48 26 60 28 Q72 26 79 44 Q70 36 60 38 Q50 36 41 44 Z" fill="#92400E" stroke="#1E293B" stroke-width="2.5"/><circle class="fd" cx="53" cy="47" r="2.8" fill="#1E293B"/><circle class="fd" cx="67" cy="47" r="2.8" fill="#1E293B"/><path d="M54 55 Q60 60 66 55" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/><line x1="53" y1="92" x2="53" y2="100" stroke="#1E293B" stroke-width="3"/><line x1="67" y1="92" x2="67" y2="100" stroke="#1E293B" stroke-width="3"/></svg></div>
+        <div class="word-en en">girl</div>
+        <div class="word-ar">بنت</div>
+        <div class="word-pron">ڠِيرْل</div>
+        <div class="word-ipa ipa">/ɡɝːl/</div>
+        <div class="word-note">إذا اعتمدتها المعلمة doll (دمية) يكون الحرف الأول d</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(13,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(13,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-14" onclick="speakCard(14,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف f</span><span class="letter-pill en">f</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M30 92 Q36 54 64 34 Q82 22 92 28 Q88 54 68 74 Q52 88 30 92 Z" fill="#BAE6FD" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path d="M24 98 Q52 68 86 32" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/><path d="M56 46 L48 44 M68 38 L62 34 M50 64 L62 66 M62 54 L74 56" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">feather</div>
+        <div class="word-ar">ريشة</div>
+        <div class="word-pron">فِذَر</div>
+        <div class="word-ipa ipa">/ˈfeð.ɚ/</div>
+        <div class="word-note">يبدأ بصوت /f/ • وea قصيرة /e/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(14,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(14,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-15" onclick="speakCard(15,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف h</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M60 90 C60 90 26 68 26 46 C26 34 35 26 46 26 C53 26 57 30 60 35 C63 30 67 26 74 26 C85 26 94 34 94 46 C94 68 60 90 60 90 Z" fill="#FB7185" stroke="#1E293B" stroke-width="3.5" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">heart</div>
+        <div class="word-ar">قلب</div>
+        <div class="word-pron">هَارْت</div>
+        <div class="word-ipa ipa">/hɑːrt/</div>
+        <div class="word-note">يبدأ بصوت /h/ • في البريطانية /hɑːt/ بلا r</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(15,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(15,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-16" onclick="speakCard(16,'normal')">
+        <div class="card-meta"><span>ص 7 • حرف r</span><span class="letter-pill en">r</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><g transform="rotate(42 60 60)"><path class="fa" d="M46 72 L34 86 L48 82 Z M74 72 L86 86 L72 82 Z" fill="#EF4444" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round"/><path class="f" d="M60 20 C72 32 76 52 74 78 L46 78 C44 52 48 32 60 20 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><circle class="fa" cx="60" cy="48" r="8" fill="#38BDF8" stroke="#1E293B" stroke-width="2.8"/><path class="fa" d="M52 78 Q60 96 68 78 Z" fill="#FACC15" stroke="#1E293B" stroke-width="2.6"/></g></svg></div>
+        <div class="word-en en">rocket</div>
+        <div class="word-ar">صاروخ</div>
+        <div class="word-pron">رَاكِت</div>
+        <div class="word-ipa ipa">/ˈrɑː.kɪt/</div>
+        <div class="word-note">يبدأ بصوت /r/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(16,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(16,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-17" onclick="speakCard(17,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف j</span><span class="letter-pill en">j</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="fa" cx="30" cy="48" r="7" fill="#FDE047" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="42" cy="28" r="7" fill="#38BDF8" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="62" cy="20" r="7" fill="#FB7185" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="82" cy="30" r="7" fill="#4ADE80" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="90" cy="50" r="7" fill="#A78BFA" stroke="#1E293B" stroke-width="2.8"/><circle class="f" cx="60" cy="58" r="16" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><path d="M46 50 Q52 38 62 42 Q70 38 74 50" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/><circle class="fd" cx="54" cy="58" r="2.4" fill="#1E293B"/><circle class="fd" cx="66" cy="58" r="2.4" fill="#1E293B"/><path d="M54 64 Q60 69 66 64" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/><path class="fa" d="M44 96 V78 L30 70 M76 96 V78 L90 70 M44 78 H76" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">juggle</div>
+        <div class="word-ar">يقذف ويلتقط الكرات</div>
+        <div class="word-pron">جَڠُل</div>
+        <div class="word-ipa ipa">/ˈdʒʌɡ.əl/</div>
+        <div class="word-note">يبدأ بصوت /dʒ/ (حرف j)</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(17,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(17,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-18" onclick="speakCard(18,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف l</span><span class="letter-pill en">l</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M30 44 L76 44 C86 44 92 52 92 62 C92 72 86 80 76 80 L30 80 Z" fill="#D97706" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><ellipse class="fa" cx="76" cy="62" rx="14" ry="18" fill="#FEF3C7" stroke="#1E293B" stroke-width="3.2"/><ellipse cx="76" cy="62" rx="7" ry="9" fill="none" stroke="#1E293B" stroke-width="2.2"/><path d="M52 44 L58 32 L66 36 L60 44" fill="#D97706" class="f" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round"/><line x1="36" y1="54" x2="54" y2="54" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/><line x1="42" y1="68" x2="58" y2="68" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">log</div>
+        <div class="word-ar">جذع خشبي</div>
+        <div class="word-pron">لَاڠ / لُوڠ</div>
+        <div class="word-ipa ipa">/lɑːɡ/</div>
+        <div class="word-note">كلمة ثلاثية CVC • يبدأ بصوت /l/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(18,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(18,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-19" onclick="speakCard(19,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف i</span><span class="letter-pill en">i</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><line x1="60" y1="22" x2="60" y2="38" stroke="#1E293B" stroke-width="3"/><polygon class="fa" points="60,22 76,27 60,33" fill="#EF4444" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/><path class="f" d="M24 84 A36 38 0 0 1 96 84 Z" fill="#E0F2FE" stroke="#1E293B" stroke-width="3.4"/><path d="M32 64 H88 M26 74 H94 M44 50 V64 M60 46 V64 M76 50 V64" stroke="#1E293B" stroke-width="2.2"/><path class="fa" d="M46 84 V68 A14 14 0 0 1 74 68 V84 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/><path d="M52 84 V71 A8 8 0 0 1 68 71 V84" fill="#BAE6FD" class="fa" stroke="#1E293B" stroke-width="2.6"/></svg></div>
+        <div class="word-en en">igloo</div>
+        <div class="word-ar">بيت ثلجي</div>
+        <div class="word-pron">إِڠْلُو</div>
+        <div class="word-ipa ipa">/ˈɪɡ.luː/</div>
+        <div class="word-note">يبدأ بصوت i القصير /ɪ/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(19,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(19,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-20" onclick="speakCard(20,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف l</span><span class="letter-pill en">l</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M48 64 C48 40 94 40 94 64 C94 74 88 78 48 78 Z" fill="#EF4444" stroke="#1E293B" stroke-width="3.2"/><circle class="fa" cx="38" cy="62" r="14" fill="#FEF3C7" stroke="#1E293B" stroke-width="3"/><circle class="fd" cx="62" cy="54" r="4.2" fill="#1E293B"/><circle class="fd" cx="76" cy="52" r="4.2" fill="#1E293B"/><circle class="fd" cx="72" cy="67" r="4.2" fill="#1E293B"/><circle class="fd" cx="34" cy="60" r="2.6" fill="#1E293B"/><circle class="fd" cx="43" cy="60" r="2.6" fill="#1E293B"/><path d="M35 67 Q39 70 43 67 M34 48 Q30 34 24 36 M42 48 Q46 34 52 36 M54 78 L52 88 M68 78 L68 88 M82 78 L84 88" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">ladybug</div>
+        <div class="word-ar">دعسوقة</div>
+        <div class="word-pron">لَيْدِيبَڠ</div>
+        <div class="word-ipa ipa">/ˈleɪ.di.bʌɡ/</div>
+        <div class="word-note">وفي البريطانية أيضًا ladybird • تبدأ بـ l</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(20,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(20,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-21" onclick="speakCard(21,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف b</span><span class="letter-pill en">b</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><ellipse class="f" cx="38" cy="52" rx="18" ry="14" fill="#F472B6" stroke="#1E293B" stroke-width="3"/><ellipse class="f" cx="82" cy="52" rx="18" ry="14" fill="#F472B6" stroke="#1E293B" stroke-width="3"/><ellipse class="fa" cx="42" cy="72" rx="14" ry="11" fill="#38BDF8" stroke="#1E293B" stroke-width="3"/><ellipse class="fa" cx="78" cy="72" rx="14" ry="11" fill="#38BDF8" stroke="#1E293B" stroke-width="3"/><ellipse class="fa" cx="60" cy="60" rx="5.5" ry="22" fill="#FEF08A" stroke="#1E293B" stroke-width="2.8"/><path d="M57 39 Q50 26 44 26 M63 39 Q70 26 76 26" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/><circle cx="36" cy="52" r="4" fill="#FFF" stroke="#1E293B" stroke-width="2"/><circle cx="84" cy="52" r="4" fill="#FFF" stroke="#1E293B" stroke-width="2"/></svg></div>
+        <div class="word-en en">butterfly</div>
+        <div class="word-ar">فراشة</div>
+        <div class="word-pron">بَتَرْفْلَاي</div>
+        <div class="word-ipa ipa">/ˈbʌt̬.ɚ.flaɪ/</div>
+        <div class="word-note">تبدأ بـ b (وإذا سمّتها المعلمة insect حشرة فالحرف i)</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(21,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(21,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-22" onclick="speakCard(22,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف h</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="fa" x="34" y="60" width="52" height="32" rx="3" fill="#FEF3C7" stroke="#1E293B" stroke-width="3.2"/><path class="f" d="M22 64 Q40 30 60 24 Q80 30 98 64 Q88 68 80 62 Q70 68 60 62 Q50 68 40 62 Q30 68 22 64 Z" fill="#F59E0B" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path class="f" d="M48 92 V74 A12 12 0 0 1 72 74 V92 Z" fill="#B45309" stroke="#1E293B" stroke-width="2.8"/><line x1="60" y1="64" x2="60" y2="92" stroke="#1E293B" stroke-width="2.2"/></svg></div>
+        <div class="word-en en">hut</div>
+        <div class="word-ar">كوخ</div>
+        <div class="word-pron">هَت</div>
+        <div class="word-ipa ipa">/hʌt/</div>
+        <div class="word-note">كلمة ثلاثية CVC • يبدأ بصوت /h/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(22,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(22,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-23" onclick="speakCard(23,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف u</span><span class="letter-pill en">u</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path d="M60 26 V84 Q60 94 51 94 Q44 94 44 87" fill="none" stroke="#1E293B" stroke-width="3.8" stroke-linecap="round"/><path class="f" d="M24 60 C24 38 40 28 60 28 C80 28 96 38 96 60 Q84 54 72 60 Q60 54 48 60 Q36 54 24 60 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path d="M48 60 Q50 38 60 28 Q70 38 72 60" fill="none" stroke="#1E293B" stroke-width="2.4"/></svg></div>
+        <div class="word-en en">umbrella</div>
+        <div class="word-ar">مظلّة</div>
+        <div class="word-pron">أَمْبْرِلَا</div>
+        <div class="word-ipa ipa">/ʌmˈbrel.ə/</div>
+        <div class="word-note">تبدأ بصوت u القصير /ʌ/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(23,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(23,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-24" onclick="speakCard(24,'normal')">
+        <div class="card-meta"><span>ص 8 • حرف j</span><span class="letter-pill en">j</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path d="M74 44 Q94 44 94 60 Q94 76 76 76" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/><path class="f" d="M44 32 H76 L72 42 C82 52 84 82 68 92 H52 C36 82 38 52 48 42 Z" fill="#FDBA74" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path d="M44 64 L52 58 L60 64 L68 58 L76 64" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">jug</div>
+        <div class="word-ar">إبريق</div>
+        <div class="word-pron">جَڠ</div>
+        <div class="word-ipa ipa">/dʒʌɡ/</div>
+        <div class="word-note">كلمة ثلاثية CVC • يبدأ بصوت /dʒ/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(24,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(24,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-25" onclick="speakCard(25,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-at)</span><span class="letter-pill en">r</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="f" cx="46" cy="36" r="11" fill="#CBD5E1" stroke="#1E293B" stroke-width="3"/><circle class="f" cx="66" cy="34" r="11" fill="#CBD5E1" stroke="#1E293B" stroke-width="3"/><path class="f" d="M36 74 C36 50 56 42 74 48 C84 52 90 60 88 66 C86 72 78 72 74 78 C70 86 42 86 36 74 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="3.2"/><path d="M36 78 Q20 76 22 54" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/><circle class="fd" cx="72" cy="56" r="2.8" fill="#1E293B"/><circle class="fd" cx="88" cy="62" r="3" fill="#1E293B"/><path d="M88 62 L98 58 M88 64 L98 66" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">rat</div>
+        <div class="word-ar">جرذ / فأر كبير</div>
+        <div class="word-pron">رَات</div>
+        <div class="word-ipa ipa">/ræt/</div>
+        <div class="word-note">تنتهي بـ at • أصواتها: r - a - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(25,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(25,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-26" onclick="speakCard(26,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-at)</span><span class="letter-pill en">m</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="f" points="22,74 48,40 98,50 72,84" fill="#FDBA74" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><line x1="36" y1="62" x2="86" y2="72" stroke="#1E293B" stroke-width="2.4"/><line x1="42" y1="52" x2="92" y2="62" stroke="#1E293B" stroke-width="2.4"/><path d="M22 74 L16 80 M32 76 L26 82 M42 78 L36 84 M52 80 L46 86 M62 82 L56 88 M72 84 L66 90" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">mat</div>
+        <div class="word-ar">حصيرة / بساط</div>
+        <div class="word-pron">مَات</div>
+        <div class="word-ipa ipa">/mæt/</div>
+        <div class="word-note">تنتهي بـ at • أصواتها: m - a - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(26,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(26,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-27" onclick="speakCard(27,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-at)</span><span class="letter-pill en">s</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path d="M36 50 V90 M36 74 H66 V90" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/><circle class="fa" cx="54" cy="36" r="12" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><circle class="fd" cx="58" cy="35" r="2" fill="#1E293B"/><path class="f" d="M46 48 H62 V72 H80 V88 H70 V78 H46 Z" fill="#60A5FA" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">sat</div>
+        <div class="word-ar">جَلَسَ</div>
+        <div class="word-pron">سَات</div>
+        <div class="word-ipa ipa">/sæt/</div>
+        <div class="word-note">الماضي من sit • أصواتها: s - a - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(27,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(27,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-28" onclick="speakCard(28,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-ip)</span><span class="letter-pill en">r</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="f" points="26,38 56,38 52,52 58,64 50,76 56,88 26,88" fill="#FEF9C3" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><polygon class="f" points="64,38 94,38 94,88 64,88 58,76 66,64 60,52" fill="#FEF9C3" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><path d="M60 22 V32 M48 25 L52 33 M72 25 L68 33" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">rip</div>
+        <div class="word-ar">يمزّق</div>
+        <div class="word-pron">رِب</div>
+        <div class="word-ipa ipa">/rɪp/</div>
+        <div class="word-note">تنتهي بـ ip • أصواتها: r - i - p</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(28,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(28,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-29" onclick="speakCard(29,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-op)</span><span class="letter-pill en">t</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="fa" x="55" y="22" width="10" height="14" rx="3" fill="#FACC15" stroke="#1E293B" stroke-width="2.8"/><polygon class="f" points="30,58 60,36 90,58 60,94" fill="#38BDF8" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><path d="M36 56 Q60 66 84 56 M44 70 Q60 77 76 70" fill="none" stroke="#1E293B" stroke-width="2.6"/></svg></div>
+        <div class="word-en en">top</div>
+        <div class="word-ar">بلبل دوّار</div>
+        <div class="word-pron">تَاب</div>
+        <div class="word-ipa ipa">/tɑːp/</div>
+        <div class="word-note">تنتهي بـ op • أصواتها: t - o - p</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(29,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(29,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-30" onclick="speakCard(30,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-at)</span><span class="letter-pill en">c</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="f" points="36,44 38,24 52,36" fill="#FDBA74" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><polygon class="f" points="84,44 82,24 68,36" fill="#FDBA74" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><ellipse class="f" cx="60" cy="76" rx="20" ry="16" fill="#FDBA74" stroke="#1E293B" stroke-width="3"/><ellipse class="f" cx="60" cy="48" rx="23" ry="18" fill="#FDBA74" stroke="#1E293B" stroke-width="3.2"/><circle class="fd" cx="51" cy="46" r="2.8" fill="#1E293B"/><circle class="fd" cx="69" cy="46" r="2.8" fill="#1E293B"/><polygon class="fd" points="57,52 63,52 60,55" fill="#1E293B"/><path d="M54 58 Q57 61 60 58 Q63 61 66 58 M32 48 L42 50 M32 54 L42 54 M88 48 L78 50 M88 54 L78 54 M80 82 Q96 80 94 66" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">cat</div>
+        <div class="word-ar">قطة</div>
+        <div class="word-pron">كَات</div>
+        <div class="word-ipa ipa">/kæt/</div>
+        <div class="word-note">تنتهي بـ at • أصواتها: c - a - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(30,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(30,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-31" onclick="speakCard(31,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-og)</span><span class="letter-pill en">f</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M26 56 H92 A12 12 0 0 0 92 34 A17 17 0 0 0 58 28 A14 14 0 0 0 26 56 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="3"/><polygon class="fa" points="34,88 42,66 50,88" fill="#4ADE80" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/><polygon class="fa" points="70,88 78,66 86,88" fill="#4ADE80" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/><line x1="22" y1="88" x2="98" y2="88" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/><path d="M28 66 H88 M34 76 H86" stroke="#1E293B" stroke-width="2.4" stroke-dasharray="6 4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">fog</div>
+        <div class="word-ar">ضباب</div>
+        <div class="word-pron">فَاڠ / فُوڠ</div>
+        <div class="word-ipa ipa">/fɑːɡ/</div>
+        <div class="word-note">تنتهي بـ og • أصواتها: f - o - g</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(31,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(31,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-32" onclick="speakCard(32,'normal')">
+        <div class="card-meta"><span>ص 9 • CVC (-ag)</span><span class="letter-pill en">b</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path d="M48 34 Q60 20 72 34" fill="none" stroke="#1E293B" stroke-width="3.6" stroke-linecap="round"/><rect class="f" x="32" y="34" width="56" height="58" rx="14" fill="#60A5FA" stroke="#1E293B" stroke-width="3.2"/><rect class="fa" x="40" y="60" width="40" height="24" rx="7" fill="#FDE047" stroke="#1E293B" stroke-width="2.8"/><line x1="44" y1="68" x2="76" y2="68" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">bag</div>
+        <div class="word-ar">حقيبة</div>
+        <div class="word-pron">بَاڠ</div>
+        <div class="word-ipa ipa">/bæɡ/</div>
+        <div class="word-note">تنتهي بـ ag • أصواتها: b - a - g</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(32,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(32,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-33" onclick="speakCard(33,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-og)</span><span class="letter-pill en">j</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="fa" cx="64" cy="30" r="11" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><circle class="fd" cx="68" cy="29" r="2" fill="#1E293B"/><path class="f" d="M56 42 L70 42 L68 64 L54 64 Z" fill="#4ADE80" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><path d="M58 46 L42 54 M68 48 L82 44 M56 64 L40 78 L46 88 M66 64 L78 78 L72 90 M22 50 H36 M18 60 H32" fill="none" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">jog</div>
+        <div class="word-ar">يهرول</div>
+        <div class="word-pron">جَاڠ / جُوڠ</div>
+        <div class="word-ipa ipa">/dʒɑːɡ/</div>
+        <div class="word-note">تنتهي بـ og • أصواتها: j - o - g</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(33,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(33,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-34" onclick="speakCard(34,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-op)</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><ellipse class="f" cx="56" cy="64" rx="22" ry="15" fill="#E2E8F0" stroke="#1E293B" stroke-width="3.2"/><circle class="f" cx="76" cy="48" r="11" fill="#E2E8F0" stroke="#1E293B" stroke-width="3"/><ellipse class="fa" cx="70" cy="32" rx="4.5" ry="11" transform="rotate(-15 70 32)" fill="#FBCFE8" stroke="#1E293B" stroke-width="2.6"/><circle class="f" cx="32" cy="66" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.8"/><circle class="fd" cx="80" cy="46" r="2.2" fill="#1E293B"/><path d="M40 86 Q60 76 80 86" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-dasharray="5 4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">hop</div>
+        <div class="word-ar">يقفز (قفزة خفيفة)</div>
+        <div class="word-pron">هَاب</div>
+        <div class="word-ipa ipa">/hɑːp/</div>
+        <div class="word-note">تنتهي بـ op • أصواتها: h - o - p</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(34,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(34,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-35" onclick="speakCard(35,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-am)</span><span class="letter-pill en">j</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="fa" x="40" y="28" width="40" height="10" rx="4" fill="#EF4444" stroke="#1E293B" stroke-width="3"/><rect class="f" x="34" y="38" width="52" height="52" rx="12" fill="#FCA5A5" stroke="#1E293B" stroke-width="3.2"/><rect x="42" y="50" width="36" height="28" rx="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/><path class="fa" d="M60 56 C54 56 51 64 60 72 C69 64 66 56 60 56 Z" fill="#EF4444" stroke="#1E293B" stroke-width="2"/></svg></div>
+        <div class="word-en en">jam</div>
+        <div class="word-ar">مربّى</div>
+        <div class="word-pron">جَام</div>
+        <div class="word-ipa ipa">/dʒæm/</div>
+        <div class="word-note">تنتهي بـ am • أصواتها: j - a - m</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(35,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(35,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-36" onclick="speakCard(36,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-ot)</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="f" x="34" y="26" width="14" height="50" rx="7" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/><circle class="fa" cx="41" cy="78" r="12" fill="#EF4444" stroke="#1E293B" stroke-width="3"/><line x1="41" y1="44" x2="41" y2="74" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/><circle class="fa" cx="76" cy="40" r="11" fill="#FACC15" stroke="#1E293B" stroke-width="2.8"/><path d="M68 62 Q64 72 68 82 M78 62 Q74 72 78 82 M88 62 Q84 72 88 82" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">hot</div>
+        <div class="word-ar">ساخن / حارّ</div>
+        <div class="word-pron">هَات</div>
+        <div class="word-ipa ipa">/hɑːt/</div>
+        <div class="word-note">تنتهي بـ ot • أصواتها: h - o - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(36,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(36,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-37" onclick="speakCard(37,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-ug)</span><span class="letter-pill en">b</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><ellipse class="f" cx="60" cy="64" rx="22" ry="24" fill="#A3E635" stroke="#1E293B" stroke-width="3.2"/><path class="fa" d="M40 50 Q60 32 80 50 Z" fill="#4ADE80" stroke="#1E293B" stroke-width="3"/><line x1="60" y1="50" x2="60" y2="88" stroke="#1E293B" stroke-width="2.8"/><circle class="fd" cx="50" cy="64" r="3.5" fill="#1E293B"/><circle class="fd" cx="70" cy="64" r="3.5" fill="#1E293B"/><circle class="fd" cx="52" cy="76" r="3" fill="#1E293B"/><circle class="fd" cx="68" cy="76" r="3" fill="#1E293B"/><path d="M52 38 Q46 26 38 28 M68 38 Q74 26 82 28 M38 58 L26 54 M38 70 L26 74 M82 58 L94 54 M82 70 L94 74" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">bug</div>
+        <div class="word-ar">حشرة</div>
+        <div class="word-pron">بَڠ</div>
+        <div class="word-ipa ipa">/bʌɡ/</div>
+        <div class="word-note">تنتهي بـ ug • أصواتها: b - u - g</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(37,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(37,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-38" onclick="speakCard(38,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-am)</span><span class="letter-pill en">r</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="fa" d="M44 38 C24 22 18 52 36 56 M76 38 C96 22 102 52 84 56" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/><ellipse class="f" cx="60" cy="68" rx="26" ry="22" fill="#F1F5F9" stroke="#1E293B" stroke-width="3.2"/><ellipse class="fa" cx="60" cy="54" rx="16" ry="16" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><circle class="fd" cx="54" cy="52" r="2.6" fill="#1E293B"/><circle class="fd" cx="66" cy="52" r="2.6" fill="#1E293B"/><path d="M57 60 L60 63 L63 60 M46 88 V96 M74 88 V96" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">ram</div>
+        <div class="word-ar">كبش</div>
+        <div class="word-pron">رَام</div>
+        <div class="word-ipa ipa">/ræm/</div>
+        <div class="word-note">تنتهي بـ am • أصواتها: r - a - m</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(38,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(38,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-39" onclick="speakCard(39,'normal')">
+        <div class="card-meta"><span>ص 10 • CVC (-it)</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M30 88 L76 32 Q81 27 86 32 Q90 36 84 42 L40 94 Z" fill="#FDBA74" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><circle class="fa" cx="76" cy="74" r="12" fill="#FEF08A" stroke="#1E293B" stroke-width="3"/><path d="M68 68 Q76 74 68 80 M84 68 Q76 74 84 80 M44 40 L52 46 M36 52 L46 54" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">hit</div>
+        <div class="word-ar">يضرب</div>
+        <div class="word-pron">هِت</div>
+        <div class="word-ipa ipa">/hɪt/</div>
+        <div class="word-note">تنتهي بـ it • أصواتها: h - i - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(39,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(39,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-40" onclick="speakCard(40,'normal')">
+        <div class="card-meta"><span>ص 11 • CVC (-at)</span><span class="letter-pill en">b</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M18 56 Q34 36 48 54 L60 44 L72 54 Q86 36 102 56 Q90 66 84 74 Q76 64 68 72 L60 82 L52 72 Q44 64 36 74 Q30 66 18 56 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><circle class="fa" cx="60" cy="52" r="12" fill="#CBD5E1" stroke="#1E293B" stroke-width="2.8"/><polygon class="f" points="51,42 53,32 58,40" fill="#94A3B8" stroke="#1E293B" stroke-width="2.4"/><polygon class="f" points="69,42 67,32 62,40" fill="#94A3B8" stroke="#1E293B" stroke-width="2.4"/><circle class="fd" cx="56" cy="51" r="2.2" fill="#1E293B"/><circle class="fd" cx="64" cy="51" r="2.2" fill="#1E293B"/></svg></div>
+        <div class="word-en en">bat</div>
+        <div class="word-ar">خفّاش</div>
+        <div class="word-pron">بَات</div>
+        <div class="word-ipa ipa">/bæt/</div>
+        <div class="word-note">تنتهي بـ at • أصواتها: b - a - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(40,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(40,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-41" onclick="speakCard(41,'normal')">
+        <div class="card-meta"><span>ص 12 • حرف i</span><span class="letter-pill en">i</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="fa" x="44" y="26" width="32" height="12" rx="3" fill="#475569" stroke="#1E293B" stroke-width="3"/><path class="f" d="M36 48 Q36 38 46 38 H74 Q84 38 84 48 V84 Q84 92 76 92 H44 Q36 92 36 84 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="3.2"/><rect x="44" y="54" width="32" height="22" rx="3" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/><text x="60" y="70" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-size="13" font-weight="900" fill="#1E293B">INK</text></svg></div>
+        <div class="word-en en">ink</div>
+        <div class="word-ar">حبر</div>
+        <div class="word-pron">إِنْك</div>
+        <div class="word-ipa ipa">/ɪŋk/</div>
+        <div class="word-note">تبدأ بصوت i القصير /ɪ/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(41,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(41,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-42" onclick="speakCard(42,'normal')">
+        <div class="card-meta"><span>ص 12 • حرف f</span><span class="letter-pill en">f</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><polygon class="f" points="60,26 94,52 94,90 26,90 26,52" fill="#FCA5A5" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><rect class="fa" x="44" y="58" width="32" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="2.8"/><line x1="44" y1="58" x2="76" y2="90" stroke="#1E293B" stroke-width="2.4"/><line x1="76" y1="58" x2="44" y2="90" stroke="#1E293B" stroke-width="2.4"/><rect class="fa" x="52" y="38" width="16" height="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/></svg></div>
+        <div class="word-en en">farm</div>
+        <div class="word-ar">مزرعة</div>
+        <div class="word-pron">فَارْم</div>
+        <div class="word-ipa ipa">/fɑːrm/</div>
+        <div class="word-note">تبدأ بصوت /f/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(42,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(42,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-43" onclick="speakCard(43,'normal')">
+        <div class="card-meta"><span>ص 12 • حرف u</span><span class="letter-pill en">u</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M34 94 Q38 70 60 70 Q82 70 86 94 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="3"/><line x1="48" y1="73" x2="48" y2="94" stroke="#1E293B" stroke-width="3"/><line x1="60" y1="70" x2="60" y2="94" stroke="#1E293B" stroke-width="3"/><line x1="72" y1="73" x2="72" y2="94" stroke="#1E293B" stroke-width="3"/><circle class="fa" cx="60" cy="50" r="18" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><path class="f" d="M42 42 C42 28 78 28 78 42 Z" fill="#3B82F6" stroke="#1E293B" stroke-width="3"/><line x1="38" y1="42" x2="86" y2="42" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round"/><circle class="fd" cx="53" cy="51" r="2.5" fill="#1E293B"/><circle class="fd" cx="67" cy="51" r="2.5" fill="#1E293B"/><path d="M54 58 Q60 63 66 58" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">umpire</div>
+        <div class="word-ar">حَكَم رياضي</div>
+        <div class="word-pron">أَمْبَايَر</div>
+        <div class="word-ipa ipa">/ˈʌm.paɪr/</div>
+        <div class="word-note">تبدأ بصوت u القصير /ʌ/ مثل umbrella</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(43,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(43,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-44" onclick="speakCard(44,'normal')">
+        <div class="card-meta"><span>ص 12 • حرف m</span><span class="letter-pill en">m</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="f" cx="30" cy="54" r="10" fill="#B45309" stroke="#1E293B" stroke-width="3"/><circle class="f" cx="90" cy="54" r="10" fill="#B45309" stroke="#1E293B" stroke-width="3"/><circle class="f" cx="60" cy="58" r="26" fill="#B45309" stroke="#1E293B" stroke-width="3.2"/><ellipse class="fa" cx="60" cy="64" rx="19" ry="15" fill="#FDE68A" stroke="#1E293B" stroke-width="2.4"/><circle class="fd" cx="51" cy="54" r="3" fill="#1E293B"/><circle class="fd" cx="69" cy="54" r="3" fill="#1E293B"/><path d="M52 68 Q60 75 68 68" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">monkey</div>
+        <div class="word-ar">قرد</div>
+        <div class="word-pron">مَنْكِي</div>
+        <div class="word-ipa ipa">/ˈmʌŋ.ki/</div>
+        <div class="word-note">يبدأ بصوت /m/</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(44,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(44,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-45" onclick="speakCard(45,'normal')">
+        <div class="card-meta"><span>ص 13 • CVC (-ip)</span><span class="letter-pill en">s</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="fa" cx="56" cy="44" r="18" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><path d="M38 40 Q48 24 66 28 Q74 32 74 42" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/><circle class="fd" cx="50" cy="43" r="2.5" fill="#1E293B"/><circle class="fd" cx="62" cy="43" r="2.5" fill="#1E293B"/><polygon class="f" points="56,66 84,66 79,94 61,94" fill="#38BDF8" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/><path d="M70 66 L64 54 L58 54" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="word-en en">sip</div>
+        <div class="word-ar">يرتشف</div>
+        <div class="word-pron">سِب</div>
+        <div class="word-ipa ipa">/sɪp/</div>
+        <div class="word-note">أصواتها: s - i - p • فرّقي بينها وبين lip</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(45,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(45,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-46" onclick="speakCard(46,'normal')">
+        <div class="card-meta"><span>ص 13 • CVC (-et)</span><span class="letter-pill en">j</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M22 66 L50 56 L66 30 L76 32 L66 56 L92 48 L98 56 L86 64 L64 68 L70 90 L60 90 L50 68 L22 72 Z" fill="#93C5FD" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><circle cx="76" cy="54" r="3.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/></svg></div>
+        <div class="word-en en">jet</div>
+        <div class="word-ar">طائرة نفّاثة</div>
+        <div class="word-pron">جِت</div>
+        <div class="word-ipa ipa">/dʒet/</div>
+        <div class="word-note">أصواتها: j - e - t</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(46,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(46,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-47" onclick="speakCard(47,'normal')">
+        <div class="card-meta"><span>ص 13 • CVC (-ip)</span><span class="letter-pill en">l</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="f" d="M24 62 Q42 40 60 52 Q78 40 96 62 Q60 88 24 62 Z" fill="#FB7185" stroke="#1E293B" stroke-width="3.4" stroke-linejoin="round"/><path d="M28 62 Q60 66 92 62" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">lip</div>
+        <div class="word-ar">شفة</div>
+        <div class="word-pron">لِب</div>
+        <div class="word-ipa ipa">/lɪp/</div>
+        <div class="word-note">أصواتها: l - i - p</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(47,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(47,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-48" onclick="speakCard(48,'normal')">
+        <div class="card-meta"><span>ص 14 • CVC (-am)</span><span class="letter-pill en">t</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><circle class="fa" cx="60" cy="24" r="7" fill="#EF4444" stroke="#1E293B" stroke-width="2.8"/><path class="f" d="M26 52 C26 30 94 30 94 52 C94 62 84 66 60 66 C36 66 26 62 26 52 Z" fill="#60A5FA" stroke="#1E293B" stroke-width="3.2"/><path d="M44 36 Q40 50 44 64 M60 32 V66 M76 36 Q80 50 76 64" fill="none" stroke="#1E293B" stroke-width="2.4"/><rect class="fa" x="34" y="64" width="52" height="10" rx="4" fill="#1D4ED8" stroke="#1E293B" stroke-width="2.8"/><circle class="fa" cx="60" cy="84" r="12" fill="#FDE6D0" stroke="#1E293B" stroke-width="2.6" opacity="0.9"/><circle class="fd" cx="55" cy="82" r="2" fill="#1E293B"/><circle class="fd" cx="65" cy="82" r="2" fill="#1E293B"/></svg></div>
+        <div class="word-en en">tam</div>
+        <div class="word-ar">قبّعة صوفية ذات كرة</div>
+        <div class="word-pron">تَام</div>
+        <div class="word-ipa ipa">/tæm/</div>
+        <div class="word-note">وردت في ص 22 • وإن سمّته المعلمة Sam يُكتب بحرف كبير</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(48,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(48,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-49" onclick="speakCard(49,'normal')">
+        <div class="card-meta"><span>ص 16 • CVC (-op)</span><span class="letter-pill en">m</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><rect class="fa" x="56" y="20" width="8" height="44" rx="3" fill="#D97706" stroke="#1E293B" stroke-width="3"/><path class="f" d="M46 62 H74 L86 90 Q76 96 68 90 Q60 96 52 90 Q44 96 34 90 Z" fill="#BAE6FD" stroke="#1E293B" stroke-width="3.2" stroke-linejoin="round"/><line x1="52" y1="68" x2="46" y2="88" stroke="#1E293B" stroke-width="2.4"/><line x1="60" y1="68" x2="60" y2="90" stroke="#1E293B" stroke-width="2.4"/><line x1="68" y1="68" x2="74" y2="88" stroke="#1E293B" stroke-width="2.4"/></svg></div>
+        <div class="word-en en">mop</div>
+        <div class="word-ar">ممسحة</div>
+        <div class="word-pron">مَاب</div>
+        <div class="word-ipa ipa">/mɑːp/</div>
+        <div class="word-note">أصواتها: m - o - p</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(49,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(49,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+
+      <div class="flash-card" id="fc-50" onclick="speakCard(50,'normal')">
+        <div class="card-meta"><span>ص 17 • CVC (-ug)</span><span class="letter-pill en">h</span></div>
+        <div class="icon-wrap"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" class="icon-svg" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="#1E293B" stroke-width="4"/><path class="fa" d="M74 28 C74 22 80 22 80 27 C80 22 86 22 86 28 C86 34 80 39 80 39 C80 39 74 34 74 28 Z" fill="#FB7185" stroke="#1E293B" stroke-width="2.4"/><circle class="f" cx="46" cy="48" r="16" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><circle class="f" cx="72" cy="58" r="14" fill="#FDE6D0" stroke="#1E293B" stroke-width="3"/><path class="fa" d="M28 92 Q30 68 50 68 H74 Q90 68 92 92 Z" fill="#A7F3D0" stroke="#1E293B" stroke-width="3"/><path d="M41 47 Q44 44 47 47 M50 47 Q53 44 56 47 M67 57 Q70 54 73 57 M76 57 Q79 54 82 57" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/><path d="M44 54 Q48 58 52 54 M70 64 Q74 68 78 64" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <div class="word-en en">hug</div>
+        <div class="word-ar">يعانق</div>
+        <div class="word-pron">هَڠ</div>
+        <div class="word-ipa ipa">/hʌɡ/</div>
+        <div class="word-note">أصواتها: h - u - g</div>
+        <div class="btn-row" onclick="event.stopPropagation()">
+          <button class="mini-aud" onclick="speakCard(50,'normal')">🔊 استمع</button>
+          <button class="mini-aud slow" onclick="speakCard(50,'slow')">🐢 بطيء</button>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="view-games" class="view">
+      <div class="game-panel">
+        <div class="game-setup-row">
+          <select id="game-cat" class="select-in"></select>
+          <select id="game-len" class="select-in">
+            <option value="5">5 أسئلة</option>
+            <option value="10">10 أسئلة</option>
+          </select>
+          <button class="big-btn navy" onclick="startGame()">🚀 ابدأ اللعبة</button>
+        </div>
+        <div id="game-stage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 متجر <b>رف وملف</b> — أيقونات مراجعة الصوتيات KG3 • النطق والرموز الصوتية مدقّقة وفق <b>Cambridge Dictionary</b> و<b>Oxford</b>
+  </footer>
+
+  <script>
+    const DB = {"categories": [{"id": "all", "label": "📚 الكل"}, {"id": "p6", "label": "⭐ ص 6 (الحرف الأول)"}, {"id": "p7", "label": "⭐ ص 7 (الحرف الأول)"}, {"id": "p8", "label": "⭐ ص 8 (الحرف الأول)"}, {"id": "p9_10", "label": "🔗 ص 9–10 (التوصيل CVC)"}, {"id": "p11_17", "label": "✏️ ص 11–17 (إكمال وكتابة)"}], "cards": [{"id": 1, "cat": "p6", "tag": "ص 6 • حرف d", "word": "dinosaur", "ar": "ديناصور", "first": "d", "ipaUS": "/ˈdaɪ.nə.sɔːr/", "ipaUK": "/ˈdaɪ.nə.sɔː/", "arUS": "دَايْنَسُور", "arUK": "دَايْنَسُو", "note": "ملاحظة: يبدأ بـ d (غير موجود في خيارات الورقة، يُكتب بجانب الصورة)"}, {"id": 2, "cat": "p6", "tag": "ص 6 • حرف t", "word": "tiger", "ar": "نمر مخطط", "first": "t", "ipaUS": "/ˈtaɪ.ɡɚ/", "ipaUK": "/ˈtaɪ.ɡə/", "arUS": "تَايْڠَر", "arUK": "تَايْڠَ", "note": "يبدأ بصوت /t/"}, {"id": 3, "cat": "p6", "tag": "ص 6 • حرف s", "word": "star", "ar": "نجمة", "first": "s", "ipaUS": "/stɑːr/", "ipaUK": "/stɑː/", "arUS": "سْتَار", "arUK": "سْتَا", "note": "يبدأ بصوت /s/"}, {"id": 4, "cat": "p6", "tag": "ص 6 • حرف p", "word": "pan", "ar": "مقلاة", "first": "p", "ipaUS": "/pæn/", "ipaUK": "/pæn/", "arUS": "بَان", "arUK": "بَان", "note": "كلمة ثلاثية CVC • صوت /p/ بهواء خفيف"}, {"id": 5, "cat": "p6", "tag": "ص 6 • حرف t", "word": "turkey", "ar": "ديك رومي", "first": "t", "ipaUS": "/ˈtɝː.ki/", "ipaUK": "/ˈtɜː.ki/", "arUS": "تِيرْكِي", "arUK": "تِيرْكِي", "note": "يبدأ بصوت /t/"}, {"id": 6, "cat": "p6", "tag": "ص 6 • حرف m", "word": "mirror", "ar": "مرآة", "first": "m", "ipaUS": "/ˈmɪr.ɚ/", "ipaUK": "/ˈmɪr.ə/", "arUS": "مِرَر", "arUK": "مِرَ", "note": "يبدأ بصوت /m/"}, {"id": 7, "cat": "p6", "tag": "ص 6 • حرف r", "word": "ring", "ar": "خاتم", "first": "r", "ipaUS": "/rɪŋ/", "ipaUK": "/rɪŋ/", "arUS": "رِنْڠ", "arUK": "رِنْڠ", "note": "يبدأ بصوت /r/ • وتنتهي بـ ng /ŋ/"}, {"id": 8, "cat": "p6", "tag": "ص 6 • حرف c", "word": "cap", "ar": "قبّعة (كاب)", "first": "c", "ipaUS": "/kæp/", "ipaUK": "/kæp/", "arUS": "كَاب", "arUK": "كَاب", "note": "كلمة ثلاثية CVC • حرف c يُنطق /k/"}, {"id": 9, "cat": "p7", "tag": "ص 7 • حرف h", "word": "horse", "ar": "حصان", "first": "h", "ipaUS": "/hɔːrs/", "ipaUK": "/hɔːs/", "arUS": "هُورْس", "arUK": "هُوس", "note": "يبدأ بصوت /h/"}, {"id": 10, "cat": "p7", "tag": "ص 7 • حرف c", "word": "computer", "ar": "حاسوب", "first": "c", "ipaUS": "/kəmˈpjuː.t̬ɚ/", "ipaUK": "/kəmˈpjuː.tə/", "arUS": "كَمْبْيُوتَر", "arUK": "كَمْبْيُوتَ", "note": "يبدأ بصوت /k/ (حرف c)"}, {"id": 11, "cat": "p7", "tag": "ص 7 • حرف o", "word": "otter", "ar": "قضّاعة (ثعلب الماء)", "first": "o", "ipaUS": "/ˈɑː.t̬ɚ/", "ipaUK": "/ˈɒt.ə/", "arUS": "آتَر", "arUK": "أُوتَ", "note": "يبدأ بصوت o القصير"}, {"id": 12, "cat": "p7", "tag": "ص 7 • حرف f", "word": "fan", "ar": "مروحة", "first": "f", "ipaUS": "/fæn/", "ipaUK": "/fæn/", "arUS": "فَان", "arUK": "فَان", "note": "كلمة ثلاثية CVC • يبدأ بصوت /f/"}, {"id": 13, "cat": "p7", "tag": "ص 7 • حرف g", "word": "girl", "ar": "بنت", "first": "g", "ipaUS": "/ɡɝːl/", "ipaUK": "/ɡɜːl/", "arUS": "ڠِيرْل", "arUK": "ڠِيرْل", "note": "إذا اعتمدتها المعلمة doll (دمية) يكون الحرف الأول d"}, {"id": 14, "cat": "p7", "tag": "ص 7 • حرف f", "word": "feather", "ar": "ريشة", "first": "f", "ipaUS": "/ˈfeð.ɚ/", "ipaUK": "/ˈfeð.ə/", "arUS": "فِذَر", "arUK": "فِذَ", "note": "يبدأ بصوت /f/ • وea قصيرة /e/"}, {"id": 15, "cat": "p7", "tag": "ص 7 • حرف h", "word": "heart", "ar": "قلب", "first": "h", "ipaUS": "/hɑːrt/", "ipaUK": "/hɑːt/", "arUS": "هَارْت", "arUK": "هَات", "note": "يبدأ بصوت /h/ • في البريطانية /hɑːt/ بلا r"}, {"id": 16, "cat": "p7", "tag": "ص 7 • حرف r", "word": "rocket", "ar": "صاروخ", "first": "r", "ipaUS": "/ˈrɑː.kɪt/", "ipaUK": "/ˈrɒk.ɪt/", "arUS": "رَاكِت", "arUK": "رُوكِت", "note": "يبدأ بصوت /r/"}, {"id": 17, "cat": "p8", "tag": "ص 8 • حرف j", "word": "juggle", "ar": "يقذف ويلتقط الكرات", "first": "j", "ipaUS": "/ˈdʒʌɡ.əl/", "ipaUK": "/ˈdʒʌɡ.əl/", "arUS": "جَڠُل", "arUK": "جَڠُل", "note": "يبدأ بصوت /dʒ/ (حرف j)"}, {"id": 18, "cat": "p8", "tag": "ص 8 • حرف l", "word": "log", "ar": "جذع خشبي", "first": "l", "ipaUS": "/lɑːɡ/", "ipaUK": "/lɒɡ/", "arUS": "لَاڠ / لُوڠ", "arUK": "لُوڠ", "note": "كلمة ثلاثية CVC • يبدأ بصوت /l/"}, {"id": 19, "cat": "p8", "tag": "ص 8 • حرف i", "word": "igloo", "ar": "بيت ثلجي", "first": "i", "ipaUS": "/ˈɪɡ.luː/", "ipaUK": "/ˈɪɡ.luː/", "arUS": "إِڠْلُو", "arUK": "إِڠْلُو", "note": "يبدأ بصوت i القصير /ɪ/"}, {"id": 20, "cat": "p8", "tag": "ص 8 • حرف l", "word": "ladybug", "ar": "دعسوقة", "first": "l", "ipaUS": "/ˈleɪ.di.bʌɡ/", "ipaUK": "/ˈleɪ.di.bʌɡ/", "arUS": "لَيْدِيبَڠ", "arUK": "لَيْدِيبَڠ", "note": "وفي البريطانية أيضًا ladybird • تبدأ بـ l"}, {"id": 21, "cat": "p8", "tag": "ص 8 • حرف b", "word": "butterfly", "ar": "فراشة", "first": "b", "ipaUS": "/ˈbʌt̬.ɚ.flaɪ/", "ipaUK": "/ˈbʌt.ə.flaɪ/", "arUS": "بَتَرْفْلَاي", "arUK": "بَتَفْلَاي", "note": "تبدأ بـ b (وإذا سمّتها المعلمة insect حشرة فالحرف i)"}, {"id": 22, "cat": "p8", "tag": "ص 8 • حرف h", "word": "hut", "ar": "كوخ", "first": "h", "ipaUS": "/hʌt/", "ipaUK": "/hʌt/", "arUS": "هَت", "arUK": "هَت", "note": "كلمة ثلاثية CVC • يبدأ بصوت /h/"}, {"id": 23, "cat": "p8", "tag": "ص 8 • حرف u", "word": "umbrella", "ar": "مظلّة", "first": "u", "ipaUS": "/ʌmˈbrel.ə/", "ipaUK": "/ʌmˈbrel.ə/", "arUS": "أَمْبْرِلَا", "arUK": "أَمْبْرِلَا", "note": "تبدأ بصوت u القصير /ʌ/"}, {"id": 24, "cat": "p8", "tag": "ص 8 • حرف j", "word": "jug", "ar": "إبريق", "first": "j", "ipaUS": "/dʒʌɡ/", "ipaUK": "/dʒʌɡ/", "arUS": "جَڠ", "arUK": "جَڠ", "note": "كلمة ثلاثية CVC • يبدأ بصوت /dʒ/"}, {"id": 25, "cat": "p9_10", "tag": "ص 9 • CVC (-at)", "word": "rat", "ar": "جرذ / فأر كبير", "first": "r", "ipaUS": "/ræt/", "ipaUK": "/ræt/", "arUS": "رَات", "arUK": "رَات", "note": "تنتهي بـ at • أصواتها: r - a - t"}, {"id": 26, "cat": "p9_10", "tag": "ص 9 • CVC (-at)", "word": "mat", "ar": "حصيرة / بساط", "first": "m", "ipaUS": "/mæt/", "ipaUK": "/mæt/", "arUS": "مَات", "arUK": "مَات", "note": "تنتهي بـ at • أصواتها: m - a - t"}, {"id": 27, "cat": "p9_10", "tag": "ص 9 • CVC (-at)", "word": "sat", "ar": "جَلَسَ", "first": "s", "ipaUS": "/sæt/", "ipaUK": "/sæt/", "arUS": "سَات", "arUK": "سَات", "note": "الماضي من sit • أصواتها: s - a - t"}, {"id": 28, "cat": "p9_10", "tag": "ص 9 • CVC (-ip)", "word": "rip", "ar": "يمزّق", "first": "r", "ipaUS": "/rɪp/", "ipaUK": "/rɪp/", "arUS": "رِب", "arUK": "رِب", "note": "تنتهي بـ ip • أصواتها: r - i - p"}, {"id": 29, "cat": "p9_10", "tag": "ص 9 • CVC (-op)", "word": "top", "ar": "بلبل دوّار", "first": "t", "ipaUS": "/tɑːp/", "ipaUK": "/tɒp/", "arUS": "تَاب", "arUK": "تُوب", "note": "تنتهي بـ op • أصواتها: t - o - p"}, {"id": 30, "cat": "p9_10", "tag": "ص 9 • CVC (-at)", "word": "cat", "ar": "قطة", "first": "c", "ipaUS": "/kæt/", "ipaUK": "/kæt/", "arUS": "كَات", "arUK": "كَات", "note": "تنتهي بـ at • أصواتها: c - a - t"}, {"id": 31, "cat": "p9_10", "tag": "ص 9 • CVC (-og)", "word": "fog", "ar": "ضباب", "first": "f", "ipaUS": "/fɑːɡ/", "ipaUK": "/fɒɡ/", "arUS": "فَاڠ / فُوڠ", "arUK": "فُوڠ", "note": "تنتهي بـ og • أصواتها: f - o - g"}, {"id": 32, "cat": "p9_10", "tag": "ص 9 • CVC (-ag)", "word": "bag", "ar": "حقيبة", "first": "b", "ipaUS": "/bæɡ/", "ipaUK": "/bæɡ/", "arUS": "بَاڠ", "arUK": "بَاڠ", "note": "تنتهي بـ ag • أصواتها: b - a - g"}, {"id": 33, "cat": "p9_10", "tag": "ص 10 • CVC (-og)", "word": "jog", "ar": "يهرول", "first": "j", "ipaUS": "/dʒɑːɡ/", "ipaUK": "/dʒɒɡ/", "arUS": "جَاڠ / جُوڠ", "arUK": "جُوڠ", "note": "تنتهي بـ og • أصواتها: j - o - g"}, {"id": 34, "cat": "p9_10", "tag": "ص 10 • CVC (-op)", "word": "hop", "ar": "يقفز (قفزة خفيفة)", "first": "h", "ipaUS": "/hɑːp/", "ipaUK": "/hɒp/", "arUS": "هَاب", "arUK": "هُوب", "note": "تنتهي بـ op • أصواتها: h - o - p"}, {"id": 35, "cat": "p9_10", "tag": "ص 10 • CVC (-am)", "word": "jam", "ar": "مربّى", "first": "j", "ipaUS": "/dʒæm/", "ipaUK": "/dʒæm/", "arUS": "جَام", "arUK": "جَام", "note": "تنتهي بـ am • أصواتها: j - a - m"}, {"id": 36, "cat": "p9_10", "tag": "ص 10 • CVC (-ot)", "word": "hot", "ar": "ساخن / حارّ", "first": "h", "ipaUS": "/hɑːt/", "ipaUK": "/hɒt/", "arUS": "هَات", "arUK": "هُوت", "note": "تنتهي بـ ot • أصواتها: h - o - t"}, {"id": 37, "cat": "p9_10", "tag": "ص 10 • CVC (-ug)", "word": "bug", "ar": "حشرة", "first": "b", "ipaUS": "/bʌɡ/", "ipaUK": "/bʌɡ/", "arUS": "بَڠ", "arUK": "بَڠ", "note": "تنتهي بـ ug • أصواتها: b - u - g"}, {"id": 38, "cat": "p9_10", "tag": "ص 10 • CVC (-am)", "word": "ram", "ar": "كبش", "first": "r", "ipaUS": "/ræm/", "ipaUK": "/ræm/", "arUS": "رَام", "arUK": "رَام", "note": "تنتهي بـ am • أصواتها: r - a - m"}, {"id": 39, "cat": "p9_10", "tag": "ص 10 • CVC (-it)", "word": "hit", "ar": "يضرب", "first": "h", "ipaUS": "/hɪt/", "ipaUK": "/hɪt/", "arUS": "هِت", "arUK": "هِت", "note": "تنتهي بـ it • أصواتها: h - i - t"}, {"id": 40, "cat": "p11_17", "tag": "ص 11 • CVC (-at)", "word": "bat", "ar": "خفّاش", "first": "b", "ipaUS": "/bæt/", "ipaUK": "/bæt/", "arUS": "بَات", "arUK": "بَات", "note": "تنتهي بـ at • أصواتها: b - a - t"}, {"id": 41, "cat": "p11_17", "tag": "ص 12 • حرف i", "word": "ink", "ar": "حبر", "first": "i", "ipaUS": "/ɪŋk/", "ipaUK": "/ɪŋk/", "arUS": "إِنْك", "arUK": "إِنْك", "note": "تبدأ بصوت i القصير /ɪ/"}, {"id": 42, "cat": "p11_17", "tag": "ص 12 • حرف f", "word": "farm", "ar": "مزرعة", "first": "f", "ipaUS": "/fɑːrm/", "ipaUK": "/fɑːm/", "arUS": "فَارْم", "arUK": "فَام", "note": "تبدأ بصوت /f/"}, {"id": 43, "cat": "p11_17", "tag": "ص 12 • حرف u", "word": "umpire", "ar": "حَكَم رياضي", "first": "u", "ipaUS": "/ˈʌm.paɪr/", "ipaUK": "/ˈʌm.paɪə/", "arUS": "أَمْبَايَر", "arUK": "أَمْبَايَ", "note": "تبدأ بصوت u القصير /ʌ/ مثل umbrella"}, {"id": 44, "cat": "p11_17", "tag": "ص 12 • حرف m", "word": "monkey", "ar": "قرد", "first": "m", "ipaUS": "/ˈmʌŋ.ki/", "ipaUK": "/ˈmʌŋ.ki/", "arUS": "مَنْكِي", "arUK": "مَنْكِي", "note": "يبدأ بصوت /m/"}, {"id": 45, "cat": "p11_17", "tag": "ص 13 • CVC (-ip)", "word": "sip", "ar": "يرتشف", "first": "s", "ipaUS": "/sɪp/", "ipaUK": "/sɪp/", "arUS": "سِب", "arUK": "سِب", "note": "أصواتها: s - i - p • فرّقي بينها وبين lip"}, {"id": 46, "cat": "p11_17", "tag": "ص 13 • CVC (-et)", "word": "jet", "ar": "طائرة نفّاثة", "first": "j", "ipaUS": "/dʒet/", "ipaUK": "/dʒet/", "arUS": "جِت", "arUK": "جِت", "note": "أصواتها: j - e - t"}, {"id": 47, "cat": "p11_17", "tag": "ص 13 • CVC (-ip)", "word": "lip", "ar": "شفة", "first": "l", "ipaUS": "/lɪp/", "ipaUK": "/lɪp/", "arUS": "لِب", "arUK": "لِب", "note": "أصواتها: l - i - p"}, {"id": 48, "cat": "p11_17", "tag": "ص 14 • CVC (-am)", "word": "tam", "ar": "قبّعة صوفية ذات كرة", "first": "t", "ipaUS": "/tæm/", "ipaUK": "/tæm/", "arUS": "تَام", "arUK": "تَام", "note": "وردت في ص 22 • وإن سمّته المعلمة Sam يُكتب بحرف كبير"}, {"id": 49, "cat": "p11_17", "tag": "ص 16 • CVC (-op)", "word": "mop", "ar": "ممسحة", "first": "m", "ipaUS": "/mɑːp/", "ipaUK": "/mɒp/", "arUS": "مَاب", "arUK": "مُوب", "note": "أصواتها: m - o - p"}, {"id": 50, "cat": "p11_17", "tag": "ص 17 • CVC (-ug)", "word": "hug", "ar": "يعانق", "first": "h", "ipaUS": "/hʌɡ/", "ipaUK": "/hʌɡ/", "arUS": "هَڠ", "arUK": "هَڠ", "note": "أصواتها: h - u - g"}], "svgs": {"dinosaur": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M22 72 Q36 68 42 52 Q44 30 62 28 Q78 28 80 42 Q80 54 66 56 L66 74 L74 74 L74 90 L64 90 L64 78 L50 78 L50 90 L40 90 L40 76 Q28 78 22 72 Z\" fill=\"#86EFAC\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path class=\"fa\" d=\"M40 44 L34 38 M44 36 L38 29 M52 30 L48 22 M34 54 L27 50\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"68\" cy=\"38\" r=\"3\" fill=\"#1E293B\"/><path d=\"M66 47 Q73 49 77 45\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle class=\"fa\" cx=\"50\" cy=\"64\" r=\"4\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"2\"/></svg>", "tiger": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"f\" cx=\"38\" cy=\"34\" r=\"9\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"f\" cx=\"82\" cy=\"34\" r=\"9\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M38 72 Q38 94 60 94 Q82 94 82 72 L78 60 L42 60 Z\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"f\" cx=\"60\" cy=\"50\" rx=\"25\" ry=\"21\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path d=\"M54 30 L56 38 M60 29 L60 38 M66 30 L64 38 M36 48 L43 49 M37 55 L43 55 M84 48 L77 49 M83 55 L77 55\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"51\" cy=\"48\" r=\"3.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"69\" cy=\"48\" r=\"3.2\" fill=\"#1E293B\"/><polygon class=\"fd\" points=\"56,55 64,55 60,59\" fill=\"#1E293B\"/><path d=\"M54 62 Q60 66 66 62\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M80 86 Q95 84 94 70\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>", "star": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"f\" points=\"60,20 71,44 97,47 77,65 83,92 60,78 37,92 43,65 23,47 49,44\" fill=\"#FDE047\" stroke=\"#1E293B\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><circle class=\"fd\" cx=\"52\" cy=\"56\" r=\"3.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"68\" cy=\"56\" r=\"3.2\" fill=\"#1E293B\"/><path d=\"M54 65 Q60 70 66 65\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>", "pan": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M72 56 L96 42 Q101 39 103 44 Q105 48 100 51 L75 65 Z\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse class=\"f\" cx=\"50\" cy=\"68\" rx=\"31\" ry=\"15\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path class=\"fa\" d=\"M19 68 V75 C19 84 33 90 50 90 C67 90 81 84 81 75 V68\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse cx=\"50\" cy=\"68\" rx=\"22\" ry=\"9\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.2\"/></svg>", "turkey": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><g class=\"fa\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"2.8\"><ellipse cx=\"34\" cy=\"50\" rx=\"14\" ry=\"8\" transform=\"rotate(-35 34 50)\"/><ellipse cx=\"44\" cy=\"36\" rx=\"14\" ry=\"8\" transform=\"rotate(-65 44 36)\"/><ellipse cx=\"58\" cy=\"32\" rx=\"8\" ry=\"14\"/><ellipse cx=\"72\" cy=\"38\" rx=\"14\" ry=\"8\" transform=\"rotate(65 72 38)\"/><ellipse cx=\"28\" cy=\"64\" rx=\"14\" ry=\"8\" transform=\"rotate(-10 28 64)\"/></g><ellipse class=\"f\" cx=\"56\" cy=\"70\" rx=\"22\" ry=\"18\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><circle class=\"f\" cx=\"76\" cy=\"52\" r=\"11\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3\"/><polygon class=\"fa\" points=\"86,50 96,54 86,58\" fill=\"#FACC15\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path class=\"fa\" d=\"M84 58 Q87 65 82 65 Q79 65 81 59\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"2\"/><circle class=\"fd\" cx=\"79\" cy=\"49\" r=\"2.5\" fill=\"#1E293B\"/><path d=\"M50 88 V98 M64 88 V98\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "mirror": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><ellipse class=\"f\" cx=\"60\" cy=\"60\" rx=\"30\" ry=\"40\" fill=\"#FDE68A\" stroke=\"#1E293B\" stroke-width=\"3.5\" stroke-dasharray=\"9 3\"/><ellipse class=\"fa\" cx=\"60\" cy=\"60\" rx=\"21\" ry=\"30\" fill=\"#BAE6FD\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"48\" y1=\"54\" x2=\"60\" y2=\"40\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"68\" x2=\"70\" y2=\"49\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>", "ring": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"fa\" points=\"48,32 72,32 79,42 60,54 41,42\" fill=\"#7DD3FC\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"41\" y1=\"42\" x2=\"79\" y2=\"42\" stroke=\"#1E293B\" stroke-width=\"2.2\"/><line x1=\"54\" y1=\"32\" x2=\"50\" y2=\"42\" stroke=\"#1E293B\" stroke-width=\"2\"/><line x1=\"66\" y1=\"32\" x2=\"70\" y2=\"42\" stroke=\"#1E293B\" stroke-width=\"2\"/><circle class=\"f\" cx=\"60\" cy=\"74\" r=\"23\" fill=\"none\" stroke=\"#FACC15\" stroke-width=\"8\"/><circle cx=\"60\" cy=\"74\" r=\"27\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"74\" r=\"19\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3\"/></svg>", "cap": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M26 70 C26 42 44 34 62 34 C80 34 92 48 92 70 Z\" fill=\"#60A5FA\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path class=\"fa\" d=\"M26 70 Q46 62 66 70 Q44 82 20 76 Q22 71 26 70 Z\" fill=\"#2563EB\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M62 34 Q72 52 72 70\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><circle class=\"fd\" cx=\"62\" cy=\"32\" r=\"3.5\" fill=\"#1E293B\"/></svg>", "horse": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M36 62 Q38 42 56 42 Q66 28 74 26 L78 36 Q88 38 92 46 Q92 52 82 52 L74 52 L74 88 L66 88 L66 72 L46 72 L46 88 L38 88 L38 72 Q26 72 24 82\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path class=\"fa\" d=\"M64 32 Q54 36 52 46 M26 62 Q18 70 22 82\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"76\" cy=\"40\" r=\"2.6\" fill=\"#1E293B\"/></svg>", "computer": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"f\" x=\"22\" y=\"34\" width=\"52\" height=\"36\" rx=\"5\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><rect class=\"fa\" x=\"28\" y=\"40\" width=\"40\" height=\"24\" rx=\"2\" fill=\"#BAE6FD\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><rect class=\"f\" x=\"42\" y=\"70\" width=\"12\" height=\"8\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"2.6\"/><rect class=\"f\" x=\"26\" y=\"78\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><rect class=\"f\" x=\"80\" y=\"34\" width=\"18\" height=\"54\" rx=\"4\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fd\" cx=\"89\" cy=\"76\" r=\"3\" fill=\"#1E293B\"/><line x1=\"84\" y1=\"44\" x2=\"94\" y2=\"44\" stroke=\"#1E293B\" stroke-width=\"2.5\"/></svg>", "otter": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><ellipse class=\"f\" cx=\"60\" cy=\"72\" rx=\"22\" ry=\"22\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse class=\"fa\" cx=\"60\" cy=\"75\" rx=\"13\" ry=\"15\" fill=\"#FEF3C7\" stroke=\"#1E293B\" stroke-width=\"2.2\"/><circle class=\"f\" cx=\"44\" cy=\"34\" r=\"6\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"f\" cx=\"76\" cy=\"34\" r=\"6\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><ellipse class=\"f\" cx=\"60\" cy=\"44\" rx=\"20\" ry=\"16\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><circle class=\"fd\" cx=\"52\" cy=\"42\" r=\"2.8\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"68\" cy=\"42\" r=\"2.8\" fill=\"#1E293B\"/><ellipse class=\"fd\" cx=\"60\" cy=\"48\" rx=\"4.5\" ry=\"3\" fill=\"#1E293B\"/><path d=\"M54 53 Q60 56 66 53 M36 47 L46 48 M36 52 L46 51 M84 47 L74 48 M84 52 L74 51\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path class=\"f\" d=\"M80 82 Q96 80 94 64\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "fan": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"f\" cx=\"60\" cy=\"50\" r=\"27\" fill=\"#E0F2FE\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse class=\"fa\" cx=\"60\" cy=\"35\" rx=\"7\" ry=\"11\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><ellipse class=\"fa\" cx=\"73\" cy=\"57\" rx=\"11\" ry=\"7\" transform=\"rotate(30 73 57)\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><ellipse class=\"fa\" cx=\"47\" cy=\"57\" rx=\"11\" ry=\"7\" transform=\"rotate(-30 47 57)\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><circle class=\"f\" cx=\"60\" cy=\"50\" r=\"6\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.6\"/><rect class=\"f\" x=\"56\" y=\"77\" width=\"8\" height=\"14\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"2.6\"/><rect class=\"f\" x=\"42\" y=\"90\" width=\"36\" height=\"8\" rx=\"4\" fill=\"#64748B\" stroke=\"#1E293B\" stroke-width=\"2.8\"/></svg>", "girl": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"fa\" cx=\"35\" cy=\"42\" r=\"9\" fill=\"#92400E\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"85\" cy=\"42\" r=\"9\" fill=\"#92400E\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><polygon class=\"f\" points=\"48,66 72,66 80,92 40,92\" fill=\"#F472B6\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle class=\"fa\" cx=\"60\" cy=\"46\" r=\"19\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M41 44 Q48 26 60 28 Q72 26 79 44 Q70 36 60 38 Q50 36 41 44 Z\" fill=\"#92400E\" stroke=\"#1E293B\" stroke-width=\"2.5\"/><circle class=\"fd\" cx=\"53\" cy=\"47\" r=\"2.8\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"67\" cy=\"47\" r=\"2.8\" fill=\"#1E293B\"/><path d=\"M54 55 Q60 60 66 55\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"53\" y1=\"92\" x2=\"53\" y2=\"100\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"67\" y1=\"92\" x2=\"67\" y2=\"100\" stroke=\"#1E293B\" stroke-width=\"3\"/></svg>", "feather": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M30 92 Q36 54 64 34 Q82 22 92 28 Q88 54 68 74 Q52 88 30 92 Z\" fill=\"#BAE6FD\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M24 98 Q52 68 86 32\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M56 46 L48 44 M68 38 L62 34 M50 64 L62 66 M62 54 L74 56\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "heart": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M60 90 C60 90 26 68 26 46 C26 34 35 26 46 26 C53 26 57 30 60 35 C63 30 67 26 74 26 C85 26 94 34 94 46 C94 68 60 90 60 90 Z\" fill=\"#FB7185\" stroke=\"#1E293B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>", "rocket": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><g transform=\"rotate(42 60 60)\"><path class=\"fa\" d=\"M46 72 L34 86 L48 82 Z M74 72 L86 86 L72 82 Z\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><path class=\"f\" d=\"M60 20 C72 32 76 52 74 78 L46 78 C44 52 48 32 60 20 Z\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle class=\"fa\" cx=\"60\" cy=\"48\" r=\"8\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><path class=\"fa\" d=\"M52 78 Q60 96 68 78 Z\" fill=\"#FACC15\" stroke=\"#1E293B\" stroke-width=\"2.6\"/></g></svg>", "juggle": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"fa\" cx=\"30\" cy=\"48\" r=\"7\" fill=\"#FDE047\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"42\" cy=\"28\" r=\"7\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"62\" cy=\"20\" r=\"7\" fill=\"#FB7185\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"82\" cy=\"30\" r=\"7\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"90\" cy=\"50\" r=\"7\" fill=\"#A78BFA\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"f\" cx=\"60\" cy=\"58\" r=\"16\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M46 50 Q52 38 62 42 Q70 38 74 50\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"54\" cy=\"58\" r=\"2.4\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"66\" cy=\"58\" r=\"2.4\" fill=\"#1E293B\"/><path d=\"M54 64 Q60 69 66 64\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path class=\"fa\" d=\"M44 96 V78 L30 70 M76 96 V78 L90 70 M44 78 H76\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "log": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M30 44 L76 44 C86 44 92 52 92 62 C92 72 86 80 76 80 L30 80 Z\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse class=\"fa\" cx=\"76\" cy=\"62\" rx=\"14\" ry=\"18\" fill=\"#FEF3C7\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse cx=\"76\" cy=\"62\" rx=\"7\" ry=\"9\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.2\"/><path d=\"M52 44 L58 32 L66 36 L60 44\" fill=\"#D97706\" class=\"f\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"54\" x2=\"54\" y2=\"54\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"68\" x2=\"58\" y2=\"68\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "igloo": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><line x1=\"60\" y1=\"22\" x2=\"60\" y2=\"38\" stroke=\"#1E293B\" stroke-width=\"3\"/><polygon class=\"fa\" points=\"60,22 76,27 60,33\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path class=\"f\" d=\"M24 84 A36 38 0 0 1 96 84 Z\" fill=\"#E0F2FE\" stroke=\"#1E293B\" stroke-width=\"3.4\"/><path d=\"M32 64 H88 M26 74 H94 M44 50 V64 M60 46 V64 M76 50 V64\" stroke=\"#1E293B\" stroke-width=\"2.2\"/><path class=\"fa\" d=\"M46 84 V68 A14 14 0 0 1 74 68 V84 Z\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M52 84 V71 A8 8 0 0 1 68 71 V84\" fill=\"#BAE6FD\" class=\"fa\" stroke=\"#1E293B\" stroke-width=\"2.6\"/></svg>", "ladybug": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M48 64 C48 40 94 40 94 64 C94 74 88 78 48 78 Z\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><circle class=\"fa\" cx=\"38\" cy=\"62\" r=\"14\" fill=\"#FEF3C7\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fd\" cx=\"62\" cy=\"54\" r=\"4.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"76\" cy=\"52\" r=\"4.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"72\" cy=\"67\" r=\"4.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"34\" cy=\"60\" r=\"2.6\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"43\" cy=\"60\" r=\"2.6\" fill=\"#1E293B\"/><path d=\"M35 67 Q39 70 43 67 M34 48 Q30 34 24 36 M42 48 Q46 34 52 36 M54 78 L52 88 M68 78 L68 88 M82 78 L84 88\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "butterfly": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><ellipse class=\"f\" cx=\"38\" cy=\"52\" rx=\"18\" ry=\"14\" fill=\"#F472B6\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"f\" cx=\"82\" cy=\"52\" rx=\"18\" ry=\"14\" fill=\"#F472B6\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"fa\" cx=\"42\" cy=\"72\" rx=\"14\" ry=\"11\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"fa\" cx=\"78\" cy=\"72\" rx=\"14\" ry=\"11\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"fa\" cx=\"60\" cy=\"60\" rx=\"5.5\" ry=\"22\" fill=\"#FEF08A\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><path d=\"M57 39 Q50 26 44 26 M63 39 Q70 26 76 26\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"52\" r=\"4\" fill=\"#FFF\" stroke=\"#1E293B\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"52\" r=\"4\" fill=\"#FFF\" stroke=\"#1E293B\" stroke-width=\"2\"/></svg>", "hut": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"fa\" x=\"34\" y=\"60\" width=\"52\" height=\"32\" rx=\"3\" fill=\"#FEF3C7\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path class=\"f\" d=\"M22 64 Q40 30 60 24 Q80 30 98 64 Q88 68 80 62 Q70 68 60 62 Q50 68 40 62 Q30 68 22 64 Z\" fill=\"#F59E0B\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path class=\"f\" d=\"M48 92 V74 A12 12 0 0 1 72 74 V92 Z\" fill=\"#B45309\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><line x1=\"60\" y1=\"64\" x2=\"60\" y2=\"92\" stroke=\"#1E293B\" stroke-width=\"2.2\"/></svg>", "umbrella": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path d=\"M60 26 V84 Q60 94 51 94 Q44 94 44 87\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><path class=\"f\" d=\"M24 60 C24 38 40 28 60 28 C80 28 96 38 96 60 Q84 54 72 60 Q60 54 48 60 Q36 54 24 60 Z\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M48 60 Q50 38 60 28 Q70 38 72 60\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\"/></svg>", "jug": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path d=\"M74 44 Q94 44 94 60 Q94 76 76 76\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path class=\"f\" d=\"M44 32 H76 L72 42 C82 52 84 82 68 92 H52 C36 82 38 52 48 42 Z\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M44 64 L52 58 L60 64 L68 58 L76 64\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>", "rat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"f\" cx=\"46\" cy=\"36\" r=\"11\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"f\" cx=\"66\" cy=\"34\" r=\"11\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M36 74 C36 50 56 42 74 48 C84 52 90 60 88 66 C86 72 78 72 74 78 C70 86 42 86 36 74 Z\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path d=\"M36 78 Q20 76 22 54\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"72\" cy=\"56\" r=\"2.8\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"88\" cy=\"62\" r=\"3\" fill=\"#1E293B\"/><path d=\"M88 62 L98 58 M88 64 L98 66\" stroke=\"#1E293B\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>", "mat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"f\" points=\"22,74 48,40 98,50 72,84\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"62\" x2=\"86\" y2=\"72\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><line x1=\"42\" y1=\"52\" x2=\"92\" y2=\"62\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><path d=\"M22 74 L16 80 M32 76 L26 82 M42 78 L36 84 M52 80 L46 86 M62 82 L56 88 M72 84 L66 90\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "sat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path d=\"M36 50 V90 M36 74 H66 V90\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle class=\"fa\" cx=\"54\" cy=\"36\" r=\"12\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fd\" cx=\"58\" cy=\"35\" r=\"2\" fill=\"#1E293B\"/><path class=\"f\" d=\"M46 48 H62 V72 H80 V88 H70 V78 H46 Z\" fill=\"#60A5FA\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>", "rip": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"f\" points=\"26,38 56,38 52,52 58,64 50,76 56,88 26,88\" fill=\"#FEF9C3\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon class=\"f\" points=\"64,38 94,38 94,88 64,88 58,76 66,64 60,52\" fill=\"#FEF9C3\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M60 22 V32 M48 25 L52 33 M72 25 L68 33\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>", "top": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"fa\" x=\"55\" y=\"22\" width=\"10\" height=\"14\" rx=\"3\" fill=\"#FACC15\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><polygon class=\"f\" points=\"30,58 60,36 90,58 60,94\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M36 56 Q60 66 84 56 M44 70 Q60 77 76 70\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.6\"/></svg>", "cat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"f\" points=\"36,44 38,24 52,36\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon class=\"f\" points=\"84,44 82,24 68,36\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse class=\"f\" cx=\"60\" cy=\"76\" rx=\"20\" ry=\"16\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"f\" cx=\"60\" cy=\"48\" rx=\"23\" ry=\"18\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><circle class=\"fd\" cx=\"51\" cy=\"46\" r=\"2.8\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"69\" cy=\"46\" r=\"2.8\" fill=\"#1E293B\"/><polygon class=\"fd\" points=\"57,52 63,52 60,55\" fill=\"#1E293B\"/><path d=\"M54 58 Q57 61 60 58 Q63 61 66 58 M32 48 L42 50 M32 54 L42 54 M88 48 L78 50 M88 54 L78 54 M80 82 Q96 80 94 66\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "fog": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M26 56 H92 A12 12 0 0 0 92 34 A17 17 0 0 0 58 28 A14 14 0 0 0 26 56 Z\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3\"/><polygon class=\"fa\" points=\"34,88 42,66 50,88\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><polygon class=\"fa\" points=\"70,88 78,66 86,88\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><line x1=\"22\" y1=\"88\" x2=\"98\" y2=\"88\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M28 66 H88 M34 76 H86\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/></svg>", "bag": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path d=\"M48 34 Q60 20 72 34\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><rect class=\"f\" x=\"32\" y=\"34\" width=\"56\" height=\"58\" rx=\"14\" fill=\"#60A5FA\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><rect class=\"fa\" x=\"40\" y=\"60\" width=\"40\" height=\"24\" rx=\"7\" fill=\"#FDE047\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><line x1=\"44\" y1=\"68\" x2=\"76\" y2=\"68\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>", "jog": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"fa\" cx=\"64\" cy=\"30\" r=\"11\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fd\" cx=\"68\" cy=\"29\" r=\"2\" fill=\"#1E293B\"/><path class=\"f\" d=\"M56 42 L70 42 L68 64 L54 64 Z\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M58 46 L42 54 M68 48 L82 44 M56 64 L40 78 L46 88 M66 64 L78 78 L72 90 M22 50 H36 M18 60 H32\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "hop": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><ellipse class=\"f\" cx=\"56\" cy=\"64\" rx=\"22\" ry=\"15\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><circle class=\"f\" cx=\"76\" cy=\"48\" r=\"11\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3\"/><ellipse class=\"fa\" cx=\"70\" cy=\"32\" rx=\"4.5\" ry=\"11\" transform=\"rotate(-15 70 32)\" fill=\"#FBCFE8\" stroke=\"#1E293B\" stroke-width=\"2.6\"/><circle class=\"f\" cx=\"32\" cy=\"66\" r=\"6\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fd\" cx=\"80\" cy=\"46\" r=\"2.2\" fill=\"#1E293B\"/><path d=\"M40 86 Q60 76 80 86\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/></svg>", "jam": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"fa\" x=\"40\" y=\"28\" width=\"40\" height=\"10\" rx=\"4\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"3\"/><rect class=\"f\" x=\"34\" y=\"38\" width=\"52\" height=\"52\" rx=\"12\" fill=\"#FCA5A5\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><rect x=\"42\" y=\"50\" width=\"36\" height=\"28\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><path class=\"fa\" d=\"M60 56 C54 56 51 64 60 72 C69 64 66 56 60 56 Z\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"2\"/></svg>", "hot": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"f\" x=\"34\" y=\"26\" width=\"14\" height=\"50\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fa\" cx=\"41\" cy=\"78\" r=\"12\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"41\" y1=\"44\" x2=\"41\" y2=\"74\" stroke=\"#1E293B\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle class=\"fa\" cx=\"76\" cy=\"40\" r=\"11\" fill=\"#FACC15\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><path d=\"M68 62 Q64 72 68 82 M78 62 Q74 72 78 82 M88 62 Q84 72 88 82\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "bug": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><ellipse class=\"f\" cx=\"60\" cy=\"64\" rx=\"22\" ry=\"24\" fill=\"#A3E635\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path class=\"fa\" d=\"M40 50 Q60 32 80 50 Z\" fill=\"#4ADE80\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"88\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fd\" cx=\"50\" cy=\"64\" r=\"3.5\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"70\" cy=\"64\" r=\"3.5\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"52\" cy=\"76\" r=\"3\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"68\" cy=\"76\" r=\"3\" fill=\"#1E293B\"/><path d=\"M52 38 Q46 26 38 28 M68 38 Q74 26 82 28 M38 58 L26 54 M38 70 L26 74 M82 58 L94 54 M82 70 L94 74\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "ram": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"fa\" d=\"M44 38 C24 22 18 52 36 56 M76 38 C96 22 102 52 84 56\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"5\" stroke-linecap=\"round\"/><ellipse class=\"f\" cx=\"60\" cy=\"68\" rx=\"26\" ry=\"22\" fill=\"#F1F5F9\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse class=\"fa\" cx=\"60\" cy=\"54\" rx=\"16\" ry=\"16\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fd\" cx=\"54\" cy=\"52\" r=\"2.6\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"66\" cy=\"52\" r=\"2.6\" fill=\"#1E293B\"/><path d=\"M57 60 L60 63 L63 60 M46 88 V96 M74 88 V96\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "hit": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M30 88 L76 32 Q81 27 86 32 Q90 36 84 42 L40 94 Z\" fill=\"#FDBA74\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle class=\"fa\" cx=\"76\" cy=\"74\" r=\"12\" fill=\"#FEF08A\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M68 68 Q76 74 68 80 M84 68 Q76 74 84 80 M44 40 L52 46 M36 52 L46 54\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "bat": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M18 56 Q34 36 48 54 L60 44 L72 54 Q86 36 102 56 Q90 66 84 74 Q76 64 68 72 L60 82 L52 72 Q44 64 36 74 Q30 66 18 56 Z\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle class=\"fa\" cx=\"60\" cy=\"52\" r=\"12\" fill=\"#CBD5E1\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><polygon class=\"f\" points=\"51,42 53,32 58,40\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><polygon class=\"f\" points=\"69,42 67,32 62,40\" fill=\"#94A3B8\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><circle class=\"fd\" cx=\"56\" cy=\"51\" r=\"2.2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"64\" cy=\"51\" r=\"2.2\" fill=\"#1E293B\"/></svg>", "ink": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"fa\" x=\"44\" y=\"26\" width=\"32\" height=\"12\" rx=\"3\" fill=\"#475569\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M36 48 Q36 38 46 38 H74 Q84 38 84 48 V84 Q84 92 76 92 H44 Q36 92 36 84 Z\" fill=\"#93C5FD\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><rect x=\"44\" y=\"54\" width=\"32\" height=\"22\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><text x=\"60\" y=\"70\" text-anchor=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"13\" font-weight=\"900\" fill=\"#1E293B\">INK</text></svg>", "farm": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><polygon class=\"f\" points=\"60,26 94,52 94,90 26,90 26,52\" fill=\"#FCA5A5\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><rect class=\"fa\" x=\"44\" y=\"58\" width=\"32\" height=\"32\" fill=\"#FEF3C7\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><line x1=\"44\" y1=\"58\" x2=\"76\" y2=\"90\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><line x1=\"76\" y1=\"58\" x2=\"44\" y2=\"90\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><rect class=\"fa\" x=\"52\" y=\"38\" width=\"16\" height=\"12\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2.4\"/></svg>", "umpire": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M34 94 Q38 70 60 70 Q82 70 86 94 Z\" fill=\"#E2E8F0\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"48\" y1=\"73\" x2=\"48\" y2=\"94\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"60\" y1=\"70\" x2=\"60\" y2=\"94\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"72\" y1=\"73\" x2=\"72\" y2=\"94\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"fa\" cx=\"60\" cy=\"50\" r=\"18\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M42 42 C42 28 78 28 78 42 Z\" fill=\"#3B82F6\" stroke=\"#1E293B\" stroke-width=\"3\"/><line x1=\"38\" y1=\"42\" x2=\"86\" y2=\"42\" stroke=\"#1E293B\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"53\" cy=\"51\" r=\"2.5\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"67\" cy=\"51\" r=\"2.5\" fill=\"#1E293B\"/><path d=\"M54 58 Q60 63 66 58\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>", "monkey": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"f\" cx=\"30\" cy=\"54\" r=\"10\" fill=\"#B45309\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"f\" cx=\"90\" cy=\"54\" r=\"10\" fill=\"#B45309\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"f\" cx=\"60\" cy=\"58\" r=\"26\" fill=\"#B45309\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><ellipse class=\"fa\" cx=\"60\" cy=\"64\" rx=\"19\" ry=\"15\" fill=\"#FDE68A\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><circle class=\"fd\" cx=\"51\" cy=\"54\" r=\"3\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"69\" cy=\"54\" r=\"3\" fill=\"#1E293B\"/><path d=\"M52 68 Q60 75 68 68\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>", "sip": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"fa\" cx=\"56\" cy=\"44\" r=\"18\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M38 40 Q48 24 66 28 Q74 32 74 42\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle class=\"fd\" cx=\"50\" cy=\"43\" r=\"2.5\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"62\" cy=\"43\" r=\"2.5\" fill=\"#1E293B\"/><polygon class=\"f\" points=\"56,66 84,66 79,94 61,94\" fill=\"#38BDF8\" stroke=\"#1E293B\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70 66 L64 54 L58 54\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "jet": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M22 66 L50 56 L66 30 L76 32 L66 56 L92 48 L98 56 L86 64 L64 68 L70 90 L60 90 L50 68 L22 72 Z\" fill=\"#93C5FD\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"76\" cy=\"54\" r=\"3.5\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"2\"/></svg>", "lip": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"f\" d=\"M24 62 Q42 40 60 52 Q78 40 96 62 Q60 88 24 62 Z\" fill=\"#FB7185\" stroke=\"#1E293B\" stroke-width=\"3.4\" stroke-linejoin=\"round\"/><path d=\"M28 62 Q60 66 92 62\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>", "tam": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><circle class=\"fa\" cx=\"60\" cy=\"24\" r=\"7\" fill=\"#EF4444\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><path class=\"f\" d=\"M26 52 C26 30 94 30 94 52 C94 62 84 66 60 66 C36 66 26 62 26 52 Z\" fill=\"#60A5FA\" stroke=\"#1E293B\" stroke-width=\"3.2\"/><path d=\"M44 36 Q40 50 44 64 M60 32 V66 M76 36 Q80 50 76 64\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><rect class=\"fa\" x=\"34\" y=\"64\" width=\"52\" height=\"10\" rx=\"4\" fill=\"#1D4ED8\" stroke=\"#1E293B\" stroke-width=\"2.8\"/><circle class=\"fa\" cx=\"60\" cy=\"84\" r=\"12\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"2.6\" opacity=\"0.9\"/><circle class=\"fd\" cx=\"55\" cy=\"82\" r=\"2\" fill=\"#1E293B\"/><circle class=\"fd\" cx=\"65\" cy=\"82\" r=\"2\" fill=\"#1E293B\"/></svg>", "mop": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><rect class=\"fa\" x=\"56\" y=\"20\" width=\"8\" height=\"44\" rx=\"3\" fill=\"#D97706\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"f\" d=\"M46 62 H74 L86 90 Q76 96 68 90 Q60 96 52 90 Q44 96 34 90 Z\" fill=\"#BAE6FD\" stroke=\"#1E293B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><line x1=\"52\" y1=\"68\" x2=\"46\" y2=\"88\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><line x1=\"60\" y1=\"68\" x2=\"60\" y2=\"90\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><line x1=\"68\" y1=\"68\" x2=\"74\" y2=\"88\" stroke=\"#1E293B\" stroke-width=\"2.4\"/></svg>", "hug": "<svg viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\" class=\"icon-svg\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"60\" r=\"54\" fill=\"#FFFFFF\" stroke=\"#1E293B\" stroke-width=\"4\"/><path class=\"fa\" d=\"M74 28 C74 22 80 22 80 27 C80 22 86 22 86 28 C86 34 80 39 80 39 C80 39 74 34 74 28 Z\" fill=\"#FB7185\" stroke=\"#1E293B\" stroke-width=\"2.4\"/><circle class=\"f\" cx=\"46\" cy=\"48\" r=\"16\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><circle class=\"f\" cx=\"72\" cy=\"58\" r=\"14\" fill=\"#FDE6D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path class=\"fa\" d=\"M28 92 Q30 68 50 68 H74 Q90 68 92 92 Z\" fill=\"#A7F3D0\" stroke=\"#1E293B\" stroke-width=\"3\"/><path d=\"M41 47 Q44 44 47 47 M50 47 Q53 44 56 47 M67 57 Q70 54 73 57 M76 57 Q79 54 82 57\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M44 54 Q48 58 52 54 M70 64 Q74 68 78 64\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>"}};
+    let currentCat = "all";
+    let accent = "en-US";
+    let speechRate = 0.72;
+    let voiceType = "kid"; // "kid" uses higher playful pitch (1.46) + brightest English voice
+    let isColored = false;
+    let autoPlaying = false;
+    let autoIdx = 0;
+
+    const banner = document.getElementById("ql-banner");
+    if (banner) banner.style.display = "none";
+
+    // Calm Web Audio feedback chimes
+    let actx = null;
+    function chime(type) {
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!actx) actx = new Ctx();
+        if (actx.state === "suspended") actx.resume();
+        const now = actx.currentTime;
+        const freqs = type === "win" ? [523.25, 659.25, 783.99, 1046.5] : type === "ok" ? [523.25, 659.25] : [230];
+        freqs.forEach((f, i) => {
+          const osc = actx.createOscillator(), g = actx.createGain();
+          osc.type = type === "no" ? "triangle" : "sine";
+          osc.frequency.setValueAtTime(f, now + i * 0.1);
+          g.gain.setValueAtTime(0.001, now + i * 0.1);
+          g.gain.exponentialRampToValueAtTime(0.1, now + i * 0.1 + 0.02);
+          g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.1 + 0.24);
+          osc.connect(g); g.connect(actx.destination);
+          osc.start(now + i * 0.1); osc.stop(now + i * 0.1 + 0.25);
+        });
+      } catch (e) {}
+    }
+
+    function pickBestVoice(lang) {
+      const voices = window.speechSynthesis.getVoices();
+      const langVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()));
+      const pool = langVoices.length ? langVoices : voices.filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+      if (voiceType === "kid") {
+        // Prefer bright youthful/female voices that sound most natural when pitched up for a child tone
+        const brightNames = ["junior", "samantha", "karen", "tessa", "nicky", "martha", "serena", "zoe", "siri", "google us english", "google uk english female"];
+        for (const name of brightNames) {
+          const found = pool.find(v => v.name.toLowerCase().includes(name));
+          if (found) return found;
+        }
+      }
+      return pool[0] || null;
+    }
+
+    function speakText(text, customRate, cardId, onEnd) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      document.querySelectorAll(".flash-card").forEach(el => el.classList.remove("speaking"));
+      if (cardId) {
+        const el = document.getElementById("fc-" + cardId);
+        if (el) el.classList.add("speaking");
+      }
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = accent;
+      u.rate = customRate || speechRate;
+      u.pitch = voiceType === "kid" ? 1.46 : 1.0;
+      const v = pickBestVoice(accent);
+      if (v) u.voice = v;
+      u.onend = () => {
+        document.querySelectorAll(".flash-card").forEach(el => el.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      u.onerror = () => {
+        document.querySelectorAll(".flash-card").forEach(el => el.classList.remove("speaking"));
+        if (onEnd) onEnd();
+      };
+      window.speechSynthesis.speak(u);
+    }
+    if ("speechSynthesis" in window) { window.speechSynthesis.onvoiceschanged = () => {}; }
+
+    function speakCard(id, mode, onEnd) {
+      const c = DB.cards.find(x => x.id === id);
+      if (!c) return;
+      const r = mode === "slow" ? 0.54 : speechRate;
+      speakText(c.word, r, id, onEnd);
+    }
+
+    function switchMode(m) {
+      stopAutoPlay();
+      document.getElementById("view-cards").classList.toggle("active", m === "cards");
+      document.getElementById("view-games").classList.toggle("active", m === "games");
+      document.getElementById("mode-cards").classList.toggle("active", m === "cards");
+      document.getElementById("mode-games").classList.toggle("active", m === "games");
+      document.getElementById("sticky-cat-bar").style.display = m === "cards" ? "block" : "none";
+      if (m === "games" && !gameState.active) startGame();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleSettings() {
+      document.getElementById("settings-drawer").classList.toggle("open");
+    }
+
+    function toggleIconColor() {
+      isColored = !isColored;
+      document.body.classList.toggle("bw-mode", !isColored);
+      const b = document.getElementById("style-btn");
+      b.classList.toggle("active", isColored);
+      b.textContent = isColored ? "⚪ أبيض وأسود" : "🎨 تلوين";
+    }
+
+    function setVoiceType(vt) {
+      voiceType = vt;
+      document.getElementById("vt-kid").classList.toggle("active", vt === "kid");
+      document.getElementById("vt-teacher").classList.toggle("active", vt === "teacher");
+      const qb = document.getElementById("voice-kid-btn");
+      qb.classList.toggle("active", vt === "kid");
+      qb.textContent = vt === "kid" ? "👧 صوت طفل" : "👩‍🏫 صوت معلّمة";
+      updateBadge();
+    }
+
+    function toggleVoiceStyle() {
+      setVoiceType(voiceType === "kid" ? "teacher" : "kid");
+    }
+
+    function setAccent(lang) {
+      accent = lang;
+      document.getElementById("acc-us").classList.toggle("active", lang === "en-US");
+      document.getElementById("acc-uk").classList.toggle("active", lang === "en-GB");
+      updateBadge();
+      renderCards();
+    }
+
+    function setSpeed(rate, btnId) {
+      speechRate = rate;
+      ["spd-slow", "spd-kid", "spd-norm"].forEach(id => document.getElementById(id).classList.toggle("active", id === btnId));
+    }
+
+    function updateBadge() {
+      const vtLbl = voiceType === "kid" ? "👧 صوت طفل" : "👩‍🏫 صوت معلّمة";
+      const accLbl = accent === "en-US" ? "🇺🇸 أمريكي" : "🇬🇧 بريطاني";
+      document.getElementById("voice-badge").textContent = `${vtLbl} • ${accLbl}`;
+    }
+
+    function selectCat(catId) {
+      stopAutoPlay();
+      currentCat = catId;
+      renderCats();
+      renderCards();
+    }
+
+    function getFiltered() {
+      const q = document.getElementById("search-box").value.trim().toLowerCase();
+      return DB.cards.filter(c => {
+        const okC = currentCat === "all" || c.cat === currentCat;
+        const okQ = !q || c.word.toLowerCase().includes(q) || c.ar.includes(q) || c.first === q;
+        return okC && okQ;
+      });
+    }
+
+    function renderCats() {
+      document.getElementById("cat-strip").innerHTML = DB.categories.map(cat => {
+        const cnt = cat.id === "all" ? DB.cards.length : DB.cards.filter(c => c.cat === cat.id).length;
+        return `<button class="cat-pill ${cat.id === currentCat ? 'active' : ''}" onclick="selectCat('${cat.id}')">${cat.label} (${cnt})</button>`;
+      }).join("");
+    }
+
+    function esc(s) {
+      return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    }
+
+    function renderCards() {
+      const list = getFiltered();
+      document.getElementById("count-label").textContent = `المعروض: ${list.length} أيقونة • اضغطي على أي أيقونة للاستماع`;
+      const grid = document.getElementById("cards-grid");
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:28px;color:var(--muted);font-weight:800;">لا توجد كلمات مطابقة للبحث.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(c => {
+        const ipa = accent === "en-GB" ? c.ipaUK : c.ipaUS;
+        const pron = accent === "en-GB" ? c.arUK : c.arUS;
+        return `
+          <div class="flash-card" id="fc-${c.id}" onclick="speakCard(${c.id},'normal')">
+            <div>
+              <div class="card-meta"><span>${esc(c.tag)}</span><span class="letter-pill en">${esc(c.first)}</span></div>
+              <div class="icon-wrap">${DB.svgs[c.word]}</div>
+              <div class="word-en en">${esc(c.word)}</div>
+              <div class="word-ar">${esc(c.ar)}</div>
+              <div class="word-pron">${esc(pron)}</div>
+              <div class="word-ipa ipa">${esc(ipa)}</div>
+              ${c.note ? `<div class="word-note">${esc(c.note)}</div>` : ''}
+            </div>
+            <div class="btn-row" onclick="event.stopPropagation()">
+              <button class="mini-aud" onclick="speakCard(${c.id},'normal')">🔊 استمع</button>
+              <button class="mini-aud slow" onclick="speakCard(${c.id},'slow')">🐢 بطيء</button>
+            </div>
+          </div>`;
+      }).join("");
+    }
+
+    function stopAutoPlay() {
+      autoPlaying = false;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      document.querySelectorAll(".flash-card").forEach(x => x.classList.remove("speaking"));
+      const b = document.getElementById("auto-btn");
+      b.classList.remove("playing");
+      b.textContent = "▶️ تلقائي";
+    }
+
+    function toggleAutoPlay() {
+      if (autoPlaying) { stopAutoPlay(); return; }
+      const list = getFiltered();
+      if (!list.length) return;
+      autoPlaying = true;
+      autoIdx = 0;
+      const b = document.getElementById("auto-btn");
+      b.classList.add("playing");
+      b.textContent = "⏹️ إيقاف";
+      playQueue(list);
+    }
+
+    function playQueue(list) {
+      if (!autoPlaying || autoIdx >= list.length) { stopAutoPlay(); return; }
+      const c = list[autoIdx];
+      const el = document.getElementById("fc-" + c.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      speakCard(c.id, "normal", () => {
+        if (!autoPlaying) return;
+        autoIdx++;
+        setTimeout(() => playQueue(list), 800);
+      });
+    }
+
+    // ==================== GAME: LISTEN & CHOOSE THE ICON ====================
+    let gameState = { active: false, questions: [], pool: [], idx: 0, score: 0, locked: false, missed: [] };
+    let wrongThisRound = false;
+
+    function shuffle(a) {
+      const r = [...a];
+      for (let i = r.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [r[i], r[j]] = [r[j], r[i]];
+      }
+      return r;
+    }
+
+    function startGame() {
+      const cat = document.getElementById("game-cat").value;
+      const count = parseInt(document.getElementById("game-len").value, 10) || 5;
+      const pool = DB.cards.filter(c => cat === "all" ? true : c.cat === cat);
+      const chosen = shuffle(pool).slice(0, Math.min(count, pool.length));
+      wrongThisRound = false;
+      gameState = { active: true, questions: chosen, pool, idx: 0, score: 0, locked: false, missed: [] };
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const stage = document.getElementById("game-stage");
+      if (gameState.idx >= gameState.questions.length) {
+        chime("win");
+        const total = gameState.questions.length;
+        const pct = Math.round((gameState.score / total) * 100);
+        const stars = pct >= 80 ? "⭐⭐⭐" : pct >= 50 ? "⭐⭐" : "⭐";
+        const missedHtml = gameState.missed.length ? `
+          <div style="margin-top:12px;text-align:right;background:var(--amber-soft);padding:12px;border-radius:14px;">
+            <div style="font-weight:900;color:#92400E;margin-bottom:6px;">🔁 كلمات نراجعها معًا:</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              ${gameState.missed.map(m => `<button class="icon-btn" onclick="speakText('${m.word}',0.65)">🔊 <span class="en"><b>${m.word}</b></span> (${m.ar})</button>`).join("")}
+            </div>
+          </div>` : `<div style="margin-top:8px;color:var(--green);font-weight:900;">🎉 بطل! كل إجاباتك صحيحة من المرة الأولى!</div>`;
+        stage.innerHTML = `<div style="text-align:center;padding:12px;">
+          <div style="font-size:2.4rem;">${stars}</div>
+          <h2 style="color:var(--navy);margin:4px 0;">أحسنت!</h2>
+          <p style="font-weight:800;">نتيجتك: ${gameState.score} من ${total} (${pct}%)</p>
+          ${missedHtml}
+          <div style="margin-top:14px;"><button class="big-btn navy" onclick="startGame()">🔄 جولة جديدة</button></div>
+        </div>`;
+        return;
+      }
+
+      gameState.locked = false;
+      const target = gameState.questions[gameState.idx];
+      const distractors = shuffle(gameState.pool.filter(x => x.id !== target.id)).slice(0, 3);
+      const opts = shuffle([target, ...distractors]);
+
+      stage.innerHTML = `
+        <div class="quiz-hud"><span>السؤال ${gameState.idx + 1} من ${gameState.questions.length}</span><span>⭐ النقاط: ${gameState.score}</span></div>
+        <div class="quiz-prompt-box">
+          <div style="font-weight:900;color:var(--navy);margin-bottom:10px;">🎧 استمع جيدًا ثم اضغط على الأيقونة الصحيحة:</div>
+          <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+            <button class="big-btn navy" onclick="speakText('${target.word}', speechRate)">🔊 استمع للكلمة</button>
+            <button class="big-btn amber" onclick="speakText('${target.word}', 0.54)">🐢 ببطء</button>
+          </div>
+        </div>
+        <div class="opts-grid">
+          ${opts.map(o => `
+            <button class="opt-card" onclick="answerOpt(this, ${o.id === target.id})">
+              <div class="opt-svg">${DB.svgs[o.word]}</div>
+              <span class="opt-rev" style="display:none;margin-top:4px;font-size:0.9rem;"><span class="en">${o.word}</span> • ${o.ar}</span>
+            </button>`).join("")}
+        </div>
+        <div class="quiz-fb" id="q-fb"></div>`;
+      setTimeout(() => speakText(target.word, speechRate), 250);
+    }
+
+    function answerOpt(btn, ok) {
+      if (gameState.locked) return;
+      const target = gameState.questions[gameState.idx];
+      const fb = document.getElementById("q-fb");
+      if (ok) {
+        gameState.locked = true;
+        btn.classList.add("correct");
+        const rev = btn.querySelector(".opt-rev");
+        if (rev) rev.style.display = "block";
+        chime("ok");
+        speakText(target.word, speechRate);
+        if (!wrongThisRound) gameState.score++;
+        wrongThisRound = false;
+        fb.style.color = "var(--green)";
+        fb.innerHTML = `🌟 أحسنت! <span class="en">${target.word}</span> (${target.ar})`;
+        setTimeout(() => { gameState.idx++; renderQuestion(); }, 1200);
+      } else {
+        btn.classList.add("wrong");
+        chime("no");
+        wrongThisRound = true;
+        if (!gameState.missed.some(m => m.id === target.id)) gameState.missed.push(target);
+        fb.style.color = "var(--red)";
+        fb.textContent = "💡 جرّب أيقونة أخرى!";
+      }
+    }
+
+    document.getElementById("game-cat").innerHTML = DB.categories.map(c =>
+      `<option value="${c.id}">${c.label}</option>`
+    ).join("");
+
+    updateBadge();
+    renderCats();
+    renderCards();
+  </script>
+</body>
+</html>
